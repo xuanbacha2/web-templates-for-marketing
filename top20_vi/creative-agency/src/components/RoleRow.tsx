@@ -23,7 +23,7 @@ export function RoleRow({ role, applied, force }: { role: Role; applied?: boolea
         </Badge>
         {applied && (
           <Badge tone="violet" className="group-hov:bg-white group-hov:text-violet">
-            Applied
+            Đã ứng tuyển
           </Badge>
         )}
       </div>

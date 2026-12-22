@@ -43,14 +43,14 @@ export function BriefForm({ onSent }: { onSent?: (b: SentBrief) => void }) {
     const local = validateBriefStep(step, values)
     setErrors(local)
     if (Object.keys(local).length) {
-      setFormError('Please check the highlighted fields.')
+      setFormError('Vui lòng kiểm tra các ô được đánh dấu.')
       return
     }
     if (step < 2) return goTo(step + 1)
     const all = validateBrief(values)
     if (Object.keys(all).length) {
       setErrors(all)
-      setFormError('Some earlier answers need a look.')
+      setFormError('Có vài câu trả lời trước cần xem lại.')
       return
     }
     setFormError('')
@@ -67,7 +67,7 @@ export function BriefForm({ onSent }: { onSent?: (b: SentBrief) => void }) {
     clearDraft()
     setSent(brief)
     onSent?.(brief)
-    toast('Brief sent. Talk soon!')
+    toast('Đã gửi đề bài. Sớm gặp lại!')
   }
 
   if (sent)
@@ -76,12 +76,12 @@ export function BriefForm({ onSent }: { onSent?: (b: SentBrief) => void }) {
         <span className="round grid size-14 place-items-center rounded-full bg-violet text-white">
           <Check className="size-7" aria-hidden />
         </span>
-        <p className="display text-[clamp(2.2rem,1.6rem+2vw,3.6rem)]">Brief received</p>
+        <p className="display text-[clamp(2.2rem,1.6rem+2vw,3.6rem)]">Đã nhận đề bài</p>
         <p className="max-w-md text-muted">
-          Thank you, {sent.name.split(' ')[0]}. Your reference is <strong className="font-medium text-ink">{sent.reference}</strong>. A creative director will reply within two working days.
+          Thank you, {sent.name.split(' ')[0]}. Your reference is <strong className="font-medium text-ink">{sent.reference}</strong>. Giám đốc sáng tạo sẽ trả lời trong hai ngày làm việc.
         </p>
         <Button variant="outline" onClick={() => setSent(null)}>
-          Send another brief
+          Gửi đề bài khác
         </Button>
       </div>
     )
@@ -139,13 +139,13 @@ export function BriefForm({ onSent }: { onSent?: (b: SentBrief) => void }) {
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-6">
         {step > 0 ? (
           <Button variant="ghost" icon={<ArrowLeft className="size-4" />} onClick={() => goTo(step - 1)}>
-            Back
+            Quay lại
           </Button>
         ) : (
-          <p className="text-[13px] text-muted">Your answers are saved in this browser as you type.</p>
+          <p className="text-[13px] text-muted">Câu trả lời được lưu trong trình duyệt khi bạn gõ.</p>
         )}
         <Button type="submit" variant={step === 2 ? 'violet' : 'solid'} size="lg" loading={loading} iconRight={<ArrowRight className="size-5" />}>
-          {step === 2 ? 'Send brief' : 'Continue'}
+          {step === 2 ? 'Gửi đề bài' : 'Tiếp tục'}
         </Button>
       </div>
     </form>

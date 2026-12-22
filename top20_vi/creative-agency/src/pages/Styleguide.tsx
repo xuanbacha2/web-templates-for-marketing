@@ -44,8 +44,8 @@ const COLORS = [
 ]
 const TYPE = [
   { label: 'Hero', spec: 'min(10.1vw, 17svh) / 0.86 / −0.055em', cls: 'display text-[clamp(3rem,8vw,8rem)]', sample: 'Limitless' },
-  { label: 'Page title', spec: 'clamp(3.4rem … 10rem)', cls: 'display text-[clamp(2.6rem,6vw,6rem)] tracking-[-0.06em]', sample: 'What we do' },
-  { label: 'Section title', spec: 'clamp(2rem … 3.25rem) / 0.92', cls: 'display text-[clamp(2rem,1.2rem+2.4vw,3.25rem)] leading-[0.92]', sample: 'Explore our services' },
+  { label: 'Page title', spec: 'clamp(3.4rem … 10rem)', cls: 'display text-[clamp(2.6rem,6vw,6rem)] tracking-[-0.06em]', sample: 'Chúng tôi do' },
+  { label: 'Section title', spec: 'clamp(2rem … 3.25rem) / 0.92', cls: 'display text-[clamp(2rem,1.2rem+2.4vw,3.25rem)] leading-[0.92]', sample: 'Khám phá our services' },
   { label: 'Card title', spec: '1.35–1.75rem / 1.05, caps', cls: 'text-[1.75rem] leading-[1.05] tracking-[-0.03em] uppercase', sample: 'Brand identity creation' },
   { label: 'Figure', spec: '3rem / 1, −0.05em', cls: 'text-5xl tracking-[-0.05em]', sample: '+300' },
   { label: 'Lead', spec: '17px / 1.6', cls: 'text-[17px]', sample: 'Bold, careful work built to last.' },
@@ -76,7 +76,7 @@ const MOTION = [
 const LOOPS = [
   { name: 'spin-slow', use: 'The hero knot, 80 s a turn' },
   { name: 'float', use: 'Other 3D objects, 8 s' },
-  { name: 'marquee', use: 'Client names, 38 s' },
+  { name: 'marquee', use: 'Khách hàng names, 38 s' },
   { name: 'shimmer', use: 'Loading skeletons' },
 ]
 const STATES = ['default', 'hover', 'focus', 'pressed', 'disabled'] as const
@@ -179,7 +179,7 @@ function MotionDemo() {
             <div className="mb-3 grid h-20 place-items-center overflow-hidden" aria-hidden>
               {l.name === 'spin-slow' && <Holo kind="knot" motion className="h-20 w-20 [&_g]:animate-[spin-slow_6s_linear_infinite] [&_img]:animate-[spin-slow_6s_linear_infinite]" />}
               {l.name === 'float' && <Holo kind="star" motion className="h-20 w-20" />}
-              {l.name === 'marquee' && <Marquee items={['Lastwerk', 'Studio']} className="w-full [&_li]:text-lg" />}
+              {l.name === 'marquee' && <Marquee items={['Lastwerk', 'Xưởng']} className="w-full [&_li]:text-lg" />}
               {l.name === 'shimmer' && <span className="skeleton round block h-4 w-3/4 rounded-full" />}
             </div>
             <p className="font-medium">{l.name}</p>
@@ -419,7 +419,7 @@ export function Styleguide() {
           <Field label="Hover">{(p) => <Input {...p} data-force="hover" defaultValue="Lena Vogt" />}</Field>
           <Field label="Focus">{(p) => <Input {...p} data-force="focus" defaultValue="Lena Vogt" />}</Field>
           <Field label="Disabled">{(p) => <Input {...p} disabled defaultValue="Not editable" />}</Field>
-          <Field label="Error" error="Enter a valid email address.">
+          <Field label="Error" error="Nhập email hợp lệ.">
             {(p) => <Input {...p} defaultValue="lena@" />}
           </Field>
           <Field label="With hint" optional hint="We never share it.">
@@ -446,10 +446,10 @@ export function Styleguide() {
             <Checkbox label="Unchecked" />
             <Checkbox label="Checked" defaultChecked />
             <Checkbox label="Disabled" disabled />
-            <Checkbox label="Error" error="Please agree so we can keep your application." />
+            <Checkbox label="Error" error="Vui lòng đồng ý để chúng tôi giữ hồ sơ." />
           </div>
           <div className="grid content-start gap-3">
-            <FormMessage tone="error">Please check the highlighted fields.</FormMessage>
+            <FormMessage tone="error">Vui lòng kiểm tra các ô được đánh dấu.</FormMessage>
             <FormMessage tone="success">Thanks. Your brief is on its way.</FormMessage>
           </div>
         </div>
@@ -464,13 +464,13 @@ export function Styleguide() {
             </Chip>
           ))}
           <Chip selected={chips} onClick={() => setChips((c) => !c)}>
-            Selected (toggle)
+            Tiêu biểu (toggle)
           </Chip>
         </div>
         <div className="mt-8 grid gap-8 lg:grid-cols-2">
           <ChoiceGroup legend="Checkboxes as pills" type="checkbox" name="sg-multi" options={CONTACT.services} value={multi} onChange={(v) => setMulti(v as string[])} hint="Native inputs: Tab and Space work as usual." />
           <ChoiceGroup legend="Radios as pills" type="radio" name="sg-single" options={CONTACT.budgets} value={single} onChange={(v) => setSingle(v as string)} />
-          <ChoiceGroup legend="With an error" type="radio" name="sg-err" options={CONTACT.timelines} value="" onChange={() => {}} error="Choose a timeline." />
+          <ChoiceGroup legend="With an error" type="radio" name="sg-err" options={CONTACT.timelines} value="" onChange={() => {}} error="Chọn thời gian." />
           <div>
             <Label>Stepper</Label>
             <div className="grid gap-6">
@@ -599,7 +599,7 @@ export function Styleguide() {
       <Section id="states" title="Empty and loading">
         <div className="grid gap-2 rounded-[var(--radius-card-sm)] bg-canvas p-2 md:grid-cols-2">
           <Card>
-            <EmptyState title="No projects match" body="Try another word or clear the filters." action={<Button variant="outline">Clear filters</Button>} />
+            <EmptyState title="No projects match" body="Try another word or clear the filters." action={<Button variant="outline">Xoá bộ lọc</Button>} />
           </Card>
           <Card className="grid content-start gap-3 p-2 pb-6" role="status" aria-busy="true" aria-label="Loading project">
             <span className="skeleton block aspect-[4/3] rounded-[calc(var(--radius-card)-8px)]" />

@@ -13,8 +13,8 @@ import { NotFound } from './NotFound'
 export function RolePage() {
   const { slug } = useParams()
   const role = ROLES.find((r) => r.slug === slug)
-  useDocumentTitle(role?.title ?? 'Role not found')
-  if (!role) return <NotFound title="Role not found" body="That role has been filled or closed. Have a look at what is open now." to="/careers" action="Open roles" />
+  useDocumentTitle(role?.title ?? 'Không tìm thấy vị trí')
+  if (!role) return <NotFound title="Không tìm thấy vị trí" body="That role has been filled or closed. Have a look at what is open now." to="/careers" action="Open roles" />
   const others = ROLES.filter((r) => r.slug !== role.slug).slice(0, 2)
 
   return (
@@ -23,7 +23,7 @@ export function RolePage() {
         <Nav />
         <Link to="/careers" className="mt-8 inline-flex min-h-10 items-center gap-2 text-sm font-medium text-muted hov:text-ink">
           <ArrowLeft className="size-4" aria-hidden />
-          All roles
+          Tất cả vị trí
         </Link>
         <div className="mt-6 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <h1 id="role-title" className="display text-[clamp(2.8rem,1.2rem+5.4vw,7rem)]">
@@ -41,7 +41,7 @@ export function RolePage() {
         <Card className="grid gap-10 p-6 sm:p-8">
           <p className="text-[clamp(1.25rem,1rem+0.8vw,1.75rem)] leading-[1.2] tracking-[-0.03em] text-balance">{role.summary}</p>
           <div>
-            <h2 className="caps text-muted">What you will do</h2>
+            <h2 className="caps text-muted">Bạn sẽ làm gì</h2>
             <ul className="mt-4 divide-y divide-line border-y border-line">
               {role.responsibilities.map((r) => (
                 <li key={r} className="py-3.5">
@@ -51,7 +51,7 @@ export function RolePage() {
             </ul>
           </div>
           <div>
-            <h2 className="caps text-muted">What you bring</h2>
+            <h2 className="caps text-muted">Bạn mang gì tới</h2>
             <ul className="mt-4 divide-y divide-line border-y border-line">
               {role.requirements.map((r) => (
                 <li key={r} className="py-3.5">
@@ -63,7 +63,7 @@ export function RolePage() {
         </Card>
         <Card as="section" aria-labelledby="apply-title" className="p-6 sm:p-8 lg:sticky lg:top-2">
           <h2 id="apply-title" className="display mb-6 text-[2.2rem] leading-[0.92]">
-            Apply for this role
+            Ứng tuyển vị trí này
           </h2>
           <ApplyForm role={role} />
         </Card>
@@ -72,7 +72,7 @@ export function RolePage() {
       {others.length > 0 && (
         <section aria-labelledby="others-title" className="grid gap-2">
           <h2 id="others-title" className="sr-only">
-            Other open roles
+            Vị trí khác đang tuyển
           </h2>
           {others.map((r) => (
             <RoleRow key={r.slug} role={r} />

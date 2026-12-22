@@ -12,8 +12,8 @@ export function CaseStudy() {
   const { slug } = useParams()
   const index = PROJECTS.findIndex((p) => p.slug === slug)
   const project = PROJECTS[index]
-  useDocumentTitle(project?.client ?? 'Project not found')
-  if (!project) return <NotFound title="Project not found" body="That case study has moved or never existed. Have a look at the rest of our work." to="/work" action="All projects" />
+  useDocumentTitle(project?.client ?? 'Không tìm thấy dự án')
+  if (!project) return <NotFound title="Không tìm thấy dự án" body="That case study has moved or never existed. Have a look at the rest of our work." to="/work" action="Tất cả dự án" />
   const next = PROJECTS[(index + 1) % PROJECTS.length]
   const [, second, third] = project.gallery
 
@@ -23,7 +23,7 @@ export function CaseStudy() {
         <Nav />
         <Link to="/work" className="mt-8 inline-flex min-h-10 items-center gap-2 text-sm font-medium text-muted hov:text-ink">
           <ArrowLeft className="size-4" aria-hidden />
-          All projects
+          Tất cả dự án
         </Link>
         <div className="mt-6 grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
@@ -34,15 +34,15 @@ export function CaseStudy() {
           </div>
           <dl className="grid grid-cols-3 gap-6 text-sm lg:grid-cols-1 lg:gap-3 lg:text-right">
             <div>
-              <dt className="caps text-muted">Year</dt>
+              <dt className="caps text-muted">Năm</dt>
               <dd className="mt-1 tabular-nums">{project.year}</dd>
             </div>
             <div>
-              <dt className="caps text-muted">Client</dt>
+              <dt className="caps text-muted">Khách hàng</dt>
               <dd className="mt-1">{project.client}</dd>
             </div>
             <div>
-              <dt className="caps text-muted">Services</dt>
+              <dt className="caps text-muted">Dịch vụ</dt>
               <dd className="mt-1 flex flex-wrap gap-1.5 lg:justify-end">
                 {project.disciplines.map((d) => (
                   <Badge key={d}>{d}</Badge>
@@ -56,16 +56,16 @@ export function CaseStudy() {
 
       <div className="grid gap-2 md:grid-cols-[1fr_1fr]">
         <Card className="p-6 sm:p-8">
-          <p className="caps text-muted">Overview</p>
+          <p className="caps text-muted">Tổng quan</p>
           <p className="mt-4 text-[clamp(1.3rem,1rem+1vw,2rem)] leading-[1.15] tracking-[-0.03em] text-balance">{project.summary}</p>
         </Card>
         <Card className="grid gap-8 p-6 sm:p-8">
           <div>
-            <h2 className="caps text-muted">The challenge</h2>
+            <h2 className="caps text-muted">Thách thức</h2>
             <p className="mt-3 text-ink-2">{project.challenge}</p>
           </div>
           <div>
-            <h2 className="caps text-muted">Our approach</h2>
+            <h2 className="caps text-muted">Cách chúng tôi làm</h2>
             <p className="mt-3 text-ink-2">{project.approach}</p>
           </div>
         </Card>
@@ -73,7 +73,7 @@ export function CaseStudy() {
 
       <Card as="section" tone="night" aria-labelledby="results-title" className="p-6 sm:p-8">
         <h2 id="results-title" className="caps text-night-muted">
-          Results
+          Kết quả
         </h2>
         <ul className="mt-6 grid gap-8 sm:grid-cols-3">
           {project.results.map((r) => (
@@ -112,14 +112,14 @@ export function CaseStudy() {
 
       <Link to={`/work/${next.slug}`} className="group grid gap-6 rounded-[var(--radius-card)] bg-card p-2 sm:grid-cols-[1fr_1.1fr] sm:items-center">
         <div className="order-2 p-4 sm:order-1 sm:p-6">
-          <p className="caps text-muted">Next project</p>
+          <p className="caps text-muted">Dự án tiếp theo</p>
           <p className="display mt-4 text-[clamp(2.2rem,1.4rem+2.6vw,4.4rem)] transition-colors group-hov:text-violet">{next.client}</p>
           <p className="mt-3 max-w-md text-muted">{next.title}</p>
         </div>
         <Photo image={next.cover} ratio="16/10" zoom className="order-1 rounded-[calc(var(--radius-card)-8px)] sm:order-2" alt="" />
       </Link>
       <Card className="flex justify-end p-5 sm:p-6">
-        <ArrowLink to="/contact">Start a project like this</ArrowLink>
+        <ArrowLink to="/contact">Bắt đầu dự án like this</ArrowLink>
       </Card>
     </div>
   )

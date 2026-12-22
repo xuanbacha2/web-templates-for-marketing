@@ -36,7 +36,7 @@ export function Work() {
   return (
     <div className="grid gap-2 p-2">
       <PageHero
-        title={['Selected', 'projects']}
+        title={['Tiêu biểu', 'projects']}
         eyebrow={`${PROJECTS.length} case studies`}
         intro="Identities, products and campaigns we made with brave clients, from first workshop to launch day."
         art={<Holo kind="knot" motion className="opacity-90" />}
@@ -55,7 +55,7 @@ export function Work() {
         </div>
         <div className="round relative w-full rounded-full lg:w-80">
           <label htmlFor="work-search" className="sr-only">
-            Search projects
+            Tìm dự án
           </label>
           <Search className="pointer-events-none absolute top-1/2 left-4 size-4 -translate-y-1/2 text-muted" aria-hidden />
           <input
@@ -96,7 +96,7 @@ export function Work() {
             body={`Nothing in ${discipline || 'our work'} matches “${query}”. Try another word or clear the filters.`}
             action={
               <Button variant="outline" onClick={() => setParams(new URLSearchParams(), { replace: true })}>
-                Clear filters
+                Xoá bộ lọc
               </Button>
             }
           />

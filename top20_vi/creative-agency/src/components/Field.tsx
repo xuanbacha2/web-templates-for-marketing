@@ -23,7 +23,7 @@ export function Field({ label, hint, error, optional, className, children }: Fie
     <div className={cx('flex flex-col gap-2', className)}>
       <label htmlFor={id} className="flex items-baseline justify-between text-sm font-medium text-ink">
         {label}
-        {optional && <span className="text-[13px] font-normal text-muted">Optional</span>}
+        {optional && <span className="text-[13px] font-normal text-muted">Không bắt buộc</span>}
       </label>
       {children({ id, 'aria-invalid': error ? true : undefined, 'aria-describedby': describedBy })}
       {error ? (

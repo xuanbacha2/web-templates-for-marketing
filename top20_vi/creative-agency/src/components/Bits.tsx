@@ -46,7 +46,7 @@ export function Logo({ wordmark = false, className, light = false }: { wordmark?
         <circle cx="16" cy="16" r="13" fill="none" stroke={light ? '#fff' : 'var(--color-violet)'} strokeWidth="2.4" />
         <circle cx="16" cy="16" r="6.5" fill={light ? '#fff' : 'var(--color-violet)'} />
       </svg>
-      {wordmark && <span className="text-lg font-semibold tracking-[-0.04em]">Lastwerk</span>}
+      {wordmark && <span className="text-lg font-semibold tracking-[-0.04em]">Dentsu Creative</span>}
     </span>
   )
 }

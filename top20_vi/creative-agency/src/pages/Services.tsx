@@ -11,7 +11,7 @@ import { cx } from '../lib/cx'
 import { useDocumentTitle } from '../lib/storage'
 
 export function Services() {
-  useDocumentTitle('Services')
+  useDocumentTitle('Dịch vụ')
   return (
     <div className="grid gap-2 p-2">
       <PageHero
@@ -45,7 +45,7 @@ export function Services() {
             <p className={cx('mt-5 max-w-md text-pretty', i === 1 ? 'text-white/90' : 'text-ink-2')}>{s.intro}</p>
           </div>
           <div>
-            <h3 className={cx('caps', i === 1 ? 'text-white/80' : 'text-muted')}>Deliverables</h3>
+            <h3 className={cx('caps', i === 1 ? 'text-white/80' : 'text-muted')}>Sản phẩm bàn giao</h3>
             <ul className={cx('mt-3 divide-y border-y', i === 1 ? 'divide-white/20 border-white/20' : 'divide-line border-line')}>
               {s.deliverables.map((d) => (
                 <li key={d} className="flex items-center justify-between gap-4 py-3 text-[15px]">
@@ -60,7 +60,7 @@ export function Services() {
 
       <section aria-labelledby="process-title" className="grid gap-2">
         <Card className="p-6 sm:p-8">
-          <Title id="process-title" lines={['How a project', 'runs']} />
+          <Title id="process-title" lines={['Một dự án', 'runs']} />
         </Card>
         <ol className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           {PROCESS.map((p, i) => (
@@ -79,8 +79,8 @@ export function Services() {
 
       <section aria-labelledby="engage-title" className="grid gap-2">
         <Card className="grid gap-4 p-6 sm:p-8 md:grid-cols-[1fr_auto] md:items-end">
-          <p className="order-2 max-w-sm text-muted md:order-1">Three ways to work together. Every estimate is fixed before we start.</p>
-          <Title id="engage-title" lines={['Ways to', 'engage']} className="order-1 md:order-2" />
+          <p className="order-2 max-w-sm text-muted md:order-1">Ba cách làm việc cùng nhau. Mọi báo giá đều chốt trước khi bắt đầu.</p>
+          <Title id="engage-title" lines={['Cách thức', 'engage']} className="order-1 md:order-2" />
         </Card>
         <ul className="grid gap-2 lg:grid-cols-3">
           {ENGAGEMENTS.map((e) => (
@@ -88,7 +88,7 @@ export function Services() {
               <Card tone={e.featured ? 'night' : 'white'} className="flex h-full flex-col p-6 sm:p-8">
                 <div className="flex items-center justify-between">
                   <h3 className="text-2xl font-medium tracking-[-0.03em] uppercase">{e.name}</h3>
-                  {e.featured && <Badge tone="light">Most chosen</Badge>}
+                  {e.featured && <Badge tone="light">Được chọn nhiều nhất</Badge>}
                 </div>
                 <p className="mt-8 text-[clamp(2rem,1.6rem+1.2vw,2.8rem)] leading-none tracking-[-0.05em]">{e.price}</p>
                 <p className={cx('mt-2 text-sm', e.featured ? 'text-night-muted' : 'text-muted')}>{e.length}</p>
@@ -112,9 +112,9 @@ export function Services() {
 
       <Card as="section" aria-labelledby="faq-title" className="grid gap-8 p-6 sm:p-8 lg:grid-cols-[1fr_1.6fr]">
         <div className="flex flex-col justify-between gap-8">
-          <Title id="faq-title" lines={['Questions', 'we hear']} align="left" />
+          <Title id="faq-title" lines={['Câu hỏi', 'we hear']} align="left" />
           <ArrowLink to="/contact" size="sm">
-            Ask us something else
+            Hỏi chúng tôi chuyện khác
           </ArrowLink>
         </div>
         <Accordion items={FAQ} />

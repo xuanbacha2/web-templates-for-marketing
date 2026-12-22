@@ -7,10 +7,10 @@ import { Nav } from '../components/Nav'
 import { useDocumentTitle } from '../lib/storage'
 
 export function NotFound({
-  title = 'Page not found',
+  title = 'Không tìm thấy trang',
   body = 'The page you are looking for has moved, or the link has a typo. Everything else is still here.',
   to = '/',
-  action = 'Back to home',
+  action = 'Về trang chủ',
 }: {
   title?: string
   body?: string
@@ -36,7 +36,7 @@ export function NotFound({
             <p className="max-w-md text-muted">{body}</p>
             <div className="flex flex-wrap items-center justify-end gap-x-6 gap-y-3">
               <ArrowLink to="/work" tone="ink" size="sm">
-                See our work
+                Xem dự án
               </ArrowLink>
               <ButtonLink to={to} variant="solid" iconRight={<ArrowRight className="size-4" />}>
                 {action}

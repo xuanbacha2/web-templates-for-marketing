@@ -33,7 +33,7 @@ export function ApplyForm({ role }: { role: Role }) {
     const local = validateApplication(payload)
     setErrors(local)
     if (Object.values(local).some(Boolean)) {
-      setFormError('Please check the highlighted fields.')
+      setFormError('Vui lòng kiểm tra các ô được đánh dấu.')
       return
     }
     setFormError('')
@@ -48,19 +48,19 @@ export function ApplyForm({ role }: { role: Role }) {
     setApplications((list) => [{ reference: res.data.reference, sentAt: new Date().toISOString(), role: role.slug }, ...list.filter((a) => a.role !== role.slug)])
     setValues(EMPTY)
     setAgain(false)
-    toast('Application sent. Thank you!')
+    toast('Đã gửi hồ sơ. Cảm ơn bạn!')
   }
 
   if (sent && !again)
     return (
       <div role="status" className="flex flex-col gap-4">
-        <p className="display text-3xl">Application received</p>
+        <p className="display text-3xl">Đã nhận hồ sơ</p>
         <p className="text-muted">
           You applied on {new Date(sent.sentAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}. Your reference is{' '}
-          <strong className="font-medium text-ink">{sent.reference}</strong>. We reply to every application within ten working days.
+          <strong className="font-medium text-ink">{sent.reference}</strong>. Chúng tôi trả lời mọi hồ sơ trong mười ngày làm việc.
         </p>
         <Button variant="outline" className="self-start" onClick={() => setAgain(true)}>
-          Send an updated application
+          Gửi hồ sơ cập nhật
         </Button>
       </div>
     )
@@ -87,7 +87,7 @@ export function ApplyForm({ role }: { role: Role }) {
       />
       {formError && <FormMessage tone="error">{formError}</FormMessage>}
       <Button type="submit" variant="violet" size="lg" loading={loading} iconRight={<ArrowRight className="size-5" />}>
-        Send application
+        Gửi hồ sơ
       </Button>
     </form>
   )

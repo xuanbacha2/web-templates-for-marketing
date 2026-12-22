@@ -7,7 +7,7 @@
   Everything rounded is a squircle; true circles opt out with .round.
 */
 @theme {
-  --font-sans: 'Inter Tight', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-sans: 'Be Vietnam Pro', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   --color-canvas: #e9e9ec;
   --color-card: #ffffff;

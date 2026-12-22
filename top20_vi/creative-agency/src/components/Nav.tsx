@@ -67,7 +67,7 @@ export function Nav({ tone = 'white' }: { tone?: 'white' | 'night' }) {
         </nav>
         <div className="mt-10 grid gap-6 text-sm text-night-muted sm:grid-cols-2">
           <div>
-            <p className="caps mb-2 text-white">Say hello</p>
+            <p className="caps mb-2 text-white">Chào chúng tôi</p>
             <a className="block min-h-10 py-2 text-white underline-offset-4 hov:underline" href={`mailto:${SITE.email}`}>
               {SITE.email}
             </a>
@@ -76,7 +76,7 @@ export function Nav({ tone = 'white' }: { tone?: 'white' | 'night' }) {
             </a>
           </div>
           <div>
-            <p className="caps mb-2 text-white">Follow</p>
+            <p className="caps mb-2 text-white">Theo dõi</p>
             <ul className="grid grid-cols-2">
               {SITE.socials.map((s) => (
                 <li key={s.label}>

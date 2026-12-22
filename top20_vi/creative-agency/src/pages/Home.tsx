@@ -62,7 +62,7 @@ function Hero() {
   )
 }
 
-function Services() {
+function ServicesSection() {
   const [active, setActive] = useState(1)
   const shown = SERVICES.slice(0, 3)
   return (
@@ -73,7 +73,7 @@ function Services() {
           <Holo kind="sphere" motion />
         </div>
         <ArrowLink to="/services" tone="ink" size="sm" className="relative z-10 mt-auto self-end">
-          All services
+          Tất cả dịch vụ
         </ArrowLink>
       </Card>
       <ul className="grid gap-2">
@@ -112,7 +112,7 @@ function Approach() {
   return (
     <section aria-labelledby="approach-title" className="grid gap-2">
       <Card className="grid gap-6 p-6 sm:p-8 md:grid-cols-[1fr_auto] md:items-end">
-        <p className="order-2 max-w-sm text-muted md:order-1">Four habits that shape every project, whatever its size.</p>
+        <p className="order-2 max-w-sm text-muted md:order-1">Bốn thói quen định hình mọi dự án, dù lớn hay nhỏ.</p>
         <Title id="approach-title" lines={HOME.approachTitle} className="order-1 md:order-2" />
       </Card>
       <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
@@ -146,7 +146,7 @@ function Work() {
     <section aria-labelledby="work-title" className="grid gap-2">
       <Card className="flex flex-wrap items-end justify-between gap-6 p-6 sm:p-8">
         <Title id="work-title" lines={HOME.workTitle} align="left" />
-        <ArrowLink to="/work">All projects</ArrowLink>
+        <ArrowLink to="/work">Tất cả dự án</ArrowLink>
       </Card>
       <div className="grid gap-2 md:grid-cols-2">
         {PROJECTS.slice(0, 4).map((p, i) => (
@@ -170,7 +170,7 @@ function Testimony() {
           </div>
           <p className="max-w-[16rem] text-right text-muted">
             <span className="block text-4xl font-normal tracking-[-0.05em] text-ink">4.9 / 5</span>
-            Average client rating across 140 projects since 2015.
+            Điểm khách hàng bình quân qua 140 dự án từ 2015.
           </p>
         </div>
       </Card>
@@ -181,7 +181,7 @@ function Testimony() {
   )
 }
 
-function Clients() {
+function ClientsSection() {
   return (
     <Card as="section" aria-label={HOME.clientsLabel} className="px-6 py-8 sm:px-8">
       <p className="caps mb-5 text-muted">{HOME.clientsLabel}</p>
@@ -212,12 +212,12 @@ export function Home() {
   return (
     <div className="grid gap-2 p-2">
       <Hero />
-      <Services />
+      <ServicesSection />
       <Manifesto />
       <Approach />
       <Work />
       <Testimony />
-      <Clients />
+      <ClientsSection />
       <Cta />
     </div>
   )

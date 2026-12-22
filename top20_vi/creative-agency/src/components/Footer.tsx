@@ -33,13 +33,13 @@ export function NewsletterForm({ tone = 'night' }: { tone?: 'night' | 'white' })
   if (state === 'done')
     return (
       <p role="status" className={cx('flex h-14 items-center text-[15px]', dark ? 'text-violet-light' : 'text-violet')}>
-        Thanks. The next studio notes land in your inbox next month.
+        Cảm ơn bạn. Ghi chép xưởng tháng sau sẽ vào hộp thư.
       </p>
     )
   return (
     <form onSubmit={onSubmit} noValidate>
       <label htmlFor={uid} className="sr-only">
-        Email address
+        Địa chỉ email
       </label>
       <div
         className={cx(
@@ -83,9 +83,9 @@ export function Footer() {
             <NewsletterForm />
           </div>
           <nav aria-label="Footer">
-            <p className="caps mb-3 text-night-muted">Explore</p>
+            <p className="caps mb-3 text-night-muted">Khám phá</p>
             <ul className="grid grid-cols-2 gap-x-6">
-              {[...MENU, { label: 'Style guide', to: '/styleguide' }].map((m) => (
+              {MENU.map((m) => (
                 <li key={m.to}>
                   <Link to={m.to} className="inline-flex min-h-10 items-center text-white transition-colors hov:text-violet-light">
                     {m.label}
@@ -96,7 +96,7 @@ export function Footer() {
           </nav>
           <div className="grid grid-cols-2 gap-6 lg:grid-cols-1">
             <address className="text-night-muted not-italic">
-              <p className="caps mb-3">Studio</p>
+              <p className="caps mb-3">Xưởng</p>
               {SITE.address.map((l) => (
                 <span key={l} className="block text-white">
                   {l}
@@ -105,7 +105,7 @@ export function Footer() {
               <span className="mt-2 block text-sm">{SITE.hours}</span>
             </address>
             <div>
-              <p className="caps mb-3 text-night-muted">Contact</p>
+              <p className="caps mb-3 text-night-muted">Liên hệ</p>
               <a href={`mailto:${SITE.email}`} className="inline-flex min-h-10 items-center break-all text-white hov:text-violet-light">
                 {SITE.email}
               </a>
@@ -122,7 +122,7 @@ export function Footer() {
           </div>
         </div>
         <p aria-hidden className="display mt-16 -mb-[0.12em] text-center text-[clamp(4.5rem,-0.5rem+19.4vw,21rem)] leading-[0.8] tracking-[-0.07em] text-white select-none">
-          Lastwerk
+          Dentsu Creative Vietnam
         </p>
         <div className="mt-6 flex flex-col items-start justify-between gap-3 border-t border-white/12 pt-5 text-sm text-night-muted sm:flex-row sm:items-center">
           <span className="flex items-center gap-2">
@@ -130,7 +130,7 @@ export function Footer() {
             {FOOTER.legal}
           </span>
           <a href="#top" className="inline-flex min-h-10 items-center text-white hov:text-violet-light">
-            Back to top
+            Lên đầu trang
           </a>
         </div>
       </Card>

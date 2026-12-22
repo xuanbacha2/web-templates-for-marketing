@@ -7,7 +7,7 @@ import { CAREERS, ROLES } from '../data'
 import { KEYS, useDocumentTitle, usePersistentState, type SentApplication } from '../lib/storage'
 
 export function Careers() {
-  useDocumentTitle('Careers')
+  useDocumentTitle('Tuyển dụng')
   const [applications] = usePersistentState<SentApplication[]>(KEYS.applications, [])
   return (
     <div className="grid gap-2 p-2">
@@ -30,7 +30,7 @@ export function Careers() {
 
       <section aria-labelledby="perks-title" className="grid gap-2">
         <Card tone="night" className="p-6 sm:p-8">
-          <Title id="perks-title" lines={['Life at', 'Lastwerk']} />
+          <Title id="perks-title" lines={['Làm việc tại', 'Lastwerk']} />
         </Card>
         <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           {CAREERS.perks.map((p, i) => (

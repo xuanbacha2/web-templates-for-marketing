@@ -10,12 +10,12 @@ import { CLIENTS, STUDIO } from '../data'
 import { useDocumentTitle } from '../lib/storage'
 
 export function Studio() {
-  useDocumentTitle('Studio')
+  useDocumentTitle('Xưởng')
   return (
     <div className="grid gap-2 p-2">
       <PageHero title={STUDIO.title} eyebrow="About the studio" intro={STUDIO.intro} art={<Holo kind="scissors" motion />} />
 
-      <Card as="section" aria-label="Studio in numbers" tone="night" className="grid gap-8 p-6 sm:grid-cols-2 sm:p-8 lg:grid-cols-4">
+      <Card as="section" aria-label="Xưởng sáng tạo qua các con số" tone="night" className="grid gap-8 p-6 sm:grid-cols-2 sm:p-8 lg:grid-cols-4">
         {STUDIO.stats.map((s) => (
           <div key={s.label}>
             <p className="text-[clamp(3.2rem,2.4rem+2.6vw,5.5rem)] leading-none font-normal tracking-[-0.06em]">
@@ -29,7 +29,7 @@ export function Studio() {
       <div className="grid gap-2 lg:grid-cols-[1.1fr_1fr]">
         <Photo image="portrait" className="min-h-[420px] rounded-[var(--radius-card)]" />
         <Card as="section" aria-labelledby="values-title" className="flex flex-col p-6 sm:p-8">
-          <Title id="values-title" lines={['What we', 'believe']} />
+          <Title id="values-title" lines={['Chúng tôi', 'believe']} />
           <ul className="mt-10 grid gap-6">
             {STUDIO.values.map((v, i) => (
               <li key={v.title} className="grid grid-cols-[auto_1fr] gap-x-5 border-t border-line pt-5">
@@ -46,8 +46,8 @@ export function Studio() {
 
       <section aria-labelledby="team-title" className="grid gap-2">
         <Card className="flex flex-wrap items-end justify-between gap-6 p-6 sm:p-8">
-          <Title id="team-title" lines={['The people', 'you meet']} align="left" />
-          <ArrowLink to="/careers">Join the team</ArrowLink>
+          <Title id="team-title" lines={['Con người', 'you meet']} align="left" />
+          <ArrowLink to="/careers">Gia nhập đội</ArrowLink>
         </Card>
         <ul className="grid grid-cols-2 gap-2 md:grid-cols-3">
           {STUDIO.team.map((m, i) => (
@@ -67,13 +67,13 @@ export function Studio() {
       </section>
 
       <Card as="section" aria-labelledby="awards-title" className="grid gap-8 p-6 sm:p-8 lg:grid-cols-[1fr_1.6fr]">
-        <Title id="awards-title" lines={['Recognition']} align="left" />
+        <Title id="awards-title" lines={['Ghi nhận']} align="left" />
         <table className="w-full text-left text-[15px]">
-          <caption className="sr-only">Awards</caption>
+          <caption className="sr-only">Giải thưởngs</caption>
           <thead className="sr-only">
             <tr>
-              <th scope="col">Year</th>
-              <th scope="col">Award</th>
+              <th scope="col">Năm</th>
+              <th scope="col">Giải thưởng</th>
               <th scope="col">For</th>
             </tr>
           </thead>
@@ -91,15 +91,15 @@ export function Studio() {
         </table>
       </Card>
 
-      <Card as="section" aria-label="Clients" className="px-6 py-8 sm:px-8">
-        <p className="caps mb-5 text-muted">Clients since 2015</p>
+      <Card as="section" aria-label="Khách hàngs" className="px-6 py-8 sm:px-8">
+        <p className="caps mb-5 text-muted">Khách hàng từ 2015</p>
         <Marquee items={CLIENTS} />
       </Card>
 
       <Card tone="violet" className="flex flex-col items-start justify-between gap-6 p-6 sm:flex-row sm:items-end sm:p-8">
-        <Title lines={['Like what', 'you see?']} align="left" size="lg" as="p" />
+        <Title lines={['Thích điều', 'you see?']} align="left" size="lg" as="p" />
         <ButtonLink to="/contact" variant="light" size="lg" iconRight={<ArrowRight className="size-5" />}>
-          Start a project
+          Bắt đầu dự án
         </ButtonLink>
       </Card>
     </div>

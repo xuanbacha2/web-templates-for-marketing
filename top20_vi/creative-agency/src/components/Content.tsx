@@ -5,11 +5,11 @@ import { useId, useState } from 'react'
 import { cx } from '../lib/cx'
 import { IconButton } from './Button'
 
-/** Client names scrolling sideways. Pauses on hover; static with reduced motion. */
+/** Khách hàng names scrolling sideways. Pauses on hover; static with reduced motion. */
 export function Marquee({ items, className }: { items: string[]; className?: string }) {
   return (
     <div className={cx('marquee-mask group overflow-hidden', className)}>
-      <ul className="flex w-max animate-marquee gap-14 py-2 group-hover:[animation-play-state:paused] motion-reduce:animate-none" aria-label="Clients">
+      <ul className="flex w-max animate-marquee gap-14 py-2 group-hover:[animation-play-state:paused] motion-reduce:animate-none" aria-label="Khách hàngs">
         {[...items, ...items].map((c, i) => (
           <li key={`${c}-${i}`} aria-hidden={i >= items.length || undefined} className="flex items-center gap-14 text-[clamp(1.6rem,1.2rem+1.2vw,2.5rem)] font-medium tracking-[-0.045em] whitespace-nowrap uppercase">
             {c}
