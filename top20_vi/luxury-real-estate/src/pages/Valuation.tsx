@@ -41,7 +41,7 @@ const AREA_AGENT: Record<string, string> = {
 }
 
 export function Valuation() {
-  useDocumentTitle('Valuation')
+  useDocumentTitle('Định giá')
   const { addEnquiry } = useStore()
   const [d, setD] = useState<Draft>(loadDraft)
   const [errors, setErrors] = useState<FieldErrors>({})
@@ -95,10 +95,10 @@ export function Valuation() {
         <Container className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_28rem] lg:gap-16">
           <form noValidate onSubmit={submit} className="min-w-0 space-y-10" aria-describedby="valuation-note">
             <fieldset className="space-y-6">
-              <legend className="mb-6 text-2xl font-medium tracking-[-0.03em]">1. Your home</legend>
+              <legend className="mb-6 text-2xl font-medium tracking-[-0.03em]">1. Nhà của bạn</legend>
               <div className="grid gap-5 sm:grid-cols-2">
                 <div data-field="area">
-                  <Field label="Neighbourhood" error={errors.area}>
+                  <Field label="Khu vực" error={errors.area}>
                     {(p) => (
                       <Select value={d.area} onChange={(e) => set('area', e.target.value)} {...p}>
                         {VALUATION_AREAS.map((a) => (
@@ -153,7 +153,7 @@ export function Valuation() {
                 <Segmented label="Condition" className="flex flex-wrap" options={VALUATION.conditions} value={d.condition} onChange={(v) => set('condition', v)} />
               </div>
               <fieldset>
-                <legend className="label mb-1.5 text-ink-2">Extras</legend>
+                <legend className="label mb-1.5 text-ink-2">Yếu tố thêm</legend>
                 <div className="grid sm:grid-cols-2">
                   {VALUATION.extras.map((x) => (
                     <Checkbox
@@ -168,14 +168,14 @@ export function Valuation() {
             </fieldset>
 
             <fieldset className="space-y-5 border-t border-ink pt-8">
-              <legend className="float-left mb-5 w-full text-2xl font-medium tracking-[-0.03em]">2. Book an in-person valuation</legend>
+              <legend className="float-left mb-5 w-full text-2xl font-medium tracking-[-0.03em]">2. Đặt lịch định giá tại nhà</legend>
               <p className="text-ink-2">Free and without obligation. {agent.name} will call within one working day to arrange a visit.</p>
               {status === 'error' && error && <FormMessage tone="error">{error}</FormMessage>}
               {status === 'done' && result ? (
                 <FormMessage tone="success">
-                  <p className="font-medium">Valuation booked</p>
+                  <p className="font-medium">Đã đặt lịch định giá</p>
                   <p className="mt-1">
-                    Reference <strong className="font-semibold tabular">{result.reference}</strong>. Our indicative range is {money(result.estimate.low)} to {money(result.estimate.high)}; {agent.name} will refine it after seeing the home.
+                    Mã tham chiếu <strong className="font-semibold tabular">{result.reference}</strong>. Khoảng giá tham khảo là {money(result.estimate.low)} đến {money(result.estimate.high)}; {agent.name} sẽ tinh chỉnh sau khi xem nhà.
                   </p>
                 </FormMessage>
               ) : (
@@ -198,7 +198,7 @@ export function Valuation() {
                     </div>
                   </div>
                   <Button type="submit" size="lg" loading={status === 'sending'}>
-                    {status === 'sending' ? 'Booking' : 'Book my valuation'}
+                    {status === 'sending' ? 'Booking' : 'Đặt lịch định giá'}
                   </Button>
                 </>
               )}
@@ -208,7 +208,7 @@ export function Valuation() {
             </fieldset>
           </form>
 
-          <aside aria-label="Instant estimate" className="lg:sticky lg:top-6 lg:self-start">
+          <aside aria-label="Ước tính nhanh" className="lg:sticky lg:top-6 lg:self-start">
             <div className="on-dark bg-night p-6 text-white sm:p-8">
               <p className="text-sm text-night-muted">Instant estimate, {area.label}</p>
               <div aria-live="polite" aria-atomic="true">
@@ -220,7 +220,7 @@ export function Valuation() {
                     </p>
                   </>
                 ) : (
-                  <p className="mt-3 text-xl">Enter a floor area between 250 and 30,000 sq ft to see an estimate.</p>
+                  <p className="mt-3 text-xl">Nhập diện tích từ 30 tới 500 m² để xem ước tính.</p>
                 )}
               </div>
               {live && (
@@ -237,17 +237,17 @@ export function Valuation() {
               )}
               <dl className="mt-8 grid grid-cols-2 gap-4 border-t border-night-line pt-6 text-sm">
                 <div>
-                  <dt className="text-night-muted">Your $/sq ft</dt>
+                  <dt className="text-night-muted">Giá mỗi m² của bạn</dt>
                   <dd className="mt-1 text-lg tabular">{live ? money(live.psf) : '—'}</dd>
                 </div>
                 <div>
-                  <dt className="text-night-muted">Area median</dt>
+                  <dt className="text-night-muted">Trung vị khu vực</dt>
                   <dd className="mt-1 text-lg tabular">{money(area.psf)}</dd>
                 </div>
               </dl>
             </div>
             <div className="mt-4 border border-ink p-5">
-              <p className="mb-4 text-sm text-muted">Your local valuer</p>
+              <p className="mb-4 text-sm text-muted">Chuyên viên định giá khu vực</p>
               <AgentMini id={agent.id} />
             </div>
           </aside>

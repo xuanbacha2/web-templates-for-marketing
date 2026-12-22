@@ -74,7 +74,7 @@ export function SearchBar({
     onSubmit()
   }
   return (
-    <form role="search" aria-label="Property search" onSubmit={submit} className={cx('on-dark bg-night text-white', className)}>
+    <form role="search" aria-label="Tìm bất động sản" onSubmit={submit} className={cx('on-dark bg-night text-white', className)}>
       <div className="mx-auto grid max-w-[1440px] grid-cols-2 gap-x-6 gap-y-5 px-4 py-6 sm:px-8 md:grid-cols-4 lg:grid-cols-[repeat(4,minmax(0,1fr))_minmax(9rem,0.9fr)] lg:gap-x-[2.6%] lg:px-[4.2%] lg:py-0">
         <BarSelect className="lg:h-[7rem]" label={SEARCH_BAR.location} value={value.location} onChange={(location) => set({ location })} options={LOCATIONS} />
         <BarSelect className="lg:h-[7rem]" label={SEARCH_BAR.price} value={value.price} onChange={(price) => set({ price })} options={PRICE_BANDS[value.mode]} />

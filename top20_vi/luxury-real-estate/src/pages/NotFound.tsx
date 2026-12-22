@@ -4,20 +4,20 @@ import { Container } from '../components/Layout'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function NotFound() {
-  useDocumentTitle('Page not found')
+  useDocumentTitle('Không tìm thấy trang')
   return (
     <div className="bg-signal">
       <Header />
       <Container className="flex min-h-[70svh] flex-col justify-end pt-16 pb-16">
-        <p className="text-lead">Error 404</p>
-        <h1 className="font-display text-mega -ml-[0.06em] animate-rise">No address</h1>
-        <p className="mt-6 max-w-lg text-lead">This page has moved or never existed. The listing may have sold. Try a search instead.</p>
+        <p className="text-lead">Lỗi 404</p>
+        <h1 className="font-display text-mega -ml-[0.06em] animate-rise">Không có địa chỉ</h1>
+        <p className="mt-6 max-w-lg text-lead">Trang đã chuyển chỗ hoặc chưa từng có. Có thể căn nhà đã bán. Hãy thử tìm kiếm.</p>
         <div className="mt-8 flex flex-wrap gap-3">
           <ButtonLink to="/search" size="lg">
-            Search listings
+            Tìm bất động sản
           </ButtonLink>
           <ButtonLink to="/" size="lg" variant="outline">
-            Go home
+            Về trang chủ
           </ButtonLink>
         </div>
       </Container>

@@ -7,20 +7,20 @@ import { EMAIL_RE } from './validation'
 
 export const VALUATION_AREAS = [
   { id: 'west-end', label: 'West End', psf: 1180 },
-  { id: 'coal-harbour', label: 'Coal Harbour', psf: 1540 },
+  { id: 'coal-harbour', label: 'Thủ Thiêm', psf: 1540 },
   { id: 'yaletown', label: 'Yaletown', psf: 1320 },
-  { id: 'kitsilano', label: 'Kitsilano', psf: 1260 },
-  { id: 'british-properties', label: 'British Properties', psf: 1020 },
-  { id: 'dundarave', label: 'Dundarave', psf: 1380 },
-  { id: 'lonsdale', label: 'Central Lonsdale', psf: 940 },
-  { id: 'whistler', label: 'Whistler Village', psf: 1110 },
-  { id: 'victoria', label: 'Downtown Victoria', psf: 760 },
+  { id: 'kitsilano', label: 'Thảo Điền', psf: 1260 },
+  { id: 'british-properties', label: 'Thảo Điền', psf: 1020 },
+  { id: 'dundarave', label: 'Thảo Điền', psf: 1380 },
+  { id: 'lonsdale', label: 'Thủ Thiêm', psf: 940 },
+  { id: 'whistler', label: 'Tây Hồ', psf: 1110 },
+  { id: 'victoria', label: 'Hoàn Kiếm', psf: 760 },
 ] as const
 
 export const VALUATION_TYPES = [
   { id: 'condo', label: 'Condo', factor: 1 },
-  { id: 'townhouse', label: 'Townhouse', factor: 0.97 },
-  { id: 'house', label: 'Detached house', factor: 1.12 },
+  { id: 'townhouse', label: 'Nhà phố', factor: 0.97 },
+  { id: 'house', label: 'Biệt thự nhà vườn', factor: 1.12 },
   { id: 'penthouse', label: 'Penthouse', factor: 1.28 },
 ] as const
 
@@ -60,23 +60,23 @@ export function validateValuation(raw: Record<string, unknown>): {
   const s = (v: unknown) => (typeof v === 'string' ? v.trim() : '')
   const n = (v: unknown) => (typeof v === 'number' ? v : s(v) === '' ? NaN : Number(s(v)))
   const area = s(raw.area)
-  if (!VALUATION_AREAS.some((a) => a.id === area)) errors.area = 'Choose your neighbourhood.'
+  if (!VALUATION_AREAS.some((a) => a.id === area)) errors.area = 'Chọn khu vực.'
   const type = s(raw.type)
-  if (!VALUATION_TYPES.some((t) => t.id === type)) errors.type = 'Choose the type of home.'
+  if (!VALUATION_TYPES.some((t) => t.id === type)) errors.type = 'Chọn loại nhà.'
   const sqft = n(raw.sqft)
-  if (!Number.isFinite(sqft) || sqft < 250 || sqft > 30000) errors.sqft = 'Enter the floor area in square feet (250–30,000).'
+  if (!Number.isFinite(sqft) || sqft < 250 || sqft > 30000) errors.sqft = 'Nhập diện tích (30–500 m²).'
   const beds = n(raw.beds)
-  if (!Number.isInteger(beds) || beds < 0 || beds > 12) errors.beds = 'Choose the number of bedrooms.'
+  if (!Number.isInteger(beds) || beds < 0 || beds > 12) errors.beds = 'Chọn số phòng ngủ.'
   const baths = n(raw.baths)
-  if (!Number.isInteger(baths) || baths < 1 || baths > 12) errors.baths = 'Choose the number of bathrooms.'
+  if (!Number.isInteger(baths) || baths < 1 || baths > 12) errors.baths = 'Chọn số phòng tắm.'
   const condition = s(raw.condition)
-  if (!(condition in CONDITION)) errors.condition = 'Choose the condition.'
+  if (!(condition in CONDITION)) errors.condition = 'Chọn tình trạng.'
   const extras = Array.isArray(raw.extras) ? raw.extras.filter((e): e is string => typeof e === 'string' && e in EXTRAS) : []
   const name = s(raw.name)
-  if (name.length < 2) errors.name = 'Enter your name.'
+  if (name.length < 2) errors.name = 'Nhập tên của bạn.'
   const email = s(raw.email)
-  if (!EMAIL_RE.test(email)) errors.email = 'Enter a valid email address.'
+  if (!EMAIL_RE.test(email)) errors.email = 'Nhập email hợp lệ.'
   const address = s(raw.address)
-  if (address.length < 5) errors.address = 'Enter the street address.'
+  if (address.length < 5) errors.address = 'Nhập địa chỉ.'
   return { value: { area, type, sqft, beds, baths, condition, extras, name, email, address }, errors }
 }

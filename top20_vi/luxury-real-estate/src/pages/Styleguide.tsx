@@ -60,9 +60,9 @@ const COLOURS: { group: string; items: { name: string; hex: string; use: string 
 const TYPE = [
   { name: 'text-mega', cls: 'font-display text-mega', sample: 'Crestmoor', note: 'Hero wordmark, about word. 68–212px, -0.055em' },
   { name: 'text-display', cls: 'font-display text-display', sample: 'Listings', note: 'Page and section words. 52–176px' },
-  { name: 'text-title', cls: 'font-display text-title tracking-[-0.05em]', sample: 'Similar homes', note: 'Sub-sections. 32–60px' },
+  { name: 'text-title', cls: 'font-display text-title tracking-[-0.05em]', sample: 'Căn tương tự', note: 'Sub-sections. 32–60px' },
   { name: 'text-lead', cls: 'text-lead', sample: 'We help clients find, sell and invest in property.', note: '17–20px, 1.3' },
-  { name: 'heading', cls: 'text-2xl font-medium tracking-[-0.03em]', sample: 'Key facts', note: '24px medium' },
+  { name: 'heading', cls: 'text-2xl font-medium tracking-[-0.03em]', sample: 'Thông tin chính', note: '24px medium' },
   { name: 'body', cls: 'text-base', sample: 'Set back from a quiet crescent behind a screen of mature firs.', note: '16px, 1.5' },
   { name: 'small', cls: 'text-sm text-muted', sample: 'British Properties, 4821 Woodburn Road', note: '14px muted' },
   { name: 'label', cls: 'label', sample: 'Number of rooms', note: '13px medium' },
@@ -472,14 +472,14 @@ export function Styleguide() {
           </Row>
           <Row label="Empty">
             <div className="w-full">
-              <EmptyState icon={<Heart className="size-8" aria-hidden />} title="No saved homes" body="Tap the heart on any listing to keep it here." action={<Button size="sm">Browse listings</Button>} />
+              <EmptyState icon={<Heart className="size-8" aria-hidden />} title="No saved homes" body="Tap the heart on any listing to keep it here." action={<Button size="sm">Xem tin đăng</Button>} />
             </div>
           </Row>
         </Block>
 
         <Block id="data" title="Data">
           <div className="grid gap-10 lg:grid-cols-2">
-            <LineChart title="Price index, 12 months" labels={MONTHS} highlight="coal-harbour" series={AREA_INSIGHTS.map((a) => ({ id: a.id, name: a.name, values: a.index }))} />
+            <LineChart title="Price index, 12 tháng" labels={MONTHS} highlight="coal-harbour" series={AREA_INSIGHTS.map((a) => ({ id: a.id, name: a.name, values: a.index }))} />
             <div className="space-y-8">
               <div className="grid grid-cols-2 gap-6">
                 <Stat value="$9.8B" label="Sold since 2004" />

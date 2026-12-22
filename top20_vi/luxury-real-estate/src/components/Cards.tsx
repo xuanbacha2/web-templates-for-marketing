@@ -134,7 +134,7 @@ export function DevelopmentCard({ d, className, ...rest }: { d: Development; cla
     <article className={cx('group relative flex flex-col', className)} {...rest}>
       <div className="relative">
         <Photo image={d.image} className="photo-zoom aspect-[3/4]" sizes="(min-width: 1024px) 33vw, 100vw" />
-        <Badge tone={d.stage === 'Move-in ready' ? 'signal' : 'ink'} className="absolute top-3 left-3">
+        <Badge tone={d.stage === 'Nhận nhà ngay' ? 'signal' : 'ink'} className="absolute top-3 left-3">
           {d.stage}
         </Badge>
       </div>

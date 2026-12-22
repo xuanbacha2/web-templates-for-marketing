@@ -3,7 +3,7 @@
 /* Design tokens. Every colour, font, radius, shadow and motion value the site
    uses is declared here and documented live at /styleguide. */
 @theme {
-  --font-sans: 'Inter Tight', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-sans: 'Be Vietnam Pro', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   /* Paper and ink */
   --color-paper: #f2f1ee;

@@ -88,7 +88,7 @@ export function EnquiryForm({ kind, subject, to, listingId, developmentId, agent
     return (
       <div className={cx('space-y-4', className)}>
         <FormMessage tone="success">
-          <p className="font-medium">{viewing ? 'Viewing requested' : 'Message sent'}</p>
+          <p className="font-medium">{viewing ? 'Đã gửi yêu cầu xem nhà' : 'Đã gửi lời nhắn'}</p>
           <p className="mt-1">
             {to} will reply within one working day{viewing ? ` to confirm ${formatDate(form.date)} at ${form.time}` : ''}. Your reference is <strong className="font-semibold tabular">{reference}</strong>.
           </p>
@@ -101,7 +101,7 @@ export function EnquiryForm({ kind, subject, to, listingId, developmentId, agent
             setForm((f) => ({ ...f, message: defaultMessage, time: '' }))
           }}
         >
-          Send another
+          Gửi yêu cầu khác
         </Button>
       </div>
     )
@@ -147,7 +147,7 @@ export function EnquiryForm({ kind, subject, to, listingId, developmentId, agent
       <Button type="submit" size="lg" loading={status === 'sending'} className="w-full">
         {status === 'sending' ? 'Sending' : submitLabel}
       </Button>
-      <p className="text-xs text-muted">We use your details only to reply to this enquiry.</p>
+      <p className="text-xs text-muted">Chúng tôi chỉ dùng thông tin của bạn để trả lời yêu cầu này.</p>
     </form>
   )
 }

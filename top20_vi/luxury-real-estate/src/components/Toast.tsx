@@ -29,7 +29,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
             >
               <CheckCircle2 className="size-4 shrink-0 text-signal" aria-hidden />
               <span className="text-[0.9375rem]">{toast.message}</span>
-              <button type="button" aria-label="Dismiss" onClick={() => setToast(null)} className="ml-1 inline-flex size-10 items-center justify-center hover:bg-white/10">
+              <button type="button" aria-label="Đóng" onClick={() => setToast(null)} className="ml-1 inline-flex size-10 items-center justify-center hover:bg-white/10">
                 <X className="size-4" />
               </button>
             </motion.div>

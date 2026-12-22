@@ -68,7 +68,7 @@ export function Header({ inset = false }: { inset?: boolean }) {
     <header className="relative z-30">
       <div className={cx('mx-auto flex max-w-[1440px] items-center gap-6 px-4 pt-4 sm:px-8 lg:pt-5', inset ? 'lg:pr-[7.5%] lg:pl-[29.5%]' : 'lg:px-[4.2%]')}>
         <Logo className={cx(inset && 'lg:hidden')} />
-        <nav aria-label="Main" className={cx('ml-auto hidden items-center lg:flex', inset ? 'flex-1 justify-between gap-4' : 'gap-x-[clamp(1.5rem,3.4vw,3.5rem)]')}>
+        <nav aria-label="Điều hướng chính" className={cx('ml-auto hidden items-center lg:flex', inset ? 'flex-1 justify-between gap-4' : 'gap-x-[clamp(1.5rem,3.4vw,3.5rem)]')}>
           {inset && <Logo />}
           {NAV.map((item) => (
             <NavLink
@@ -83,7 +83,7 @@ export function Header({ inset = false }: { inset?: boolean }) {
         </nav>
         <div className="ml-auto flex items-center gap-1 lg:hidden">
           <SavedLink />
-          <IconButton aria-label="Open menu" aria-expanded={open} onClick={() => setOpen(true)} className="hover:bg-ink/10">
+          <IconButton aria-label="Mở menu" aria-expanded={open} onClick={() => setOpen(true)} className="hover:bg-ink/10">
             <Menu className="size-6" />
           </IconButton>
         </div>
@@ -111,7 +111,7 @@ function DrawerPanel({ onClose }: { onClose: () => void }) {
         ref={ref}
         role="dialog"
         aria-modal="true"
-        aria-label="Menu"
+        aria-label="Menu website"
         initial={{ x: '100%' }}
         animate={{ x: 0 }}
         exit={{ x: '100%' }}
@@ -120,12 +120,12 @@ function DrawerPanel({ onClose }: { onClose: () => void }) {
       >
         <div className="flex items-center justify-between">
           <Logo />
-          <IconButton aria-label="Close menu" onClick={onClose} className="hover:bg-ink/10">
+          <IconButton aria-label="Đóng menu" onClick={onClose} className="hover:bg-ink/10">
             <X className="size-6" />
           </IconButton>
         </div>
-        <nav aria-label="Menu" className="mt-10 flex flex-col">
-          {[...NAV, { to: '/valuation', label: 'Valuation' }, { to: '/saved', label: 'Saved' }].map((item) => (
+        <nav aria-label="Menu website" className="mt-10 flex flex-col">
+          {[...NAV, { to: '/valuation', label: 'Định giá' }, { to: '/saved', label: 'Saved' }].map((item) => (
             <NavLink
               key={item.to}
               to={item.to}

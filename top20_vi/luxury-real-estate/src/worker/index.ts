@@ -76,7 +76,7 @@ app.post('/api/subscribe', async (c) => {
   return c.json({ ok: true }, 201)
 })
 
-app.all('/api/*', (c) => c.json({ error: 'Not found' }, 404))
+app.all('/api/*', (c) => c.json({ error: 'Không tìm thấy' }, 404))
 
 app.all('*', (c) => c.env.ASSETS.fetch(c.req.raw))
 

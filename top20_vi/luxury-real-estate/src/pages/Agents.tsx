@@ -56,14 +56,14 @@ export function Agents() {
               <label htmlFor="agent-q" className="label mb-1.5 block text-ink-2">
                 Name
               </label>
-              <Input id="agent-q" type="search" placeholder="Search by name" value={q} onChange={(e) => update({ q: e.target.value })} />
+              <Input id="agent-q" type="search" placeholder="Tìm theo tên" value={q} onChange={(e) => update({ q: e.target.value })} />
             </div>
             <div>
               <label htmlFor="agent-office" className="label mb-1.5 block text-ink-2">
-                Office
+                Văn phòng
               </label>
               <Select id="agent-office" value={office} onChange={(e) => update({ office: e.target.value })}>
-                <option value="all">All offices</option>
+                <option value="all">Tất cả văn phòng</option>
                 {OFFICES.map((o) => (
                   <option key={o.id} value={o.id}>
                     {o.name}
@@ -76,16 +76,16 @@ export function Agents() {
                 Language
               </label>
               <Select id="agent-lang" value={language} onChange={(e) => update({ language: e.target.value })}>
-                <option value="any">Any language</option>
+                <option value="any">Mọi ngôn ngữ</option>
                 {LANGUAGES.map((l) => (
                   <option key={l}>{l}</option>
                 ))}
               </Select>
             </div>
           </div>
-          <div role="group" aria-label="Specialty" className="flex flex-wrap gap-2 py-5">
+          <div role="group" aria-label="Chuyên môn" className="flex flex-wrap gap-2 py-5">
             <Chip active={!specialty} onClick={() => update({ specialty: '' })}>
-              All specialties
+              Mọi chuyên môn
             </Chip>
             {SPECIALTIES.map((s) => (
               <Chip key={s} active={specialty === s} onClick={() => update({ specialty: specialty === s ? '' : s })}>
@@ -108,13 +108,13 @@ export function Agents() {
               ))}
             </ul>
           ) : (
-            <EmptyState icon={<SearchX className="size-8" aria-hidden />} title="No agents match" body="Clear a filter or call the downtown office and we will introduce you." action={<Button onClick={() => setParams({})}>Clear filters</Button>} />
+            <EmptyState icon={<SearchX className="size-8" aria-hidden />} title="No agents match" body="Clear a filter or call the downtown office and we will introduce you." action={<Button onClick={() => setParams({})}>Xoá bộ lọc</Button>} />
           )}
         </Container>
       </Section>
-      <section aria-label="Offices" className="on-dark bg-night py-16 text-white sm:py-20">
+      <section aria-label="Văn phòng" className="on-dark bg-night py-16 text-white sm:py-20">
         <Container>
-          <h2 className="font-display text-title mb-10 tracking-[-0.05em]">Offices</h2>
+          <h2 className="font-display text-title mb-10 tracking-[-0.05em]">Văn phòngs</h2>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {OFFICES.map((o) => (
               <div key={o.id} className="border-t border-night-line pt-4">
@@ -136,7 +136,7 @@ export function Agents() {
 export function AgentProfile() {
   const { id } = useParams()
   const a = AGENTS.find((x) => x.id === id)
-  useDocumentTitle(a?.name ?? 'Not found')
+  useDocumentTitle(a?.name ?? 'Không tìm thấy')
   if (!a) return <NotFound />
   const office = OFFICES.find((o) => o.id === a.office)!
   const listings = LISTINGS.filter((l) => l.agent === a.id)
@@ -146,7 +146,7 @@ export function AgentProfile() {
         <Header />
         <Container className="pt-8 pb-10 sm:pt-12">
           <Link to="/agents" className="link-line inline-flex min-h-10 items-center gap-1.5 text-[0.9375rem]">
-            <ArrowLeft className="size-4" aria-hidden /> All agents
+            <ArrowLeft className="size-4" aria-hidden /> Tất cả chuyên viên
           </Link>
           <div className="mt-6 grid gap-8 md:grid-cols-[minmax(0,20rem)_1fr] md:items-end lg:gap-12">
             <Photo image={a.image} eager className="aspect-[4/5] w-full max-w-[20rem]" />
@@ -180,17 +180,17 @@ export function AgentProfile() {
               <p className="text-lg text-ink-2">{a.bio}</p>
               <dl className="grid gap-4 pt-4 sm:grid-cols-2">
                 <div>
-                  <dt className="text-sm text-muted">Specialties</dt>
+                  <dt className="text-sm text-muted">Chuyên môn</dt>
                   <dd className="mt-1">{a.specialties.join(', ')}</dd>
                 </div>
                 <div>
-                  <dt className="text-sm text-muted">Languages</dt>
+                  <dt className="text-sm text-muted">Ngôn ngữ</dt>
                   <dd className="mt-1">{a.languages.join(', ')}</dd>
                 </div>
               </dl>
             </div>
             <div>
-              <h2 className="mb-6 text-2xl font-medium tracking-[-0.03em]">Current listings</h2>
+              <h2 className="mb-6 text-2xl font-medium tracking-[-0.03em]">Tin đang đăng</h2>
               {listings.length ? (
                 <div className="grid gap-x-6 gap-y-10 sm:grid-cols-2">
                   {listings.map((l) => (

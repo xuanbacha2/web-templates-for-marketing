@@ -37,7 +37,7 @@ export function About() {
           <Photo image="aboutFacade" className="aspect-[1/1.1]" />
         </Container>
       </Section>
-      <section aria-label="Values" className="on-dark bg-night py-16 text-white sm:py-20">
+      <section aria-label="Giá trị" className="on-dark bg-night py-16 text-white sm:py-20">
         <Container className="grid gap-8 md:grid-cols-3">
           {ABOUT.values.map((v, i) => (
             <div key={v.title} className="border-t border-night-line pt-5">
@@ -50,7 +50,7 @@ export function About() {
       </section>
       <Section>
         <Container>
-          <h2 className="font-display text-title mb-10 tracking-[-0.05em]">Partners</h2>
+          <h2 className="font-display text-title mb-10 tracking-[-0.05em]">Cổ đông góp vốn</h2>
           <div className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
             {AGENTS.filter((a) => /broker|Partner|director|lead/i.test(a.role)).map((a) => (
               <AgentCard key={a.id} a={a} />

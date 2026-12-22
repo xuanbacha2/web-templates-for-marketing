@@ -30,7 +30,7 @@ export function Saved() {
         aside={
           !empty && (
             <Button variant="outline" size="sm" onClick={() => setConfirm('all')}>
-              Clear everything
+              Xoá tất cả
             </Button>
           )
         }
@@ -48,7 +48,7 @@ export function Saved() {
                 ))}
               </div>
             ) : (
-              <EmptyState icon={<Heart className="size-8" aria-hidden />} title="No saved homes" body={SAVED.homesEmpty} action={<ButtonLink to="/search">Browse listings</ButtonLink>} />
+              <EmptyState icon={<Heart className="size-8" aria-hidden />} title="No saved homes" body={SAVED.homesEmpty} action={<ButtonLink to="/search">Xem tin đăng</ButtonLink>} />
             )}
           </section>
 
@@ -76,11 +76,11 @@ export function Saved() {
                         aria-pressed={s.alert}
                         onClick={() => {
                           updateSearch(s.id, { alert: !s.alert })
-                          toast(s.alert ? 'Alerts off for this search' : s.email ? `Alerts on, to ${s.email}` : 'Alerts on')
+                          toast(s.alert ? 'Đã tắt thông báo cho tìm kiếm này' : s.email ? `Alerts on, to ${s.email}` : 'Đang bật thông báo')
                         }}
                       >
                         {s.alert ? <Bell className="size-4" aria-hidden /> : <BellOff className="size-4" aria-hidden />}
-                        {s.alert ? 'Alerts on' : 'Alerts off'}
+                        {s.alert ? 'Đang bật thông báo' : 'Đã tắt thông báo'}
                       </Button>
                       <ButtonLink to={searchHref(s.search)} variant="outline" size="sm">
                         <Search className="size-4" aria-hidden /> Run
@@ -93,7 +93,7 @@ export function Saved() {
                 })}
               </ul>
             ) : (
-              <EmptyState icon={<Search className="size-8" aria-hidden />} title="No saved searches" body={SAVED.searchesEmpty} action={<ButtonLink to="/search">Start a search</ButtonLink>} />
+              <EmptyState icon={<Search className="size-8" aria-hidden />} title="No saved searches" body={SAVED.searchesEmpty} action={<ButtonLink to="/search">Bắt đầu tìm kiếm</ButtonLink>} />
             )}
           </section>
 
@@ -127,8 +127,8 @@ export function Saved() {
       <Modal
         open={!!confirm}
         onClose={() => setConfirm(null)}
-        title={confirm === 'all' ? 'Clear everything saved?' : 'Delete this search?'}
-        description={confirm === 'all' ? 'Saved homes, searches and your enquiry list will be removed from this device.' : confirm ? `“${confirm.name}” and its alerts will be removed.` : undefined}
+        title={confirm === 'all' ? 'Xoá tất cả saved?' : 'Xoá tìm kiếm này?'}
+        description={confirm === 'all' ? 'Nhà đã lưu, tìm kiếm và danh sách yêu cầu sẽ bị xoá khỏi máy này.' : confirm ? `“${confirm.name}” and its alerts will be removed.` : undefined}
       >
         <div className="flex justify-end gap-3">
           <Button variant="ghost" onClick={() => setConfirm(null)} data-autofocus>
@@ -141,12 +141,12 @@ export function Saved() {
                 toast('Cleared')
               } else if (confirm) {
                 removeSearch(confirm.id)
-                toast('Search deleted')
+                toast('Đã xoá tìm kiếm')
               }
               setConfirm(null)
             }}
           >
-            {confirm === 'all' ? 'Clear everything' : 'Delete search'}
+            {confirm === 'all' ? 'Xoá tất cả' : 'Xoá tìm kiếm'}
           </Button>
         </div>
       </Modal>

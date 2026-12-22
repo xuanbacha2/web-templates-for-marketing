@@ -14,7 +14,7 @@ import { searchHref } from '../lib/search'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function Insights() {
-  useDocumentTitle('Market insights')
+  useDocumentTitle('Thị trường')
   const [params, setParams] = useSearchParams()
   const area = AREA_INSIGHTS.find((a) => a.id === params.get('area')) ?? AREA_INSIGHTS[0]
   const pick = (id: string) => setParams({ area: id }, { replace: true, preventScrollReset: true })
@@ -23,7 +23,7 @@ export function Insights() {
       <PageHero title="Market" lead="Prices, days on market and stock for the neighbourhoods we sell in, from our own sales and listings. Sample figures in this template." />
       <Section className="pt-10 sm:pt-14">
         <Container>
-          <div role="group" aria-label="Neighbourhood" className="mb-10 flex flex-wrap gap-2">
+          <div role="group" aria-label="Khu vực" className="mb-10 flex flex-wrap gap-2">
             {AREA_INSIGHTS.map((a) => (
               <Chip key={a.id} active={a.id === area.id} onClick={() => pick(a.id)}>
                 {a.name}
@@ -34,11 +34,11 @@ export function Insights() {
             <div className="min-w-0">
               <h2 className="font-display text-title tracking-[-0.05em]">{area.name}</h2>
               <p className="mt-3 text-ink-2">
-                Price index over twelve months, where 100 is last December. Other neighbourhoods are drawn in grey.
+                Chỉ số giá mười hai tháng, 100 là tháng 12 năm trước. Khu khác vẽ màu xám.
               </p>
               <LineChart
                 className="mt-8"
-                title="Price index, 12 months"
+                title="Price index, 12 tháng"
                 labels={MONTHS}
                 highlight={area.id}
                 series={AREA_INSIGHTS.map((a) => ({ id: a.id, name: a.name, values: a.index }))}
@@ -51,8 +51,8 @@ export function Insights() {
               <Stat value={String(area.listings)} label="Homes for sale" />
               <Stat value={money(area.psf)} label="Per square foot" />
               <div className="flex flex-col justify-end gap-1 border-t border-ink pt-4">
-                <ArrowLink to={searchHref({ location: area.location })}>Homes in this area</ArrowLink>
-                <ArrowLink to="/valuation">Value your home</ArrowLink>
+                <ArrowLink to={searchHref({ location: area.location })}>Nhà trong khu này</ArrowLink>
+                <ArrowLink to="/valuation">Định giá nhà bạn</ArrowLink>
               </div>
             </div>
           </div>
@@ -62,14 +62,14 @@ export function Insights() {
       <Section className="border-t border-line">
         <Container className="grid gap-12 lg:grid-cols-2 lg:gap-16">
           <Reveal>
-            <h2 className="mb-6 text-2xl font-medium tracking-[-0.03em]">Twelve-month change</h2>
+            <h2 className="mb-6 text-2xl font-medium tracking-[-0.03em]">Thay đổi 12 tháng</h2>
             <BarList
               rows={[...AREA_INSIGHTS].sort((a, b) => b.change - a.change).map((a) => ({ id: a.id, label: a.name, value: a.change, active: a.id === area.id }))}
               format={(n) => `${n > 0 ? '+' : ''}${n.toFixed(1)}%`}
             />
           </Reveal>
           <Reveal delay={0.05}>
-            <h2 className="mb-6 text-2xl font-medium tracking-[-0.03em]">Days on market</h2>
+            <h2 className="mb-6 text-2xl font-medium tracking-[-0.03em]">Ngày trên thị trường</h2>
             <BarList rows={[...AREA_INSIGHTS].sort((a, b) => a.days - b.days).map((a) => ({ id: a.id, label: a.name, value: a.days, active: a.id === area.id }))} format={(n) => `${n} days`} />
           </Reveal>
         </Container>
@@ -77,20 +77,20 @@ export function Insights() {
 
       <Section className="border-t border-line">
         <Container>
-          <h2 className="font-display text-title mb-8 tracking-[-0.05em]">All neighbourhoods</h2>
+          <h2 className="font-display text-title mb-8 tracking-[-0.05em]">Tất cả khu vực</h2>
           <div className="relative overflow-x-auto">
             <table className="w-full min-w-[40rem] text-left">
-              <caption className="sr-only">Market figures by neighbourhood</caption>
+              <caption className="sr-only">Số liệu thị trường theo khu</caption>
               <thead>
                 <tr className="border-b border-ink text-sm text-muted">
-                  <th scope="col" className="py-3 font-normal">Neighbourhood</th>
+                  <th scope="col" className="py-3 font-normal">Khu vực</th>
                   <th scope="col" className="py-3 text-right font-normal">Median</th>
-                  <th scope="col" className="py-3 text-right font-normal">Per sq ft</th>
-                  <th scope="col" className="py-3 text-right font-normal">12 months</th>
+                  <th scope="col" className="py-3 text-right font-normal">Mỗi m²</th>
+                  <th scope="col" className="py-3 text-right font-normal">12 tháng</th>
                   <th scope="col" className="py-3 text-right font-normal">Days</th>
                   <th scope="col" className="py-3 text-right font-normal">For sale</th>
                   <th scope="col" className="py-3 pl-6 font-normal">
-                    <span className="sr-only">Trend</span>
+                    <span className="sr-only">Xu hướng</span>
                   </th>
                 </tr>
               </thead>
@@ -124,8 +124,8 @@ export function Insights() {
       <Section className="border-t border-line">
         <Container className="grid gap-10 lg:grid-cols-[minmax(0,22rem)_1fr] lg:gap-16">
           <div>
-            <h2 className="font-display text-title tracking-[-0.05em]">Reports</h2>
-            <p className="mt-4 text-ink-2">Our quarterly reading of the market, written by the partners.</p>
+            <h2 className="font-display text-title tracking-[-0.05em]">Báo cáo</h2>
+            <p className="mt-4 text-ink-2">Góc nhìn thị trường mỗi quý do các cổ đông góp vốn viết.</p>
           </div>
           <Accordion
             defaultOpen={REPORTS[0].id}

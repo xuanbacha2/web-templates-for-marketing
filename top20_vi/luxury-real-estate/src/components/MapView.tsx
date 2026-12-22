@@ -18,7 +18,7 @@ export function MapView({
   activeId,
   onSelect,
   className,
-  label = 'Map of listings',
+  label = 'Bản đồ tin đăng',
 }: {
   listings: Listing[]
   activeId: string | null
@@ -79,13 +79,13 @@ export function MapView({
               </Link>
               <p className="mt-1 font-medium tabular">{listingPrice(active)}</p>
             </div>
-            <IconButton aria-label="Close preview" size="sm" onClick={() => onSelect(null)}>
+            <IconButton aria-label="Đóng xem trước" size="sm" onClick={() => onSelect(null)}>
               <X className="size-4" />
             </IconButton>
           </motion.div>
         )}
       </AnimatePresence>
-      <p className="pointer-events-none absolute top-3 right-3 bg-paper/90 px-2 py-1 text-xs text-muted">Illustrative map</p>
+      <p className="pointer-events-none absolute top-3 right-3 bg-paper/90 px-2 py-1 text-xs text-muted">Bản đồ minh hoạ</p>
     </div>
   )
 }
@@ -133,12 +133,12 @@ function MapArt() {
 }
 
 const MAP_LABELS = [
-  { text: 'West Vancouver', x: 4, y: 28 },
-  { text: 'North Vancouver', x: 50, y: 27 },
-  { text: 'Whistler, 120 km', x: 60, y: 10 },
+  { text: 'Thủ Thiêm', x: 4, y: 28 },
+  { text: 'Phú Mỹ Hưng', x: 50, y: 27 },
+  { text: 'Hồ Tây, Hà Nội', x: 60, y: 10 },
   { text: 'Downtown', x: 49, y: 51 },
-  { text: 'English Bay', x: 5, y: 46 },
-  { text: 'Burrard Inlet', x: 76, y: 35 },
-  { text: 'Kitsilano', x: 32, y: 66 },
+  { text: 'Rạch Bến Nghé', x: 5, y: 46 },
+  { text: 'Sông Sài Gòn', x: 76, y: 35 },
+  { text: 'Thảo Điền', x: 32, y: 66 },
   { text: 'Victoria', x: 74, y: 92 },
 ]

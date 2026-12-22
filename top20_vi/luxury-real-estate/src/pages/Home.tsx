@@ -22,7 +22,7 @@ function Hero() {
   const setMode = (mode: Mode) => setSearch((s) => ({ ...s, mode, price: 'any', type: 'any', rooms: mode === 'commercial' ? 'any' : s.rooms }))
   return (
     <div className="relative">
-      <section aria-label="Introduction" className="relative isolate overflow-hidden bg-signal lg:h-[min(54vw,calc(100svh-7rem))] lg:min-h-[36rem]">
+      <section aria-label="Giới thiệu" className="relative isolate overflow-hidden bg-signal lg:h-[min(54vw,calc(100svh-7rem))] lg:min-h-[36rem]">
         <Header inset />
         {/* The headline sits behind the photograph so the towers cut into it, as in print. */}
         <h1 className="font-display text-mega relative z-0 mt-[24vw] px-4 sm:px-8 lg:absolute lg:top-[11.5%] lg:left-[35.2%] lg:mt-0 lg:px-0">
@@ -69,7 +69,7 @@ function About() {
             <Reveal delay={0.1} className="mt-10 max-w-[38rem] space-y-5 lg:mt-auto">
               <p className="text-[clamp(1.375rem,1.1rem+0.8vw,2rem)] leading-[1.15] tracking-[-0.025em]">{HOME.aboutLead}</p>
               <p className="text-ink-2">{HOME.aboutBody}</p>
-              <ArrowLink to="/about">More about how we work</ArrowLink>
+              <ArrowLink to="/about">Xem thêm cách chúng tôi làm</ArrowLink>
             </Reveal>
           </div>
           <Reveal delay={0.05}>
@@ -106,7 +106,7 @@ function Featured() {
 
 function Services() {
   return (
-    <section aria-label="Services" className="on-dark bg-night py-16 text-white sm:py-24">
+    <section aria-label="Dịch vụ" className="on-dark bg-night py-16 text-white sm:py-24">
       <Container>
         <Reveal className="mb-12 grid gap-6 lg:grid-cols-[1fr_minmax(0,26rem)] lg:items-end">
           <BigWord className="text-white">{HOME.servicesWord}</BigWord>
@@ -132,7 +132,7 @@ function Developments() {
   return (
     <Section label="New developments">
       <Container>
-        <SectionHeader word={HOME.developmentsWord} lead={HOME.developmentsLead} action={<ArrowLink to="/developments">All developments</ArrowLink>} />
+        <SectionHeader word={HOME.developmentsWord} lead={HOME.developmentsLead} action={<ArrowLink to="/developments">Tất cả dự án</ArrowLink>} />
         <div className="grid gap-x-6 gap-y-12 md:grid-cols-3">
           {DEVELOPMENTS.map((d, i) => (
             <Reveal key={d.id} delay={i * 0.06}>
@@ -149,7 +149,7 @@ function Team() {
   return (
     <Section label="Our agents" className="border-t border-line">
       <Container>
-        <SectionHeader word={HOME.teamWord} lead={HOME.teamLead} action={<ArrowLink to="/agents">Find an agent</ArrowLink>} />
+        <SectionHeader word={HOME.teamWord} lead={HOME.teamLead} action={<ArrowLink to="/agents">Tìm chuyên viên</ArrowLink>} />
         <div className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
           {AGENTS.slice(0, 4).map((a, i) => (
             <Reveal key={a.id} delay={i * 0.05}>
@@ -165,20 +165,20 @@ function Team() {
 function Market() {
   const rows = AREA_INSIGHTS.slice(0, 5)
   return (
-    <Section label="Market insights" className="border-t border-line">
+    <Section label="Thị trường" className="border-t border-line">
       <Container>
-        <SectionHeader word={HOME.insightsWord} lead={HOME.insightsLead} action={<ArrowLink to="/insights">Market insights</ArrowLink>} />
+        <SectionHeader word={HOME.insightsWord} lead={HOME.insightsLead} action={<ArrowLink to="/insights">Thị trường</ArrowLink>} />
         <Reveal>
           <div className="relative overflow-x-auto">
             <table className="w-full min-w-[36rem] text-left">
               <thead>
                 <tr className="border-b border-ink text-sm text-muted">
-                  <th scope="col" className="py-3 font-normal">Neighbourhood</th>
-                  <th scope="col" className="py-3 text-right font-normal">Median price</th>
-                  <th scope="col" className="py-3 text-right font-normal">12 months</th>
-                  <th scope="col" className="hidden py-3 text-right font-normal sm:table-cell">Days on market</th>
+                  <th scope="col" className="py-3 font-normal">Khu vực</th>
+                  <th scope="col" className="py-3 text-right font-normal">Giá trung vị</th>
+                  <th scope="col" className="py-3 text-right font-normal">12 tháng</th>
+                  <th scope="col" className="hidden py-3 text-right font-normal sm:table-cell">Ngày trên thị trường</th>
                   <th scope="col" className="py-3 pl-6 font-normal">
-                    <span className="sr-only">Trend</span>
+                    <span className="sr-only">Xu hướng</span>
                   </th>
                 </tr>
               </thead>
@@ -212,14 +212,14 @@ function Market() {
 
 function ValuationCta() {
   return (
-    <section aria-label="Valuation" className="bg-signal">
+    <section aria-label="Định giá" className="bg-signal">
       <Container className="grid gap-8 py-16 sm:py-20 lg:grid-cols-[1fr_auto] lg:items-end">
         <div>
           <h2 className="font-display text-title max-w-[14ch] tracking-[-0.05em]">{HOME.valuationTitle}</h2>
           <p className="mt-4 max-w-xl text-lead">{HOME.valuationBody}</p>
         </div>
         <ButtonLink to="/valuation" size="lg" variant="solid">
-          Value my home
+          Định giá nhà tôi
           <ArrowRight className="size-5" aria-hidden />
         </ButtonLink>
       </Container>

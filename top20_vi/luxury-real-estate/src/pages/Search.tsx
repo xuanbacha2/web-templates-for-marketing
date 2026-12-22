@@ -29,7 +29,7 @@ export function Search() {
   const [view, setView] = useState<'list' | 'map'>('list')
   const [saveOpen, setSaveOpen] = useState(false)
   const { searches } = useStore()
-  useDocumentTitle(applied.mode === 'rent' ? 'Rentals' : applied.mode === 'commercial' ? 'Commercial property' : 'Listings')
+  useDocumentTitle(applied.mode === 'rent' ? 'Rentals' : applied.mode === 'commercial' ? 'Bất động sản thương mại' : 'Listings')
 
   useEffect(() => setDraft(applied), [applied])
 
@@ -48,7 +48,7 @@ export function Search() {
       <div className="bg-signal">
         <Header />
         <Container className="flex flex-wrap items-end justify-between gap-6 pt-10 pb-8 sm:pt-14">
-          <h1 className="font-display text-display -ml-[0.06em] animate-rise">{applied.mode === 'rent' ? 'Rentals' : applied.mode === 'commercial' ? 'Commercial' : 'Listings'}</h1>
+          <h1 className="font-display text-display -ml-[0.06em] animate-rise">{applied.mode === 'rent' ? 'Rentals' : applied.mode === 'commercial' ? 'Thương mại' : 'Listings'}</h1>
           <Segmented label="Search for" options={MODES} value={applied.mode} onChange={setMode} />
         </Container>
       </div>
@@ -62,12 +62,12 @@ export function Search() {
           </p>
           <form
             role="search"
-            aria-label="Filter by name or street"
+            aria-label="Lọc theo tên hoặc đường"
             onSubmit={(e) => e.preventDefault()}
             className="w-full sm:w-auto"
           >
             <label htmlFor="q" className="sr-only">
-              Filter by name or street
+              Lọc theo tên hoặc đường
             </label>
             <Input id="q" type="search" placeholder="Street or neighbourhood" value={applied.q} onChange={(e) => apply({ ...applied, q: e.target.value }, true)} className="h-10 sm:w-56" />
           </form>
@@ -100,7 +100,7 @@ export function Search() {
 
         {searches.length > 0 && (
           <div className="flex flex-wrap items-center gap-2 border-b border-line py-3 text-sm">
-            <span className="text-muted">Saved searches:</span>
+            <span className="text-muted">Tìm kiếm đã lưu:</span>
             {searches.slice(0, 4).map((s) => (
               <Link key={s.id} to={searchHref(s.search)} className="inline-flex h-10 items-center gap-1.5 border border-line-strong px-3 hover:border-ink">
                 {s.alert && <BellRing className="size-3.5" aria-label="Alerts on" />}
@@ -131,10 +131,10 @@ export function Search() {
                 action={
                   <div className="flex flex-wrap gap-3">
                     <Button variant="solid" size="sm" onClick={() => apply({ ...DEFAULT_SEARCH, mode: applied.mode })}>
-                      Clear filters
+                      Xoá bộ lọc
                     </Button>
                     <Button variant="outline" size="sm" onClick={() => setSaveOpen(true)}>
-                      Save this search
+                      Lưu tìm kiếm này
                     </Button>
                   </div>
                 }
@@ -145,7 +145,7 @@ export function Search() {
             <MapView listings={results} activeId={activeId} onSelect={selectPin} className="aspect-[4/5] w-full sm:aspect-[4/3] lg:aspect-auto lg:h-[calc(100svh-2rem)] lg:max-h-[52rem]" />
             {view === 'map' && (
               <p className="mt-3 flex items-center gap-2 text-sm text-muted lg:hidden">
-                <MapIcon className="size-4" aria-hidden /> Tap a price to preview a home.
+                <MapIcon className="size-4" aria-hidden /> Bấm vào giá để xem trước căn nhà.
                 <button type="button" onClick={() => setView('list')} className="link-line ml-auto inline-flex min-h-10 items-center gap-1 text-ink">
                   <List className="size-4" aria-hidden /> Show list
                 </button>
@@ -181,8 +181,8 @@ export function SaveSearchDialog({ open, onClose, search }: { open: boolean; onC
   const submit = async (e: FormEvent) => {
     e.preventDefault()
     const errs: FieldErrors = {}
-    if (name.trim().length < 2) errs.name = 'Give the search a name.'
-    if (alert && !EMAIL_RE.test(email.trim())) errs.email = 'Enter the email to send alerts to.'
+    if (name.trim().length < 2) errs.name = 'Đặt tên cho tìm kiếm.'
+    if (alert && !EMAIL_RE.test(email.trim())) errs.email = 'Nhập email nhận thông báo.'
     setErrors(errs)
     if (Object.keys(errs).length) return
     if (alert) {
@@ -196,12 +196,12 @@ export function SaveSearchDialog({ open, onClose, search }: { open: boolean; onC
       }
     }
     addSearch({ name: name.trim(), search, alert, email: alert ? email.trim() : undefined })
-    toast(alert ? 'Search saved. New matches will be emailed to you.' : 'Search saved')
+    toast(alert ? 'Đã lưu tìm kiếm. Căn mới phù hợp sẽ được gửi vào email của bạn.' : 'Đã lưu tìm kiếm')
     onClose()
   }
 
   return (
-    <Modal open={open} onClose={onClose} title="Save this search" description={describeSearch(search)}>
+    <Modal open={open} onClose={onClose} title="Lưu tìm kiếm này" description={describeSearch(search)}>
       <form noValidate onSubmit={submit} className="space-y-5">
         {error && <FormMessage tone="error">{error}</FormMessage>}
         <Field label="Name" error={errors.name}>

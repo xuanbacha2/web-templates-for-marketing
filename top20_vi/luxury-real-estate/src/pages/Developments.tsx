@@ -19,7 +19,7 @@ import { count, money, shortMoney } from '../lib/format'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 import { NotFound } from './NotFound'
 
-const STAGES = ['All', 'Pre-sale', 'Under construction', 'Move-in ready'] as const
+const STAGES = ['All', 'Pre-sale', 'Đang xây', 'Nhận nhà ngay'] as const
 
 export function Developments() {
   useDocumentTitle('New homes')
@@ -44,7 +44,7 @@ export function Developments() {
             <Stat value={String(totals.available)} label="Released and available" />
             <Stat value={shortMoney(Math.min(...DEVELOPMENTS.map((d) => d.from)))} label="Prices from" />
           </div>
-          <div role="group" aria-label="Filter by stage" className="mb-10 flex flex-wrap gap-2">
+          <div role="group" aria-label="Lọc theo giai đoạn" className="mb-10 flex flex-wrap gap-2">
             {STAGES.map((s) => (
               <Chip key={s} active={stage === s} onClick={() => setParams(s === 'All' ? {} : { stage: s }, { preventScrollReset: true })}>
                 {s}
@@ -60,7 +60,7 @@ export function Developments() {
               ))}
             </div>
           ) : (
-            <EmptyState title="Nothing at this stage right now" body="Register with our new homes team to hear about the next launch." action={<Button onClick={() => setParams({})}>Show all</Button>} />
+            <EmptyState title="Nothing at this stage right now" body="Register with our new homes team to hear about the next launch." action={<Button onClick={() => setParams({})}>Xem tất cả</Button>} />
           )}
         </Container>
       </Section>
@@ -71,7 +71,7 @@ export function Developments() {
 export function DevelopmentDetail() {
   const { id } = useParams()
   const d = DEVELOPMENTS.find((x) => x.id === id)
-  useDocumentTitle(d?.name ?? 'Not found')
+  useDocumentTitle(d?.name ?? 'Không tìm thấy')
   if (!d) return <NotFound />
   return <DevelopmentBody d={d} />
 }
@@ -89,7 +89,7 @@ function DevelopmentBody({ d }: { d: Development }) {
         <Header />
         <Container className="pt-8 pb-10 sm:pt-12">
           <Link to="/developments" className="link-line inline-flex min-h-10 items-center gap-1.5 text-[0.9375rem]">
-            <ArrowLeft className="size-4" aria-hidden /> All new homes
+            <ArrowLeft className="size-4" aria-hidden /> Tất cả dự án mới
           </Link>
           <div className="mt-4 grid gap-6 lg:grid-cols-[1fr_minmax(0,24rem)] lg:items-end">
             <div>
@@ -101,7 +101,7 @@ function DevelopmentBody({ d }: { d: Development }) {
             <div className="space-y-4 lg:pb-3">
               <p className="text-lead">{d.summary}</p>
               <Button onClick={() => setRegisterOpen(true)} size="lg">
-                Register interest
+                Đăng ký quan tâm
               </Button>
             </div>
           </div>
@@ -117,7 +117,7 @@ function DevelopmentBody({ d }: { d: Development }) {
                 ['From', shortMoney(d.from)],
                 ['Homes', String(d.homes)],
                 ['Storeys', String(d.storeys)],
-                ['Completion', d.completion],
+                ['Bàn giao', d.completion],
               ].map(([k, v]) => (
                 <div key={k} className="border-t border-ink pt-3">
                   <dt className="text-sm text-muted">{k}</dt>
@@ -136,7 +136,7 @@ function DevelopmentBody({ d }: { d: Development }) {
 
             <div>
               <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-                <h2 className="text-2xl font-medium tracking-[-0.03em]">Released homes</h2>
+                <h2 className="text-2xl font-medium tracking-[-0.03em]">Căn đã mở bán</h2>
                 <div className="flex flex-wrap items-center gap-4">
                   <Segmented
                     label="Bedrooms"
@@ -164,7 +164,7 @@ function DevelopmentBody({ d }: { d: Development }) {
                         <th scope="col" className="py-2.5 text-right font-normal">Size</th>
                         <th scope="col" className="py-2.5 text-right font-normal">Price</th>
                         <th scope="col" className="py-2.5 pl-4 font-normal">
-                          <span className="sr-only">Status and action</span>
+                          <span className="sr-only">Tình trạng và thao tác</span>
                         </th>
                       </tr>
                     </thead>
@@ -202,7 +202,7 @@ function DevelopmentBody({ d }: { d: Development }) {
 
             <div className="grid gap-10 sm:grid-cols-2">
               <div>
-                <h2 className="mb-4 text-2xl font-medium tracking-[-0.03em]">Amenities</h2>
+                <h2 className="mb-4 text-2xl font-medium tracking-[-0.03em]">Tiện ích</h2>
                 <ul className="space-y-2.5">
                   {d.amenities.map((a) => (
                     <li key={a} className="border-b border-line pb-2.5">
@@ -212,7 +212,7 @@ function DevelopmentBody({ d }: { d: Development }) {
                 </ul>
               </div>
               <div>
-                <h2 className="mb-4 text-2xl font-medium tracking-[-0.03em]">Deposit schedule</h2>
+                <h2 className="mb-4 text-2xl font-medium tracking-[-0.03em]">Lịch thanh toán</h2>
                 <ol className="space-y-2.5">
                   {d.deposit.map((a, i) => (
                     <li key={a} className="flex gap-3 border-b border-line pb-2.5">
@@ -232,7 +232,7 @@ function DevelopmentBody({ d }: { d: Development }) {
         {unit && <EnquiryForm kind="interest" subject={`${d.name} ${unit.id}`} to="Yuna Okafor-Lin" developmentId={d.id} unitId={unit.id} submitLabel="Send enquiry" messageLabel="Questions about this home" />}
       </Modal>
       <Modal open={registerOpen} onClose={() => setRegisterOpen(false)} title={`Register for ${d.name}`} description="Price lists, floor plans and release dates, before they are public.">
-        <EnquiryForm kind="interest" subject={d.name} to="Yuna Okafor-Lin" developmentId={d.id} submitLabel="Register interest" messageLabel="What are you looking for?" />
+        <EnquiryForm kind="interest" subject={d.name} to="Yuna Okafor-Lin" developmentId={d.id} submitLabel="Đăng ký quan tâm" messageLabel="What are you looking for?" />
       </Modal>
     </>
   )

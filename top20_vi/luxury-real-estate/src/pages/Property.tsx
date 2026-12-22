@@ -25,7 +25,7 @@ export function Property() {
   const [tab, setTab] = useState<'viewing' | 'question'>('viewing')
   const [mapPin, setMapPin] = useState<string | null>(null)
   const toast = useToast()
-  useDocumentTitle(l?.title ?? 'Not found')
+  useDocumentTitle(l?.title ?? 'Không tìm thấy')
   if (!l) return <NotFound />
   const agent = AGENTS.find((a) => a.id === l.agent)!
   const similar = LISTINGS.filter((x) => x.id !== l.id && x.mode === l.mode).sort((a, b) => Math.abs(a.price - l.price) - Math.abs(b.price - l.price)).slice(0, 3)
@@ -33,7 +33,7 @@ export function Property() {
   const facts = [
     { label: 'Type', value: type },
     ...(l.mode !== 'commercial' ? [{ label: 'Bedrooms', value: String(l.beds) }] : []),
-    { label: 'Bathrooms', value: String(l.baths) },
+    { label: 'Phòng tắm', value: String(l.baths) },
     { label: 'Interior', value: `${count(l.sqft)} sq ft` },
     ...(l.lot ? [{ label: 'Lot', value: `${count(l.lot)} sq ft` }] : []),
     { label: 'Built', value: String(l.year) },
@@ -43,9 +43,9 @@ export function Property() {
   const share = async () => {
     try {
       await navigator.clipboard.writeText(window.location.href)
-      toast('Link copied')
+      toast('Đã chép link')
     } catch {
-      toast('Copy the address from your browser bar to share')
+      toast('Chép địa chỉ trên thanh trình duyệt để chia sẻ')
     }
   }
 
@@ -67,7 +67,7 @@ export function Property() {
             <div className="flex items-center gap-3 lg:pb-2">
               <p className="text-[clamp(1.75rem,1.3rem+1.2vw,2.5rem)] font-medium tracking-[-0.035em] tabular">{listingPrice(l)}</p>
               <SaveButton id={l.id} title={l.title} tone="plain" className="border-ink" />
-              <button type="button" onClick={share} aria-label="Copy link to this property" className="inline-flex size-11 items-center justify-center border border-ink transition-colors hover:bg-ink hover:text-white">
+              <button type="button" onClick={share} aria-label="Chép link căn này" className="inline-flex size-11 items-center justify-center border border-ink transition-colors hover:bg-ink hover:text-white">
                 <Link2 className="size-5" aria-hidden />
               </button>
             </div>
@@ -117,7 +117,7 @@ export function Property() {
               </div>
             </div>
             <div>
-              <h2 className="mb-4 text-2xl font-medium tracking-[-0.03em]">Key facts</h2>
+              <h2 className="mb-4 text-2xl font-medium tracking-[-0.03em]">Thông tin chính</h2>
               <dl className="grid grid-cols-2 border-t border-ink sm:grid-cols-3">
                 {facts.map((f) => (
                   <div key={f.label} className="border-b border-line-strong py-4 pr-4">
@@ -143,15 +143,15 @@ export function Property() {
             </div>
           </div>
 
-          <aside className="lg:sticky lg:top-6 lg:self-start" aria-label="Contact the agent">
+          <aside className="lg:sticky lg:top-6 lg:self-start" aria-label="Liên hệ chuyên viên">
             <div className="border border-ink bg-surface p-5 sm:p-6">
               <AgentMini id={agent.id} />
               <Segmented
                 label="Enquiry type"
                 className="mt-6 flex w-full [&>button]:flex-1"
                 options={[
-                  { id: 'viewing', label: 'Book a viewing' },
-                  { id: 'question', label: 'Ask a question' },
+                  { id: 'viewing', label: 'Đặt lịch xem nhà' },
+                  { id: 'question', label: 'Hỏi thêm' },
                 ]}
                 value={tab}
                 onChange={setTab}
@@ -164,8 +164,8 @@ export function Property() {
                 to={agent.name}
                 listingId={l.id}
                 agentId={agent.id}
-                submitLabel={tab === 'viewing' ? 'Request viewing' : 'Send question'}
-                messageLabel={tab === 'viewing' ? 'Anything we should know' : 'Your question'}
+                submitLabel={tab === 'viewing' ? 'Gửi yêu cầu xem' : 'Gửi câu hỏi'}
+                messageLabel={tab === 'viewing' ? 'Cần lưu ý thêm điều gì' : 'Câu hỏi của bạn'}
               />
             </div>
           </aside>
@@ -176,9 +176,9 @@ export function Property() {
         <Section className="border-t border-line pt-14">
           <Container>
             <div className="mb-8 flex items-end justify-between gap-4">
-              <h2 className="font-display text-title tracking-[-0.05em]">Similar homes</h2>
+              <h2 className="font-display text-title tracking-[-0.05em]">Căn tương tự</h2>
               <Button variant="ghost" size="sm" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-                Back to top
+                Lên đầu trang
               </Button>
             </div>
             <div className="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
