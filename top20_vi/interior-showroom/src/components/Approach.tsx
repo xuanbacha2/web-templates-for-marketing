@@ -35,7 +35,7 @@ export function Approach({ showScrollHint = true }: { showScrollHint?: boolean }
         </div>
 
         <div className="mt-14 grid items-center gap-12 lg:grid-cols-[1fr_minmax(0,27rem)_1fr]">
-          <ol className="hidden flex-col gap-1 lg:flex" aria-label="Steps">
+          <ol className="hidden flex-col gap-1 lg:flex" aria-label="Các bước">
             {STEPS.map((s, n) => (
               <li key={s.n}>
                 <button
@@ -57,7 +57,7 @@ export function Approach({ showScrollHint = true }: { showScrollHint?: boolean }
           <div
             role="group"
             aria-roledescription="carousel"
-            aria-label="Our approach, step by step"
+            aria-label="Quy trình từng bước"
             tabIndex={0}
             onKeyDown={onKey}
             className="relative mx-auto w-full max-w-[27rem] focus-visible:outline-offset-8"
@@ -78,7 +78,7 @@ export function Approach({ showScrollHint = true }: { showScrollHint?: boolean }
               </AnimatePresence>
             </div>
             <div className="mt-8 flex items-center justify-between">
-              <IconButton tone="light" aria-label="Previous step" onClick={() => go(i - 1)}>
+              <IconButton tone="light" aria-label="Bước trước" onClick={() => go(i - 1)}>
                 <ArrowLeft className="size-4" strokeWidth={1.5} />
               </IconButton>
               <div className="flex gap-1">
@@ -88,16 +88,16 @@ export function Approach({ showScrollHint = true }: { showScrollHint?: boolean }
                   </button>
                 ))}
               </div>
-              <IconButton tone="light" aria-label="Next step" onClick={() => go(i + 1)}>
+              <IconButton tone="light" aria-label="Bước sau" onClick={() => go(i + 1)}>
                 <ArrowRight className="size-4" strokeWidth={1.5} />
               </IconButton>
             </div>
           </div>
 
           <div className="hidden lg:block">
-            <p className="label-track text-cream-muted">Typical duration</p>
+            <p className="label-track text-cream-muted">Thời gian</p>
             <p className="mt-2 font-serif text-[1.75rem]">{step.duration}</p>
-            <p className="mt-8 label-track text-cream-muted">You receive</p>
+            <p className="mt-8 label-track text-cream-muted">Bạn nhận được</p>
             <ul className="mt-3 space-y-2 text-[15px]">
               {step.deliverables.map((d) => (
                 <li key={d} className="flex gap-3">
@@ -110,7 +110,7 @@ export function Approach({ showScrollHint = true }: { showScrollHint?: boolean }
         </div>
         {showScrollHint && (
           <p className="mt-16 flex items-center justify-center gap-1.5 text-[12px] text-cream-muted">
-            Scroll to explore <ArrowDown className="size-3 animate-bob" strokeWidth={1.5} aria-hidden />
+            Cuộn để xem <ArrowDown className="size-3 animate-bob" strokeWidth={1.5} aria-hidden />
           </p>
         )}
       </div>

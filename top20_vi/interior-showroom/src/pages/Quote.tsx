@@ -22,7 +22,7 @@ const SENT = 'halde:last-quote'
 type Sent = { reference: string; email: string; pieces: number }
 
 export function Quote() {
-  useDocumentTitle('Quote list')
+  useDocumentTitle('Danh sách báo giá')
   const quote = useQuote()
   const [sent, setSent] = useState<Sent | null>(() => readJson<Sent | null>(SENT, null))
   const [confirmClear, setConfirmClear] = useState(false)
@@ -31,23 +31,23 @@ export function Quote() {
 
   return (
     <>
-      <PageHeader eyebrow="Your selection" title={['{Q}uote list']} lede={QUOTE.intro} />
+      <PageHeader eyebrow="Món đã chọn" title={['{Q}uote list']} lede={QUOTE.intro} />
       <section className="container-page pb-28">
         {sent && (
           <div role="status" className="mb-12 flex flex-col gap-4 border border-line bg-linen p-6 sm:flex-row sm:items-center sm:justify-between">
             <p className="flex items-start gap-3 text-[15px]">
               <Check className="mt-0.5 size-5 shrink-0 text-success" strokeWidth={1.5} aria-hidden />
               <span>
-                Quote request <strong className="font-semibold">{sent.reference}</strong> sent for {sent.pieces} {sent.pieces === 1 ? 'piece' : 'pieces'}. We will reply to {sent.email} within two working days.
+                Yêu cầu báo giá <strong className="font-semibold">{sent.reference}</strong> sent for {sent.pieces} {sent.pieces === 1 ? 'piece' : 'pieces'}. We will reply to {sent.email} within two working days.
               </span>
             </p>
             <Button variant="ghost" size="sm" onClick={() => (removeKey(SENT), setSent(null))}>
-              Dismiss
+              Đóng
             </Button>
           </div>
         )}
         {rows.length === 0 ? (
-          <EmptyState title={QUOTE.empty.title} body={QUOTE.empty.body} action={<ButtonLink to="/collection" icon>Browse the collection</ButtonLink>} />
+          <EmptyState title={QUOTE.empty.title} body={QUOTE.empty.body} action={<ButtonLink to="/collection" icon>Xem bộ sưu tập</ButtonLink>} />
         ) : (
           <div className="grid gap-14 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:gap-20">
             <div>
@@ -56,7 +56,7 @@ export function Quote() {
                   {quote.count} {quote.count === 1 ? 'piece' : 'pieces'}
                 </h2>
                 <Button variant="ghost" size="sm" onClick={() => setConfirmClear(true)}>
-                  Clear list
+                  Xoá danh sách
                 </Button>
               </div>
               <ul>
@@ -78,9 +78,9 @@ export function Quote() {
                           type="button"
                           onClick={() => quote.remove(r.slug, r.finish)}
                           className="inline-flex min-h-11 items-center gap-1.5 text-[13px] text-muted hover:text-ink"
-                          aria-label={`Remove ${r.product.name}, ${r.finish}`}
+                          aria-label={`Bỏ ${r.product.name}, ${r.finish}`}
                         >
-                          <X className="size-3.5" strokeWidth={1.5} aria-hidden /> Remove
+                          <X className="size-3.5" strokeWidth={1.5} aria-hidden /> Bỏ
                         </button>
                       </div>
                     </div>
@@ -89,11 +89,11 @@ export function Quote() {
                 ))}
               </ul>
               <div className="flex items-baseline justify-between pt-6">
-                <p className="text-[14px] text-muted">Estimate before delivery</p>
+                <p className="text-[14px] text-muted">Tạm tính trước phí giao</p>
                 <p className="font-serif text-[1.75rem] tabular-nums">{formatPrice(estimate)}</p>
               </div>
               <ArrowLink to="/collection" className="mt-10">
-                Keep browsing
+                Xem tiếp
               </ArrowLink>
             </div>
             <QuoteForm
@@ -107,10 +107,10 @@ export function Quote() {
           </div>
         )}
       </section>
-      <Modal open={confirmClear} onClose={() => setConfirmClear(false)} title="Clear your list?" description="This removes every piece from your quote list on this device.">
+      <Modal open={confirmClear} onClose={() => setConfirmClear(false)} title="Xoá danh sách?" description="Thao tác này xoá toàn bộ món trong danh sách báo giá trên máy này.">
         <div className="flex flex-wrap justify-end gap-3">
           <Button variant="ghost" onClick={() => setConfirmClear(false)} data-autofocus>
-            Keep them
+            Giữ lại
           </Button>
           <Button
             onClick={() => {
@@ -118,7 +118,7 @@ export function Quote() {
               setConfirmClear(false)
             }}
           >
-            Clear list
+            Xoá danh sách
           </Button>
         </div>
       </Modal>
@@ -164,18 +164,18 @@ function QuoteForm({ onSent }: { onSent: (s: Sent) => void }) {
   return (
     <form onSubmit={submit} noValidate aria-labelledby="qf-title" className="self-start bg-linen p-6 sm:p-10 lg:sticky lg:top-28">
       <h2 id="qf-title" className="font-display text-[1.75rem]">
-        Request a quote
+        Gửi yêu cầu báo giá
       </h2>
-      <p className="mt-2 text-[14px] text-muted">Prices, lead times and delivery to your door. No obligation.</p>
+      <p className="mt-2 text-[14px] text-muted">Giá, thời gian đóng và giao tận cửa. Không ràng buộc.</p>
       <div className="mt-8 grid gap-7">
-        <TextField id="q-name" label="Full name" autoComplete="name" value={form.name} onChange={(e) => set('name', e.target.value)} error={errors.name} />
+        <TextField id="q-name" label="Họ và tên" autoComplete="name" value={form.name} onChange={(e) => set('name', e.target.value)} error={errors.name} />
         <TextField id="q-email" label="Email" type="email" autoComplete="email" value={form.email} onChange={(e) => set('email', e.target.value)} error={errors.email} />
         <div className="grid gap-7 sm:grid-cols-2">
-          <TextField id="q-phone" label="Phone" type="tel" optional autoComplete="tel" value={form.phone} onChange={(e) => set('phone', e.target.value)} error={errors.phone} />
-          <TextField id="q-postcode" label="Delivery postcode" autoComplete="postal-code" value={form.postcode} onChange={(e) => set('postcode', e.target.value)} error={errors.postcode} />
+          <TextField id="q-phone" label="Số điện thoại" type="tel" optional autoComplete="tel" value={form.phone} onChange={(e) => set('phone', e.target.value)} error={errors.phone} />
+          <TextField id="q-postcode" label="Mã bưu chính / quận giao" autoComplete="postal-code" value={form.postcode} onChange={(e) => set('postcode', e.target.value)} error={errors.postcode} />
         </div>
-        <SelectField id="q-timeline" label="When do you need it?" options={QUOTE.timelines} placeholder="Choose one" value={form.timeline} onChange={(e) => set('timeline', e.target.value)} error={errors.timeline} />
-        <TextArea id="q-notes" label="Notes" optional rows={3} value={form.notes} onChange={(e) => set('notes', e.target.value)} error={errors.notes} />
+        <SelectField id="q-timeline" label="Khi nào bạn cần hàng?" options={QUOTE.timelines} placeholder="Chọn một" value={form.timeline} onChange={(e) => set('timeline', e.target.value)} error={errors.timeline} />
+        <TextArea id="q-notes" label="Ghi chú" optional rows={3} value={form.notes} onChange={(e) => set('notes', e.target.value)} error={errors.notes} />
       </div>
       {(serverError || errors.items) && (
         <p role="alert" className="mt-6 border-l-2 border-danger pl-4 text-[14px] text-danger">
@@ -183,7 +183,7 @@ function QuoteForm({ onSent }: { onSent: (s: Sent) => void }) {
         </p>
       )}
       <Button type="submit" loading={loading} className="mt-8 w-full" icon>
-        Send request
+        Gửi yêu cầu
       </Button>
     </form>
   )

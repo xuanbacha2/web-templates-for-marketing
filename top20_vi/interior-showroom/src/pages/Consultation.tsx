@@ -17,7 +17,7 @@ import { useDocumentTitle } from '../lib/useDocumentTitle'
 import { isOpenDay, todayIso, validateConsultStep, type FieldErrors } from '../shared/validation'
 
 const KEY = 'halde:booking'
-const STEPS = ['Your project', 'Day and time', 'Your details']
+const STEPS = ['Dự án của bạn', 'Ngày và giờ', 'Thông tin của bạn']
 
 type Form = { type: string; room: string; budget: string; date: string; time: string; name: string; email: string; phone: string; notes: string }
 type Booking = Form & { reference: string }
@@ -56,15 +56,15 @@ export function Consultation() {
     <>
       <PageHeader
         eyebrow="Book a visit"
-        title={['Come and', '{s}it a while']}
-        lede="Book time on the showroom floor with a designer, a longer design consultation, or a video call. We confirm every booking by email within a working day."
+        title={['Đến ngồi', '{s}it a while']}
+        lede="Đặt một tiếng cùng nhà thiết kế tại showroom, buổi tư vấn thiết kế dài hơn hoặc gọi video. Chúng tôi xác nhận qua email trong vòng một ngày làm việc.orking day."
       />
       <section className="container-page grid gap-14 pb-28 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-20">
         <div>{booking ? <Confirmed booking={booking} onReset={() => (removeKey(KEY), setBooking(null))} /> : <BookingForm onDone={(b) => (writeJson(KEY, b), setBooking(b))} />}</div>
         <aside className="flex flex-col gap-10">
-          <Photo src={IMG.showroom} alt="The showroom floor" ratio="4 / 3" />
+          <Photo src={IMG.showroom} alt="Sàn showroom" ratio="4 / 3" />
           <div>
-            <p className="label-track text-muted">The showroom</p>
+            <p className="label-track text-muted">Showroom</p>
             <address className="mt-3 text-[15px] leading-relaxed not-italic">{SITE.address.join(', ')}</address>
             <dl className="mt-4 space-y-1 text-[14px]">
               {SITE.hours.map((h) => (
@@ -76,7 +76,7 @@ export function Consultation() {
             </dl>
           </div>
           <div>
-            <h2 className="font-serif text-[1.375rem] uppercase">Questions</h2>
+            <h2 className="font-serif text-[1.375rem] uppercase">Câu hỏi</h2>
             <Accordion items={CONSULT.faq} className="mt-4" />
           </div>
         </aside>
@@ -95,35 +95,35 @@ function Confirmed({ booking, onReset }: { booking: Booking; onReset: () => void
         <Check className="size-5" strokeWidth={1.5} aria-hidden />
       </span>
       <h2 ref={ref} tabIndex={-1} className="mt-8 font-display text-[clamp(2rem,1.5rem+1.6vw,3rem)] focus:outline-none">
-        You are booked in
+        Đã nhận lịch hẹn
       </h2>
       <p className="mt-4 max-w-md text-[15.5px] text-ink-2">
         Thank you, {booking.name.split(' ')[0]}. We have sent a confirmation to {booking.email}. Reference <strong className="font-semibold">{booking.reference}</strong>.
       </p>
       <dl className="mt-10 grid gap-6 border-t border-line-strong pt-6 sm:grid-cols-3">
         <div>
-          <dt className="label-track text-muted">Appointment</dt>
+          <dt className="label-track text-muted">Lịch hẹn</dt>
           <dd className="mt-2 text-[15px]">
             {type?.title}, {type?.duration}
           </dd>
         </div>
         <div>
-          <dt className="label-track text-muted">When</dt>
+          <dt className="label-track text-muted">Thời gian</dt>
           <dd className="mt-2 text-[15px]">
             {formatDay(booking.date)}, {booking.time}
           </dd>
         </div>
         <div>
-          <dt className="label-track text-muted">Planning</dt>
+          <dt className="label-track text-muted">Bạn đang làm gì</dt>
           <dd className="mt-2 text-[15px]">
             {booking.room}, {booking.budget}
           </dd>
         </div>
       </dl>
       <div className="mt-12 flex flex-wrap items-center gap-x-10 gap-y-5">
-        <ArrowLink to="/collection">Browse before you come</ArrowLink>
+        <ArrowLink to="/collection">Xem trước khi tới</ArrowLink>
         <Button variant="ghost" size="sm" onClick={onReset}>
-          Book another visit
+          Đặt lịch khác
         </Button>
       </div>
     </div>
@@ -184,7 +184,7 @@ function BookingForm({ onDone }: { onDone: (b: Booking) => void }) {
         {step === 0 && (
           <div className="flex flex-col gap-10">
             <fieldset>
-              <legend className="mb-4 label-track text-ink-2">Appointment</legend>
+              <legend className="mb-4 label-track text-ink-2">Lịch hẹn</legend>
               <div className="grid gap-3 sm:grid-cols-3">
                 {CONSULT.types.map((t) => (
                   <label key={t.id} className="relative">
@@ -200,7 +200,7 @@ function BookingForm({ onDone }: { onDone: (b: Booking) => void }) {
                 ))}
               </div>
             </fieldset>
-            <ChoiceGroup label="What are you planning?" name="room" options={CONSULT.rooms} value={form.room} onChange={(v) => set('room', v)} error={errors.room} />
+            <ChoiceGroup label="Bạn đang làm không gian nào?" name="room" options={CONSULT.rooms} value={form.room} onChange={(v) => set('room', v)} error={errors.room} />
             <ChoiceGroup label="Budget, roughly" name="budget" options={CONSULT.budgets} value={form.budget} onChange={(v) => set('budget', v)} error={errors.budget} />
           </div>
         )}
@@ -208,7 +208,7 @@ function BookingForm({ onDone }: { onDone: (b: Booking) => void }) {
         {step === 1 && (
           <div className="flex flex-col gap-10">
             <fieldset aria-describedby={errors.date ? 'date-err' : undefined}>
-              <legend className="mb-4 label-track text-ink-2">Choose a day</legend>
+              <legend className="mb-4 label-track text-ink-2">Chọn ngày</legend>
               <div className="grid grid-cols-3 gap-2 sm:grid-cols-5">
                 {days.map((d) => {
                   const dt = new Date(d + 'T12:00:00')
@@ -216,9 +216,9 @@ function BookingForm({ onDone }: { onDone: (b: Booking) => void }) {
                     <label key={d} className="relative">
                       <input type="radio" name="date" value={d} checked={form.date === d} onChange={() => set('date', d)} className="peer sr-only" aria-label={formatDay(d)} />
                       <span className="flex min-h-[4.5rem] cursor-pointer flex-col items-center justify-center border border-line-strong py-2 transition-colors peer-checked:border-espresso peer-checked:bg-espresso peer-checked:text-cream peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-ink hover:border-ink">
-                        <span className="text-[11px] tracking-[0.12em] uppercase">{dt.toLocaleDateString('en-GB', { weekday: 'short' })}</span>
+                        <span className="text-[11px] tracking-[0.12em] uppercase">{dt.toLocaleDateString('vi-VN', { weekday: 'short' })}</span>
                         <span className="font-serif text-[1.375rem] leading-tight">{dt.getDate()}</span>
-                        <span className="text-[11px]">{dt.toLocaleDateString('en-GB', { month: 'short' })}</span>
+                        <span className="text-[11px]">{dt.toLocaleDateString('vi-VN', { month: 'short' })}</span>
                       </span>
                     </label>
                   )
@@ -231,10 +231,10 @@ function BookingForm({ onDone }: { onDone: (b: Booking) => void }) {
               )}
             </fieldset>
             <fieldset aria-describedby={errors.time ? 'time-err' : undefined} aria-busy={slots.state === 'loading'}>
-              <legend className="mb-4 label-track text-ink-2">Choose a time</legend>
-              {slots.state === 'idle' && <p className="text-[14px] text-muted">Pick a day to see open times.</p>}
+              <legend className="mb-4 label-track text-ink-2">Chọn giờ</legend>
+              {slots.state === 'idle' && <p className="text-[14px] text-muted">Chọn ngày để xem khung giờ còn trống.</p>}
               {slots.state === 'loading' && (
-                <div className="grid grid-cols-3 gap-2 sm:grid-cols-6" aria-label="Loading times">
+                <div className="grid grid-cols-3 gap-2 sm:grid-cols-6" aria-label="Đang tải khung giờ">
                   {Array.from({ length: 6 }, (_, i) => (
                     <div key={i} className="skeleton h-11" />
                   ))}
@@ -242,9 +242,9 @@ function BookingForm({ onDone }: { onDone: (b: Booking) => void }) {
               )}
               {slots.state === 'error' && (
                 <div role="alert" className="flex flex-wrap items-center gap-4 text-[14px] text-danger">
-                  We could not load times for that day.
+                  Không tải được khung giờ của ngày này.
                   <Button variant="outline" size="sm" onClick={retry}>
-                    Try again
+                    Thử lại
                   </Button>
                 </div>
               )}
@@ -287,14 +287,14 @@ function BookingForm({ onDone }: { onDone: (b: Booking) => void }) {
 
         {step === 2 && (
           <div className="grid gap-8 sm:grid-cols-2">
-            <TextField label="Full name" autoComplete="name" value={form.name} onChange={(e) => set('name', e.target.value)} error={errors.name} />
+            <TextField label="Họ và tên" autoComplete="name" value={form.name} onChange={(e) => set('name', e.target.value)} error={errors.name} />
             <TextField label="Email" type="email" autoComplete="email" value={form.email} onChange={(e) => set('email', e.target.value)} error={errors.email} />
-            <TextField label="Phone" type="tel" autoComplete="tel" optional value={form.phone} onChange={(e) => set('phone', e.target.value)} error={errors.phone} />
+            <TextField label="Số điện thoại" type="tel" autoComplete="tel" optional value={form.phone} onChange={(e) => set('phone', e.target.value)} error={errors.phone} />
             <TextArea
-              label="Anything we should know?"
+              label="Cần lưu ý thêm điều gì?"
               optional
               className="sm:col-span-2"
-              placeholder="Plans, dimensions, pieces you want to see…"
+              placeholder="Bản vẽ, kích thước, món bạn muốn xem…"
               value={form.notes}
               onChange={(e) => set('notes', e.target.value)}
               error={errors.notes}
@@ -311,13 +311,13 @@ function BookingForm({ onDone }: { onDone: (b: Booking) => void }) {
         <div className="mt-12 flex items-center justify-between gap-4 border-t border-line pt-8">
           {step > 0 ? (
             <Button variant="ghost" onClick={() => goto(step - 1)}>
-              Back
+              Quay lại
             </Button>
           ) : (
             <span />
           )}
           <Button type="submit" icon={step < 2} loading={submitting}>
-            {step < 2 ? 'Continue' : 'Request booking'}
+            {step < 2 ? 'Continue' : 'Gửi yêu cầu đặt lịch'}
           </Button>
         </div>
       </form>

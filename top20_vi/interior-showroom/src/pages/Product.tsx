@@ -40,7 +40,7 @@ function ProductView({ slug }: { slug: string }) {
     <>
       <div className="container-page pt-8">
         <Link to="/collection" className="inline-flex min-h-11 items-center gap-2 label-track text-muted hover:text-ink">
-          <ArrowLeft className="size-4" strokeWidth={1.5} aria-hidden /> Collection
+          <ArrowLeft className="size-4" strokeWidth={1.5} aria-hidden /> Bộ sưu tập
         </Link>
       </div>
       <section className="container-page grid gap-12 pt-6 pb-24 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:gap-20">
@@ -90,7 +90,7 @@ function ProductView({ slug }: { slug: string }) {
                 setQty(1)
               }}
             >
-              Add to quote list
+              Thêm vào báo giá
             </Button>
           </div>
           <p aria-live="polite" className="mt-4 min-h-5 text-[13px] text-muted">
@@ -98,7 +98,7 @@ function ProductView({ slug }: { slug: string }) {
               <>
                 {inList.qty} in your list.{' '}
                 <Link to="/quote" className="text-ink underline underline-offset-4">
-                  View quote list
+                  Xem danh sách báo giá
                 </Link>
               </>
             ) : (
@@ -109,12 +109,12 @@ function ProductView({ slug }: { slug: string }) {
             className="mt-10"
             items={[
               { q: 'Details', a: product.details.join(' · ') },
-              { q: 'Delivery and returns', a: 'White-glove delivery across the EU and UK, priced in your quote. Made-to-order pieces can be changed until production starts.' },
-              { q: 'Care', a: 'Each piece comes with a care card for its materials. Wipe stone and timber with a damp cloth; boucle and linen covers can be professionally cleaned.' },
+              { q: 'Giao hàng và đổi trả', a: 'Giao và lắp tận nơi toàn TP.HCM, Hà Nội, Đà Nẵng; các tỉnh khác tính phí theo xe. Món đóng theo đơn có thể đổi tới khi vào xưởng.' },
+              { q: 'Care', a: 'Mỗi món đi kèm thẻ hướng dẫn bảo quản. Đá và gỗ lau bằng khăn ẩm; vải bố và lanh giặt khô chuyên nghiệp được.cleaned.' },
             ]}
           />
           <ButtonLink to="/consultation" variant="outline" className="mt-8 w-full">
-            See it in the showroom
+            Xem tại showroom
           </ButtonLink>
         </div>
       </section>
@@ -125,14 +125,14 @@ function ProductView({ slug }: { slug: string }) {
             <h2 id="seen-title" className="font-serif text-[1.25rem]">
               Seen in {seenIn.map((p) => p.name).join(' and ')}
             </h2>
-            <ArrowLink to={`/projects/${seenIn[0].slug}`}>View the project</ArrowLink>
+            <ArrowLink to={`/projects/${seenIn[0].slug}`}>Xem dự án</ArrowLink>
           </div>
         </section>
       )}
 
       <section aria-labelledby="related-title" className="container-page py-24">
         <h2 id="related-title" className="font-display text-[clamp(1.75rem,1.3rem+1.4vw,2.5rem)]">
-          Pairs well with
+          Kết hợp hợp với
         </h2>
         <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
           {related.map((p) => (

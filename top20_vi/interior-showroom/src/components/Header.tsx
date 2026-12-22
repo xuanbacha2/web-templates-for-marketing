@@ -37,7 +37,7 @@ export function Header() {
       >
         <div className="container-page flex h-[72px] items-center justify-between gap-6">
           <Wordmark tone={dark ? 'light' : 'dark'} />
-          <nav aria-label="Primary" className="hidden lg:block">
+          <nav aria-label="Điều hướng chính" className="hidden lg:block">
             <ul className="flex items-center gap-9">
               {NAV.slice(0, 4).map((n) => (
                 <li key={n.to}>
@@ -55,7 +55,7 @@ export function Header() {
           </nav>
           <div className="flex items-center gap-2 sm:gap-6">
             <Link to="/quote" className="inline-flex min-h-11 min-w-11 items-center justify-center gap-2 px-1 label-track">
-              <span className="sr-only sm:not-sr-only">Quote</span>
+              <span className="sr-only sm:not-sr-only">Báo giá</span>
               <span
                 className={cx(
                   'grid h-6 min-w-6 place-items-center rounded-full px-1.5 text-[11px] tracking-normal tabular-nums',
@@ -64,7 +64,7 @@ export function Header() {
               >
                 {count}
               </span>
-              <span className="sr-only">{count === 1 ? " piece" : " pieces"}</span>
+              <span className="sr-only">{count === 1 ? " món" : " món"}</span>
             </Link>
             <button
               type="button"

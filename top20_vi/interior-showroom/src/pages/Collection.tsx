@@ -40,7 +40,7 @@ const sorters: Record<Sort, (a: Product, b: Product) => number> = {
 }
 
 export function Collection() {
-  useDocumentTitle('Collection')
+  useDocumentTitle('Bộ sưu tập')
   const [params, setParams] = useSearchParams()
   const category = params.get('category') ?? ''
   const material = params.get('material') ?? ''
@@ -69,15 +69,15 @@ export function Collection() {
   return (
     <>
       <PageHeader
-        eyebrow="The showroom"
+        eyebrow="Showroom"
         title={['The {c}ollection']}
-        lede="Furniture, lighting and objects from our Hamburg workshop and a small circle of makers. Add pieces to your quote list and we will price delivery to your door."
+        lede="Nội thất, đèn và đồ trang trí từ xưởng Nhà Xinh cùng vài xưởng thủ công quen mặt. Thêm món vào danh sách báo giá, chúng tôi báo giá và giao hàng tận nhà.very to your door."
       />
-      <section aria-label="Pieces" className="container-page pb-28">
+      <section aria-label="Sản phẩm" className="container-page pb-28">
         <div className="flex flex-col gap-6 border-y border-line py-5 lg:flex-row lg:items-end lg:justify-between">
-          <div role="group" aria-label="Filter by category" className="flex flex-wrap gap-2">
+          <div role="group" aria-label="Lọc theo danh mục" className="flex flex-wrap gap-2">
             <Chip active={!category} onClick={() => set('category', '')} count={load.state === 'ready' ? available.filter((p) => !material || p.material === material).length : undefined}>
-              All
+              Tất cả
             </Chip>
             {CATEGORIES.map((c) => (
               <Chip key={c} active={category === c} onClick={() => set('category', category === c ? '' : c)} count={load.state === 'ready' ? countFor(c) : undefined}>
@@ -86,7 +86,7 @@ export function Collection() {
             ))}
           </div>
           <div className="grid grid-cols-2 gap-6 sm:w-[26rem]">
-            <SelectField label="Material" value={material} onChange={(e) => set('material', e.target.value)} options={MATERIALS} placeholder="Any material" />
+            <SelectField label="Material" value={material} onChange={(e) => set('material', e.target.value)} options={MATERIALS} placeholder="Mọi chất liệu" />
             <SelectField
               label="Sort"
               value={sort}
@@ -97,7 +97,7 @@ export function Collection() {
         </div>
 
         <p aria-live="polite" className="mt-6 text-[13px] text-muted">
-          {load.state === 'loading' && 'Loading the collection…'}
+          {load.state === 'loading' && 'Đang tải bộ sưu tập…'}
           {load.state === 'ready' && `${list.length} ${list.length === 1 ? 'piece' : 'pieces'}`}
         </p>
 
@@ -110,10 +110,10 @@ export function Collection() {
         )}
         {load.state === 'error' && (
           <div role="alert" className="mt-6 flex flex-col items-start gap-5 border border-danger/30 bg-linen p-8">
-            <p className="font-serif text-[1.375rem]">We could not load the collection.</p>
-            <p className="text-[15px] text-muted">Check your connection and try again.</p>
+            <p className="font-serif text-[1.375rem]">Không tải được bộ sưu tập.</p>
+            <p className="text-[15px] text-muted">Kiểm tra kết nối rồi thử lại.</p>
             <Button variant="outline" onClick={() => void retry()}>
-              Try again
+              Thử lại
             </Button>
           </div>
         )}
@@ -127,11 +127,11 @@ export function Collection() {
           ) : (
             <EmptyState
               className="mt-6"
-              title="Nothing in that combination"
-              body="No pieces match these filters yet. Clear them, or ask us: most pieces can be made in another material."
+              title="Không có món phù hợp"
+              body="Chưa có món nào khớp bộ lọc. Xoá bộ lọc hoặc hỏi chúng tôi: phần lớn món có thể đóng bằng chất liệu khác."
               action={
                 <Button variant="outline" onClick={() => setParams(new URLSearchParams(), { replace: true })}>
-                  Clear filters
+                  Xoá bộ lọc
                 </Button>
               }
             />

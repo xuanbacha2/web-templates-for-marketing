@@ -14,12 +14,12 @@ export async function postJson<T = unknown>(url: string, body: unknown): Promise
     if (!res.ok) {
       return {
         ok: false,
-        error: typeof json.error === 'string' ? json.error : 'Something went wrong. Please try again.',
+        error: typeof json.error === 'string' ? json.error : 'Có lỗi xảy ra. Vui lòng thử lại.',
         fieldErrors: (json.fieldErrors as Record<string, string>) ?? undefined,
       }
     }
     return { ok: true, data: json as T }
   } catch {
-    return { ok: false, error: 'We could not reach the server. Check your connection and try again.' }
+    return { ok: false, error: 'Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại.' }
   }
 }

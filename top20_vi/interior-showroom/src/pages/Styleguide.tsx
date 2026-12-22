@@ -314,14 +314,14 @@ export function Styleguide() {
 
       <Section id="forms" title="Forms">
         <div className="grid gap-10 md:grid-cols-2">
-          <TextField label="Default" placeholder="Ines Halde" />
+          <TextField label="Mặc định" placeholder="Nguyễn Thu Hà" />
           <TextField label="Hover" placeholder="Pinned hover" data-force="hover" />
           <TextField label="Filled" defaultValue="studio@haldehaus.com" />
           <TextField label="Error" defaultValue="ines@" error="Enter a valid email address." />
           <TextField label="Disabled" disabled defaultValue="Not editable" />
           <TextField label="With hint" optional hint="We only call about your booking." />
-          <SelectField label="Select" options={CONSULT.budgets} placeholder="Choose one" />
-          <SelectField label="Select, error" options={CONSULT.budgets} placeholder="Choose one" error="Choose a budget range." />
+          <SelectField label="Select" options={CONSULT.budgets} placeholder="Chọn một" />
+          <SelectField label="Select, error" options={CONSULT.budgets} placeholder="Chọn một" error="Choose a budget range." />
           <TextArea label="Text area" placeholder="Plans, dimensions…" className="md:col-span-2" />
         </div>
         <div className="mt-12 grid gap-10 md:grid-cols-2">
@@ -333,7 +333,7 @@ export function Styleguide() {
             <QtyStepper value={1} onChange={() => {}} label="Quantity at minimum" />
           </div>
           <div className="md:col-span-2">
-            <Stepper steps={['Your project', 'Day and time', 'Your details']} current={1} onSelect={() => {}} />
+            <Stepper steps={['Dự án của bạn', 'Ngày và giờ', 'Thông tin của bạn']} current={1} onSelect={() => {}} />
           </div>
           <div className="bg-espresso p-8 md:col-span-2">
             <NewsletterForm />

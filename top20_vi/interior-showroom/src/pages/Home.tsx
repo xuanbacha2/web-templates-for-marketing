@@ -83,11 +83,11 @@ function About() {
         </Reveal>
         <div className="grid grid-cols-[1.8fr_1fr] items-start gap-3 sm:gap-4">
           <Reveal>
-            <Photo src={IMG.bedroom} alt="A bedroom wrapped in carved oak ribbons, looking out onto pine forest" ratio="2 / 3" />
+            <Photo src={IMG.bedroom} alt="Phòng ngủ với vách gỗ sồi tiện sóng nhìn ra vườn cây" ratio="2 / 3" />
           </Reveal>
           <Reveal delay={0.12}>
-            <Photo src={IMG.fireside} alt="A boucle lounge chair beside a plaster fireplace" ratio="7 / 8" />
-            <p className="mt-4 text-[13px] leading-snug text-muted">House in the Pines, Lüneburg Heath. Living room and main bedroom.</p>
+            <Photo src={IMG.fireside} alt="Ghế bọc vải bố cạnh lò sưởi tường vôi" ratio="7 / 8" />
+            <p className="mt-4 text-[13px] leading-snug text-muted">Nhà vườn Thảo Điền, TP.HCM. Phòng khách và phòng ngủ chính.</p>
           </Reveal>
         </div>
       </div>
@@ -217,7 +217,7 @@ function Visit() {
   return (
     <section aria-labelledby="visit-title" className="bg-sand">
       <div className="grid lg:grid-cols-2">
-        <Photo src={IMG.showroom} alt="The Halde Haus showroom floor in a converted Altona warehouse" className="min-h-[22rem] lg:min-h-[40rem]" />
+        <Photo src={IMG.showroom} alt="Sàn showroom Nhà Xinh Thảo Điền trong khu nhà xưởng cũ" className="min-h-[22rem] lg:min-h-[40rem]" />
         <div className="flex flex-col justify-center px-5 py-20 sm:px-10 lg:px-20">
           <Eyebrow>{visit.eyebrow}</Eyebrow>
           <Display id="visit-title" lines={visit.title} size="md" className="mt-4" />
@@ -246,9 +246,9 @@ export function Home() {
       <Hero />
       <About />
       <Approach />
-      <Collection />
+      <Bộ sưu tập />
       <Projects />
-      <Journal />
+      <Tạp chí />
       <Visit />
     </>
   )

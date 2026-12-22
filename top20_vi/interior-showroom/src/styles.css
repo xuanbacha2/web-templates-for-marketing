@@ -6,9 +6,9 @@
   The palette is espresso, oak and limewash: warm browns on white and linen.
 */
 @theme {
-  --font-sans: 'Figtree', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-serif: 'Bodoni Moda', 'Didot', 'Times New Roman', serif;
-  --font-script: 'Pinyon Script', 'Snell Roundhand', cursive;
+  --font-sans: 'Be Vietnam Pro', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Playfair Display', 'Times Mới Roman', serif;
+  --font-script: 'Cormorant Garamond', 'Times Mới Roman', cursive;
 
   --color-paper: #ffffff;
   --color-linen: #f6f2ed;

@@ -50,7 +50,7 @@ app.post('/api/consultations', async (c) => {
   return c.json({ ok: true, reference: reference('HH') }, 201)
 })
 
-// Quote list request.
+// Danh sách báo giá request.
 app.post('/api/quotes', async (c) => {
   const body = await readBody(c.req.raw)
   if (!body) return badJson()
@@ -68,7 +68,7 @@ app.post('/api/subscribe', async (c) => {
   return c.json({ ok: true }, 201)
 })
 
-app.all('/api/*', (c) => c.json({ error: 'Not found' }, 404))
+app.all('/api/*', (c) => c.json({ error: 'Không tìm thấy' }, 404))
 
 app.all('*', (c) => c.env.ASSETS.fetch(c.req.raw))
 

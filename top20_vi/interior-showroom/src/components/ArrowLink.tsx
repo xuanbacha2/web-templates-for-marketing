@@ -21,7 +21,7 @@ const Arrow = () => (
   />
 )
 
-/** The underlined "LEARN MORE →" link from the boards. */
+/** The underlined "XEM THÊM →" link from the boards. */
 export function ArrowLink({
   tone = 'dark',
   width = 'wide',

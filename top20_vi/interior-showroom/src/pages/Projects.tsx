@@ -10,11 +10,11 @@ export function Projects() {
   return (
     <>
       <PageHeader
-        eyebrow="Selected work"
-        title={['Rooms we', 'have {s}haped']}
-        lede="Houses, flats and lofts across northern Europe, each designed around its light and furnished largely from our own workshop."
+        eyebrow="Dự án tiêu biểu"
+        title={['Những căn nhà', 'have {s}haped']}
+        lede="Nhà vườn, căn hộ và penthouse tại TP.HCM, mỗi căn làm theo đúng ánh sáng riêng và phần lớn nội thất từ xưởng Nhà Xinh."
       />
-      <section aria-label="Projects" className="container-page grid gap-x-10 gap-y-20 pb-28 md:grid-cols-2">
+      <section aria-label="Dự án" className="container-page grid gap-x-10 gap-y-20 pb-28 md:grid-cols-2">
         {PROJECTS.map((p, i) => (
           <Reveal key={p.slug} className={cx(i % 2 === 1 && 'md:mt-32')}>
             <ProjectCard project={p} ratio={i % 2 ? '4 / 5' : '5 / 4'} index={i} />

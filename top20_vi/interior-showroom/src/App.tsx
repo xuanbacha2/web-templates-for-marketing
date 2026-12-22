@@ -68,7 +68,7 @@ export function App() {
           <ToastProvider>
             <ScrollToTop />
             <a href="#main" className="sr-only z-[100] bg-espresso px-5 py-3 text-cream focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:inline-flex focus:min-h-11 focus:items-center">
-              Skip to content
+              Bỏ qua tới nội dung
             </a>
             <div className="flex min-h-svh flex-col">
               <Header />

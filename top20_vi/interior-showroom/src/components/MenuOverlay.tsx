@@ -16,7 +16,7 @@ export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => v
   return createPortal(<AnimatePresence>{open && <Panel onClose={onClose} />}</AnimatePresence>, document.body)
 }
 
-const ITEMS = [{ to: '/', label: '{H}ome' }, ...NAV.map((n) => ({ to: n.to, label: `{${n.label[0]}}${n.label.slice(1)}` })), { to: '/quote', label: '{Q}uote list' }]
+const ITEMS = [{ to: '/', label: '{T}rang chủ' }, ...NAV.map((n) => ({ to: n.to, label: `{${n.label[0]}}${n.label.slice(1)}` })), { to: '/quote', label: '{B}áo giá' }]
 
 function Panel({ onClose }: { onClose: () => void }) {
   const ref = useRef<HTMLDivElement>(null)
@@ -27,7 +27,7 @@ function Panel({ onClose }: { onClose: () => void }) {
       ref={ref}
       role="dialog"
       aria-modal="true"
-      aria-label="Site menu"
+      aria-label="Menu website"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
@@ -38,12 +38,12 @@ function Panel({ onClose }: { onClose: () => void }) {
         <div className="container-page flex h-[72px] items-center justify-between">
           <Wordmark tone="light" onClick={onClose} />
           <button type="button" onClick={onClose} className="inline-flex min-h-11 items-center gap-2 px-1 label-track">
-            Close <X className="size-4" strokeWidth={1.5} aria-hidden />
+            Đóng <X className="size-4" strokeWidth={1.5} aria-hidden />
           </button>
         </div>
       </div>
       <div className="container-page relative z-10 grid flex-1 gap-12 py-10 lg:grid-cols-[1.4fr_1fr] lg:py-14">
-        <nav aria-label="Main">
+        <nav aria-label="Menu chính">
           <ul className="flex flex-col">
             {ITEMS.map((n, i) => (
               <motion.li
@@ -85,7 +85,7 @@ function Panel({ onClose }: { onClose: () => void }) {
               </address>
             </div>
             <div>
-              <p className="label-track text-cream-muted">Contact</p>
+              <p className="label-track text-cream-muted">Liên hệ</p>
               <a href={`mailto:${SITE.email}`} className="link-underline mt-2 inline-flex min-h-10 items-center text-[15px]">
                 {SITE.email}
               </a>
@@ -94,9 +94,6 @@ function Panel({ onClose }: { onClose: () => void }) {
               </a>
             </div>
           </div>
-          <Link to="/styleguide" onClick={onClose} className="link-underline inline-flex min-h-10 items-center self-start text-[14px] text-cream-muted hover:text-cream">
-            Style guide
-          </Link>
         </div>
       </div>
     </motion.div>

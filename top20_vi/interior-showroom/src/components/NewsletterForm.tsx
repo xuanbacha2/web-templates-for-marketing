@@ -31,20 +31,20 @@ export function NewsletterForm({ tone = 'light' }: { tone?: 'light' | 'dark' }) 
   if (state === 'done')
     return (
       <p role="status" className={light ? 'text-[15px] text-cream' : 'text-[15px] text-ink'}>
-        Thank you. The next letter is on its way to your inbox.
+        Cảm ơn bạn. Lá thư tới sẽ vào hộp thư sớm.
       </p>
     )
   return (
     <form onSubmit={submit} noValidate className="flex flex-col gap-2">
       <label htmlFor="nl-email" className="sr-only">
-        Email address
+        Địa chỉ email
       </label>
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end">
         <input
           id="nl-email"
           type="email"
           autoComplete="email"
-          placeholder="Your email address"
+          placeholder="Email của bạn"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           aria-invalid={error ? true : undefined}
@@ -56,7 +56,7 @@ export function NewsletterForm({ tone = 'light' }: { tone?: 'light' | 'dark' }) 
           }
         />
         <ArrowButton type="submit" tone={light ? 'light' : 'dark'} width="auto" disabled={state === 'loading'} aria-busy={state === 'loading' || undefined}>
-          {state === 'loading' ? 'Sending' : 'Subscribe'}
+          {state === 'loading' ? 'Đang gửi' : 'Đăng ký'}
         </ArrowButton>
       </div>
       {error && (

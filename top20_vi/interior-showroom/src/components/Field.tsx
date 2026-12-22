@@ -13,7 +13,7 @@ function Frame({ id, label, hint, error, optional, className, children }: Shared
     <div className={cx('flex flex-col gap-1', className)}>
       <label htmlFor={id} className="label-track text-ink-2">
         {label}
-        {optional && <span className="ml-2 tracking-normal normal-case text-muted">optional</span>}
+        {optional && <span className="ml-2 tracking-normal normal-case text-muted">không bắt buộc</span>}
       </label>
       {children}
       {error ? (

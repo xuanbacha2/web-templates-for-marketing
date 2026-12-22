@@ -34,7 +34,7 @@ function ProjectView({ index }: { index: number }) {
         <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-espresso/90 via-espresso/30 to-transparent" />
         <div className="container-page pt-40 pb-14">
           <Link to="/projects" className="inline-flex min-h-11 items-center gap-2 label-track text-cream-muted hover:text-cream">
-            <ArrowLeft className="size-4" strokeWidth={1.5} aria-hidden /> All projects
+            <ArrowLeft className="size-4" strokeWidth={1.5} aria-hidden /> Tất cả projects
           </Link>
           <h1 className="mt-4 font-display text-[clamp(2.75rem,1.4rem+4.8vw,6.5rem)]">{project.name}</h1>
           <p className="mt-4 text-[15px] text-cream">
@@ -57,7 +57,7 @@ function ProjectView({ index }: { index: number }) {
             </div>
           ))}
           <div className="col-span-2 flex flex-col gap-1.5 border-t border-line pt-3">
-            <dt className="label-track text-muted">Scope</dt>
+            <dt className="label-track text-muted">Hạng mục</dt>
             <dd>{project.scope.join(', ')}</dd>
           </div>
         </dl>
@@ -71,7 +71,7 @@ function ProjectView({ index }: { index: number }) {
         </div>
       </section>
 
-      <section aria-label="Gallery" className="container-page grid gap-3 pb-24 sm:grid-cols-[1.4fr_1fr]">
+      <section aria-label="Thư viện ảnh" className="container-page grid gap-3 pb-24 sm:grid-cols-[1.4fr_1fr]">
         {project.gallery.map((src, i) => (
           <button
             key={src}
@@ -93,10 +93,10 @@ function ProjectView({ index }: { index: number }) {
           <div>
             <img src={project.gallery[shown]} alt={`${project.name}, image ${shown + 1}`} className="max-h-[65svh] w-full object-contain" />
             <div className="mt-5 flex justify-between">
-              <IconButton aria-label="Previous image" onClick={() => move(-1)}>
+              <IconButton aria-label="Ảnh trước" onClick={() => move(-1)}>
                 <ArrowLeft className="size-4" strokeWidth={1.5} />
               </IconButton>
-              <IconButton aria-label="Next image" onClick={() => move(1)}>
+              <IconButton aria-label="Ảnh sau" onClick={() => move(1)}>
                 <ArrowRight className="size-4" strokeWidth={1.5} />
               </IconButton>
             </div>
@@ -107,9 +107,9 @@ function ProjectView({ index }: { index: number }) {
       {pieces.length > 0 && (
         <section aria-labelledby="pieces-title" className="bg-linen">
           <div className="container-page py-24">
-            <Eyebrow>In this project</Eyebrow>
+            <Eyebrow>Trong dự án này</Eyebrow>
             <h2 id="pieces-title" className="mt-4 font-display text-[clamp(1.75rem,1.3rem+1.4vw,2.5rem)]">
-              The pieces
+              Món trong dự án
             </h2>
             <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
               {pieces.map((p) => (
@@ -122,10 +122,10 @@ function ProjectView({ index }: { index: number }) {
 
       <section className="container-page flex flex-col gap-6 py-20 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <Eyebrow>Next project</Eyebrow>
+          <Eyebrow>Dự án sau</Eyebrow>
           <p className="mt-3 font-display text-[clamp(2rem,1.4rem+2vw,3.5rem)]">{next.name}</p>
         </div>
-        <ArrowLink to={`/projects/${next.slug}`}>View project</ArrowLink>
+        <ArrowLink to={`/projects/${next.slug}`}>Xem dự án</ArrowLink>
       </section>
     </>
   )

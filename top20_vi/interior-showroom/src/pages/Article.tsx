@@ -12,14 +12,14 @@ import { NotFound } from './NotFound'
 export function Article() {
   const { slug } = useParams()
   const post = POSTS.find((p) => p.slug === slug)
-  useDocumentTitle(post?.title ?? 'Not found')
+  useDocumentTitle(post?.title ?? 'Không tìm thấy')
   if (!post) return <NotFound />
   const more = POSTS.filter((p) => p.slug !== post.slug).slice(0, 2)
   return (
     <article>
       <header className="container-page max-w-4xl pt-10 pb-12 text-center lg:pt-16">
         <Link to="/journal" className="inline-flex min-h-11 items-center gap-2 label-track text-muted hover:text-ink">
-          <ArrowLeft className="size-4" strokeWidth={1.5} aria-hidden /> Journal
+          <ArrowLeft className="size-4" strokeWidth={1.5} aria-hidden /> Tạp chí
         </Link>
         <Eyebrow className="mt-8">
           {post.category} · <time dateTime={post.date}>{formatDate(post.date)}</time> · {post.minutes} min read
@@ -41,7 +41,7 @@ export function Article() {
       <section aria-labelledby="more-title" className="border-t border-line bg-linen">
         <div className="container-page py-20">
           <h2 id="more-title" className="font-display text-[clamp(1.75rem,1.3rem+1.4vw,2.5rem)]">
-            Keep reading
+            Đọc tiếp
           </h2>
           <div className="mt-10 grid gap-10 md:grid-cols-2">
             {more.map((p) => (

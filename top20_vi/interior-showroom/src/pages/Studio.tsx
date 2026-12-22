@@ -16,19 +16,19 @@ export function Studio() {
           <Display as="h1" lines={STUDIO.title} size="lg" className="mt-4" />
           <p className="mt-9 max-w-lg text-[16px] leading-relaxed text-ink-2">{STUDIO.intro}</p>
           <ArrowLink to="/consultation" className="mt-10">
-            Work with us
+            Làm cùng chúng tôi
           </ArrowLink>
         </div>
         <div className="grid grid-cols-[1fr_1.5fr] items-end gap-3">
-          <Photo src={IMG.linen} alt="Linen, river stones and a carved wooden spoon from the material library" ratio="3 / 4" />
-          <Photo src={IMG.showroom} alt="The showroom floor" ratio="4 / 5" />
+          <Photo src={IMG.linen} alt="Vải lanh, sỏi suối và muỗng gỗ tiện tay từ thư viện vật liệu" ratio="3 / 4" />
+          <Photo src={IMG.showroom} alt="Sàn showroom" ratio="4 / 5" />
         </div>
       </section>
 
       <section aria-labelledby="values-title" className="bg-linen">
         <div className="container-page py-24">
           <h2 id="values-title" className="sr-only">
-            What we believe
+            Điều chúng tôi tin
           </h2>
           <ol className="grid gap-12 md:grid-cols-3">
             {STUDIO.values.map((v, i) => (
@@ -47,7 +47,7 @@ export function Studio() {
       <Approach showScrollHint={false} />
 
       <section aria-labelledby="services-title" className="container-page py-24 lg:py-32">
-        <Eyebrow>Services</Eyebrow>
+        <Eyebrow>Dịch vụ</Eyebrow>
         <Display id="services-title" lines={['How we {w}ork']} size="md" className="mt-4" />
         <div className="mt-14 grid gap-px border border-line bg-line md:grid-cols-3">
           {STUDIO.services.map((s) => (
@@ -62,7 +62,7 @@ export function Studio() {
 
       <section aria-labelledby="team-title" className="container-page pb-28">
         <h2 id="team-title" className="font-display text-[clamp(1.75rem,1.3rem+1.4vw,2.5rem)]">
-          The people
+          Đội ngũ
         </h2>
         <ul className="mt-10 grid grid-cols-2 gap-6 lg:grid-cols-4">
           {STUDIO.team.map((t) => (

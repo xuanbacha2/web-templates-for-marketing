@@ -11,7 +11,7 @@ export function Wordmark({ tone = 'dark', className, onClick }: { tone?: 'dark' 
       aria-label={`${SITE.name}, home`}
       className={cx('inline-flex min-h-11 items-center font-serif text-[19px] tracking-[0.04em] uppercase', tone === 'light' ? 'text-cream' : 'text-ink', className)}
     >
-      Halde&nbsp;Haus
+      Nhà&nbsp;Xinh
     </Link>
   )
 }

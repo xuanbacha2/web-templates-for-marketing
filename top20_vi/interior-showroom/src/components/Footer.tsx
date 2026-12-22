@@ -15,9 +15,9 @@ export function Footer() {
           </div>
         </div>
         <nav aria-label="Footer">
-          <p className="label-track text-cream-muted">Explore</p>
+          <p className="label-track text-cream-muted">Khám phá</p>
           <ul className="mt-4 space-y-1">
-            {[...NAV, { to: '/quote', label: 'Quote list' }, { to: '/styleguide', label: 'Style guide' }].map((n) => (
+            {[...NAV, { to: '/quote', label: 'Báo giá' }].map((n) => (
               <li key={n.to}>
                 <Link to={n.to} className="link-underline inline-flex min-h-10 items-center text-[15px]">
                   {n.label}
@@ -45,7 +45,7 @@ export function Footer() {
           </dl>
         </div>
         <div>
-          <p className="label-track text-cream-muted">Contact</p>
+          <p className="label-track text-cream-muted">Liên hệ</p>
           <ul className="mt-4 space-y-1 text-[15px]">
             <li>
               <a href={`mailto:${SITE.email}`} className="link-underline inline-flex min-h-10 items-center">
@@ -68,11 +68,11 @@ export function Footer() {
         </div>
       </div>
       <p aria-hidden className="pointer-events-none relative z-0 -mb-[0.16em] text-center font-display text-[clamp(4rem,14.5vw,14rem)] leading-[0.8] tracking-[-0.01em] whitespace-nowrap text-cream/[0.07]">
-        Halde Haus
+        Nhà Xinh
       </p>
       <div className="container-page relative z-10 flex flex-col gap-2 border-t border-night-line py-6 text-[13px] text-cream-muted sm:flex-row sm:justify-between">
-        <p>© {new Date().getFullYear()} {SITE.name}. Interior design and furniture, Hamburg.</p>
-        <p>Photography is placeholder imagery; replace it with your own.</p>
+        <p>© {new Date().getFullYear()} {SITE.name}. Website Concept Demo · Đề xuất giao diện nâng cấp trình diễn cho Nhà Xinh.</p>
+        <p>Showroom Thảo Điền · Quận 1 · Hà Nội.</p>
       </div>
     </footer>
   )

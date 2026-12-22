@@ -21,7 +21,7 @@ export function ProductCard({ product, className, forceHover }: { product: Produ
           ratio="4 / 5"
           imgClassName="transition-transform duration-[1.2s] ease-[var(--ease-out-soft)] group-hover/pc:scale-[1.04] group-data-[force=hover]/pc:scale-[1.04]"
         />
-        {product.isNew && <span className="absolute top-3 left-3 bg-paper/90 px-2.5 py-1 label-track text-[10px] text-ink">New</span>}
+        {product.isMới && <span className="absolute top-3 left-3 bg-paper/90 px-2.5 py-1 label-track text-[10px] text-ink">Mới</span>}
         <button
           type="button"
           onClick={() => {
