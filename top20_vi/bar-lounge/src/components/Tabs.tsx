@@ -24,7 +24,7 @@ export function Tabs<T extends string>({
     if (e.key === 'ArrowRight') next = (i + 1) % tabs.length
     if (e.key === 'ArrowLeft') next = (i - 1 + tabs.length) % tabs.length
     if (e.key === 'Home') next = 0
-    if (e.key === 'End') next = tabs.length - 1
+    if (e.key === 'Cuối') next = tabs.length - 1
     if (next < 0) return
     e.preventDefault()
     onChange(tabs[next].id)

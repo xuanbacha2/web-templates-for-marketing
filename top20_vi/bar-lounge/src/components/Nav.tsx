@@ -34,9 +34,9 @@ export function Nav() {
         scrolled ? 'bg-night/92 shadow-[0_1px_0_rgb(176_141_87/0.25)] backdrop-blur-md' : 'bg-transparent',
       )}
     >
-      <nav aria-label="Main" className={cx('container-page grid grid-cols-[1fr_auto_1fr] items-center transition-[height] duration-300', scrolled ? 'h-[72px]' : 'h-[88px] xl:h-[104px]')}>
+      <nav aria-label="Nội dung chính" className={cx('container-page grid grid-cols-[1fr_auto_1fr] items-center transition-[height] duration-300', scrolled ? 'h-[72px]' : 'h-[88px] xl:h-[104px]')}>
         <div className="flex items-center gap-5">
-          <IconButton tone="dark" aria-label="Open menu" aria-expanded={open} onClick={() => setOpen(true)} className="xl:hidden">
+          <IconButton tone="dark" aria-label="Mở menu" aria-expanded={open} onClick={() => setOpen(true)} className="xl:hidden">
             <Menu className="size-5" />
           </IconButton>
           <ul className="hidden items-center gap-6 xl:flex">
@@ -74,7 +74,7 @@ export function Nav() {
           </span>
           <Link
             to="/reservations"
-            aria-label="Reserve a table"
+            aria-label="Đặt bàn"
             className="inline-flex size-11 items-center justify-center border border-smoke/30 text-smoke transition-colors hover:border-gold-light hover:text-gold-light xl:hidden"
           >
             <CalendarCheck className="size-5" />
@@ -93,7 +93,7 @@ function MobileMenu({ open, onClose, bookings }: { open: boolean; onClose: () =>
 function MenuPanel({ onClose, bookings }: { onClose: () => void; bookings: number }) {
   const ref = useRef<HTMLDivElement>(null)
   useFocusTrap(true, ref, onClose)
-  const items = [...NAV, { to: '/reservations', label: 'Reserve a table' }, { to: '/bookings', label: bookings ? `My bookings (${bookings})` : 'My bookings' }]
+  const items = [...NAV, { to: '/reservations', label: 'Đặt bàn' }, { to: '/bookings', label: bookings ? `My bookings (${bookings})` : 'Lịch của tôi' }]
   return (
     <motion.div
       ref={ref}
@@ -108,7 +108,7 @@ function MenuPanel({ onClose, bookings }: { onClose: () => void; bookings: numbe
     >
       <div className="container-page flex h-[88px] shrink-0 items-center justify-between">
         <Logo size="sm" />
-        <IconButton tone="dark" aria-label="Close menu" onClick={onClose}>
+        <IconButton tone="dark" aria-label="Đóng menu" onClick={onClose}>
           <X className="size-5" />
         </IconButton>
       </div>

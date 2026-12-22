@@ -12,7 +12,7 @@ import { Reveal } from './Reveal'
 import { SectionHeading } from './Typography'
 import { firstOpenDate, maxBookDate } from '../lib/dates'
 
-/** The cream "Make a reservation" band: party, date and time, then on to /reservations. */
+/** The cream "Đặt bàn ngay" band: party, date and time, then on to /reservations. */
 export function ReservationBand({ className }: { className?: string }) {
   const navigate = useNavigate()
   const [party, setParty] = useState(2)
@@ -32,12 +32,12 @@ export function ReservationBand({ className }: { className?: string }) {
     <section aria-labelledby="reserve-title" className={cx('relative overflow-hidden bg-[linear-gradient(115deg,#ffffff_0%,var(--color-cream)_45%,var(--color-cream-2)_100%)] py-20 lg:py-28', className)}>
       <div className="container-page">
         <Reveal>
-          <SectionHeading id="reserve-title" eyebrow="Get your experience" icon={ConciergeBell} title="Make a reservation" align="center" className="[&_h2]:uppercase [&_h2]:tracking-[0.01em]" />
+          <SectionHeading id="reserve-title" eyebrow="Nhận vé ngay" icon={ConciergeBell} title="Đặt bàn ngay" align="center" className="[&_h2]:uppercase [&_h2]:tracking-[0.01em]" />
         </Reveal>
         <Reveal delay={0.1}>
           <form onSubmit={submit} noValidate className="mx-auto mt-12 flex max-w-[66rem] flex-col items-center gap-10 lg:mt-14">
             <div className="grid w-full gap-4 sm:grid-cols-3 sm:gap-5">
-              <Field label="Guests" hideLabel>
+              <Field label="Số khách" hideLabel>
                 {(p) => (
                   <Select {...p} value={party} onChange={(e) => setParty(Number(e.target.value))} className="border-gold/45 bg-paper/70">
                     {Array.from({ length: RESERVATION.maxParty }, (_, i) => i + 1).map((n) => (

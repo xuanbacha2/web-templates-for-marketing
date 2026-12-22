@@ -1,64 +1,49 @@
-// Every string, price, date and photo on the site lives in this file.
-// Edit here first; the pages and the Worker both read it.
-
 export const SITE = {
-  name: 'Velvet Hour',
-  role: 'Cocktail bar & lounge',
-  tagline: 'Cocktails, live music and late nights by the river.',
-  address: ['14 Lantern Row', 'Riverside Quarter'],
-  phone: '+1 555 014 2290',
-  phoneHref: 'tel:+15550142290',
-  email: 'hello@velvethour.example',
+  name: 'Phố Đêm',
+  role: 'Cocktail & Lounge Rooftop',
+  tagline: 'Cocktail Việt, nhạc sống và những đêm muộn trên tầng 12 Quận 1.',
+  address: ['Tầng 12, 91 Nam Kỳ Khởi Nghĩa', 'Phường Bến Nghé, Quận 1, TP.HCM'],
+  phone: '028 3822 0146',
+  phoneHref: 'tel:+842838220146',
+  email: 'hello@phodem.vn',
   instagram: 'https://www.instagram.com/',
   mapsUrl: 'https://www.openstreetmap.org/',
 }
 
-// Opening hours, Sunday = 0. `null` means closed. Times are 24h "HH:MM";
-// a close earlier than the open runs past midnight.
 export const HOURS: { day: string; open: string | null; close: string | null }[] = [
-  { day: 'Sunday', open: '16:00', close: '23:00' },
-  { day: 'Monday', open: null, close: null },
-  { day: 'Tuesday', open: '17:00', close: '00:00' },
-  { day: 'Wednesday', open: '17:00', close: '00:00' },
-  { day: 'Thursday', open: '17:00', close: '01:00' },
-  { day: 'Friday', open: '17:00', close: '02:00' },
-  { day: 'Saturday', open: '16:00', close: '02:00' },
+  { day: 'Chủ nhật', open: '16:00', close: '23:00' },
+  { day: 'Thứ hai', open: null, close: null },
+  { day: 'Thứ ba', open: '17:00', close: '00:00' },
+  { day: 'Thứ tư', open: '17:00', close: '00:00' },
+  { day: 'Thứ năm', open: '17:00', close: '01:00' },
+  { day: 'Thứ sáu', open: '17:00', close: '02:00' },
+  { day: 'Thứ bảy', open: '16:00', close: '02:00' },
 ]
-
-// ---------------------------------------------------------------------------
-// Photos. Every image on the site comes through PHOTOS. The placeholders are
-// generated images in /public/images; swap each `src` for your own photography
-// (a file in /public/images or any URL) and update its `alt` text.
 
 export type Photo = { src: string; alt: string }
 
 export const PHOTOS = {
-  hero: { src: '/images/hero.webp', alt: 'Guests raising glasses of red and white wine in a candle-lit lounge' },
-  hiddenNights: { src: '/images/hidden-nights.webp', alt: 'A long candle-lit table set for a supper club' },
-  shiningSparkle: { src: '/images/shining-sparkle.webp', alt: 'A dancer in sequins under pink neon light' },
-  jazz: { src: '/images/jazz.webp', alt: 'A jazz trio on a small stage under a warm spotlight' },
-  backbar: { src: '/images/backbar.webp', alt: 'A backlit bar with shelves of bottles and brass pendant lamps' },
-  garden: { src: '/images/garden.webp', alt: 'A riverside garden at dusk under strings of festoon lights' },
-  ballroom: { src: '/images/ballroom.webp', alt: 'An events room with crystal chandeliers and round tables dressed in cream' },
-  velvetRoom: { src: '/images/velvet-room.webp', alt: 'Green velvet armchairs beside a low brass lamp and a record player' },
-  coupe: { src: '/images/coupe.webp', alt: 'A pale gold cocktail in a coupe glass with a lemon twist' },
-  negroni: { src: '/images/negroni.webp', alt: 'A negroni over a single large ice cube' },
-  candles: { src: '/images/candles.webp', alt: 'Candles flickering on a marble bar top' },
-  disco: { src: '/images/disco.webp', alt: 'A mirror ball scattering light across a dance floor' },
-  whisky: { src: '/images/whisky.webp', alt: 'Whisky in a crystal tumbler beside a cheese board' },
-  champagne: { src: '/images/champagne.webp', alt: 'Champagne poured into a tower of coupes' },
-  vinyl: { src: '/images/vinyl.webp', alt: 'A record spinning on the bar turntable' },
+  hero: { src: '/images/hero.webp', alt: 'Khách nâng ly trong không gian lounge ánh nến' },
+  hiddenNights: { src: '/images/hidden-nights.webp', alt: 'Bàn dài thắp nến cho bữa tối supper club' },
+  shiningSparkle: { src: '/images/shining-sparkle.webp', alt: 'Vũ công mặc sequin dưới ánh đèn neon hồng' },
+  jazz: { src: '/images/jazz.webp', alt: 'Bộ ba jazz diễn trên sân khấu nhỏ dưới đèn vàng' },
+  backbar: { src: '/images/backbar.webp', alt: 'Quầy bar ngược sáng với kệ chai và đèn thả đồng' },
+  garden: { src: '/images/garden.webp', alt: 'Khu vườn trên cao lúc hoàng hôn dưới dây đèn' },
+  ballroom: { src: '/images/ballroom.webp', alt: 'Phòng tiệc với đèn chùm pha lê và bàn tròn khăn kem' },
+  velvetRoom: { src: '/images/velvet-room.webp', alt: 'Ghế nhung xanh cạnh đèn đồng thấp và máy quay đĩa' },
+  coupe: { src: '/images/coupe.webp', alt: 'Cocktail vàng nhạt trong ly coupe với vỏ chanh xoắn' },
+  negroni: { src: '/images/negroni.webp', alt: 'Ly negroni với một viên đá lớn' },
+  candles: { src: '/images/candles.webp', alt: 'Nến lung linh trên mặt bàn đá cẩm thạch' },
+  disco: { src: '/images/disco.webp', alt: 'Quả cầu gương tỏa sáng khắp sàn nhảy' },
+  whisky: { src: '/images/whisky.webp', alt: 'Whisky trong ly pha lê cạnh đĩa phô mai' },
+  champagne: { src: '/images/champagne.webp', alt: 'Sâm banh rót vào tháp ly coupe' },
+  vinyl: { src: '/images/vinyl.webp', alt: 'Đĩa than đang quay trên bàn xoay ở quầy bar' },
 } satisfies Record<string, Photo>
 
 export type PhotoKey = keyof typeof PHOTOS
 
-// ---------------------------------------------------------------------------
-// Events. Dates are computed relative to today so the lineup never goes stale:
-// `when` is [weekday (0 = Sunday), weeks ahead].
-
-export type EventCategory = 'Live music' | 'DJ night' | 'Tasting' | 'Supper club'
-
-export const EVENT_CATEGORIES: EventCategory[] = ['Live music', 'DJ night', 'Tasting', 'Supper club']
+export type EventCategory = 'Nhạc sống' | 'Đêm DJ' | 'Nếm thử' | 'Tiệc tối'
+export const EVENT_CATEGORIES: EventCategory[] = ['Nhạc sống', 'Đêm DJ', 'Nếm thử', 'Tiệc tối']
 
 type EventSeed = {
   slug: string
@@ -69,7 +54,6 @@ type EventSeed = {
   end: string
   price: number
   capacity: number
-  /** Tickets left before any booking made in this browser. 0 = sold out. */
   remaining: number
   photo: PhotoKey
   summary: string
@@ -81,120 +65,120 @@ type EventSeed = {
 const EVENT_SEEDS: EventSeed[] = [
   {
     slug: 'hidden-nights',
-    title: 'Hidden Nights',
-    category: 'Supper club',
+    title: 'Đêm Kín',
+    category: 'Tiệc tối',
     when: [6, 0],
     start: '19:00',
     end: '23:00',
-    price: 65,
+    price: 850000,
     capacity: 40,
     remaining: 0,
     photo: 'hiddenNights',
-    summary: 'A candle-lit supper behind the bookcase, five courses and a trio in the corner.',
+    summary: 'Bữa tối sau kệ sách, một bàn dài thắp nến, năm món và bộ ba jazz kẹp ở góc phòng.',
     description: [
-      'Once a month we close the back room, light every candle we own and set one long table. Our kitchen cooks five small courses, and the bar matches each with a drink made for it.',
-      'A piano trio plays from eight until late. Seats are shared, so come ready to meet the people beside you.',
+      'Mỗi tháng một lần, chúng tôi đóng cửa phòng sau, thắp hết nến và kê một bàn dài. Bếp làm năm món nhỏ, quầy bar pha riêng một ly cho từng món.',
+      'Bộ ba piano chơi từ 8 giờ đến khuya. Bàn dài ngồi chung, nên hãy đến với tinh thần làm quen người ngồi cạnh.',
     ],
-    lineup: ['The Lantern Row Trio', 'Chef Ines Varga', 'Head bartender Theo Marsh'],
-    includes: ['Welcome spritz', 'Five courses with paired drinks', 'Reserved seat at the long table'],
+    lineup: ['Bộ ba Phố Đêm', 'Bếp trưởng Thuỳ An', 'Trưởng quầy bar Việt Long'],
+    includes: ['Ly chào mừng', 'Năm món kèm cocktail pairing', 'Chỗ ngồi riêng ở bàn dài'],
   },
   {
     slug: 'shining-sparkle',
-    title: 'Shining Sparkle',
-    category: 'DJ night',
+    title: 'Lấp Lánh',
+    category: 'Đêm DJ',
     when: [6, 1],
     start: '21:00',
     end: '02:00',
-    price: 20,
+    price: 250000,
     capacity: 160,
     remaining: 46,
     photo: 'shiningSparkle',
-    summary: 'Glitter, disco edits and the mirror ball turned up until two.',
+    summary: 'Kim tuyến, disco remix và quả cầu gương quay tới 2 giờ sáng.',
     description: [
-      'Our resident DJs dig out the disco, boogie and house records that made the lounge famous. Dress code is sparkle, and the door team is generous with the glitter.',
-      'Entry includes a glass of something bright on arrival. Tables can be held for groups of six or more.',
+      'DJ thường trú lục lại những đĩa disco, boogie và house làm nên tên tuổi Phố Đêm. Dress code là chút lấp lánh, đội cửa luôn tay sẵn kim tuyến.',
+      'Vé gồm một ly cocktail tươi mát lúc vào. Nhóm sáu người trở lên có thể giữ bàn.',
     ],
-    lineup: ['DJ Mira Sol', 'Faye & The Mirrorball', 'Resident: Odile'],
-    includes: ['Entry from 9pm', 'Glass of crémant on arrival', 'Cloakroom'],
+    lineup: ['DJ Minh Tú', 'Faye & The Mirrorball', 'Thường trú: DJ Uyên Nhi'],
+    includes: ['Vào cửa từ 21:00', 'Một ly cocktail chào mừng', 'Gửi áo khoác'],
   },
   {
-    slug: 'velvet-jazz-sessions',
-    title: 'Velvet Jazz Sessions',
-    category: 'Live music',
+    slug: 'pho-dem-jazz',
+    title: 'Jazz Phố Đêm',
+    category: 'Nhạc sống',
     when: [4, 1],
     start: '19:30',
     end: '23:00',
-    price: 15,
+    price: 200000,
     capacity: 80,
     remaining: 22,
     photo: 'jazz',
-    summary: 'Two sets of standards and a late jam that anyone with a horn can join.',
+    summary: 'Hai set nhạc chuẩn và phần jam khuya mở cho ai mang theo nhạc cụ.',
     description: [
-      'Every other Thursday a different quartet takes the stage for two sets of standards, ballads and the odd surprise. After eleven the stage opens to anyone who brought an instrument.',
-      'Lounge seats are first come; booked tickets hold a spot at the bar or a low table.',
+      'Cách tuần một lần, một ban tứ tấu khách mời chơi hai set gồm nhạc chuẩn, ballad và vài bản bất ngờ. Sau 11 giờ sân khấu mở cho bất kỳ ai cầm theo nhạc cụ.',
+      'Ghế lounge theo thứ tự đến trước; vé đặt trước giữ chỗ ở quầy bar hoặc bàn thấp.',
     ],
-    lineup: ['Clara Holt Quartet', 'Open jam from 11pm'],
-    includes: ['Two live sets', 'Reserved lounge seat', 'Bar snacks'],
+    lineup: ['Ban tứ tấu Hoài Thu', 'Jam mở từ 23:00'],
+    includes: ['Hai set nhạc sống', 'Ghế lounge đặt trước', 'Đồ ăn nhẹ tại quầy'],
   },
   {
     slug: 'negroni-masterclass',
-    title: 'Negroni Masterclass',
-    category: 'Tasting',
+    title: 'Lớp học Negroni',
+    category: 'Nếm thử',
     when: [3, 2],
     start: '18:30',
     end: '20:30',
-    price: 45,
+    price: 550000,
     capacity: 16,
     remaining: 0,
     photo: 'negroni',
-    summary: 'Stir three classics and three of ours with the bar team, then take the recipes home.',
+    summary: 'Cùng đội bar khuấy ba ly kinh điển và ba ly nhà làm, rồi mang công thức về nhà.',
     description: [
-      'Gin, vermouth and bitters in equal measure sounds simple until you start changing one of them. Theo walks you through the classic, the Sbagliato and the Boulevardier, then three of our own twists.',
-      'You make every drink yourself at the bar. Limited to sixteen guests so everyone gets a station.',
+      'Gin, vermouth và bitters chia đều nghe rất dễ, cho tới khi bạn bắt đầu đổi một thành phần. Long hướng dẫn từng ly: bản kinh điển, Sbagliato, Boulevardier, rồi ba biến tấu của Phố Đêm.',
+      'Bạn tự pha từng ly tại quầy. Lớp giới hạn 16 khách để ai cũng có góc làm riêng.',
     ],
-    lineup: ['Theo Marsh, head bartender'],
-    includes: ['Six cocktails you make yourself', 'Bar snacks', 'Printed recipe cards'],
+    lineup: ['Việt Long, trưởng quầy bar'],
+    includes: ['Sáu ly cocktail tự pha', 'Đồ ăn nhẹ', 'Thẻ công thức in sẵn'],
   },
   {
     slug: 'midnight-disco',
-    title: 'Midnight Disco',
-    category: 'DJ night',
+    title: 'Disco Nửa Đêm',
+    category: 'Đêm DJ',
     when: [5, 2],
     start: '22:00',
     end: '02:00',
-    price: 12,
+    price: 150000,
     capacity: 160,
     remaining: 88,
     photo: 'disco',
-    summary: 'The lounge turns into a dance floor at ten. Lights low, records loud.',
+    summary: 'Lounge biến thành sàn nhảy từ 10 giờ tối. Đèn mờ, nhạc đủ lớn.',
     description: [
-      'We push back the armchairs, drop the lights and let the record crate do the work. Expect Italo, soul and the songs you forgot you loved.',
+      'Chúng tôi dời ghế bành sang một bên, hạ đèn và để thùng đĩa than làm việc. Có Italo, soul và những bài bạn quên là mình từng thích.',
     ],
-    lineup: ['DJ Kasper Lune', 'Resident: Odile'],
-    includes: ['Entry from 10pm', 'Cloakroom'],
+    lineup: ['DJ Quốc Bảo', 'Thường trú: DJ Uyên Nhi'],
+    includes: ['Vào cửa từ 22:00', 'Gửi áo khoác'],
   },
   {
     slug: 'smoke-and-oak',
-    title: 'Smoke & Oak',
-    category: 'Tasting',
+    title: 'Khói & Gỗ Sồi',
+    category: 'Nếm thử',
     when: [2, 3],
     start: '19:00',
     end: '21:00',
-    price: 55,
+    price: 650000,
     capacity: 20,
     remaining: 9,
     photo: 'whisky',
-    summary: 'Six whiskies from peat to sherry cask, with a cheese board built to match.',
+    summary: 'Sáu loại whisky từ than bùn tới thùng sherry, kèm đĩa phô mai ghép riêng.',
     description: [
-      'A guided tasting of six whiskies, from a light Lowland to a heavily peated Islay. Our cheesemonger pairs a small board with each pour.',
+      'Buổi nếm có hướng dẫn với sáu loại whisky, từ Lowland nhẹ tới Islay nồng khói. Mỗi ly đi kèm một miếng phô mai do quầy bếp chọn.',
     ],
-    lineup: ['Guest host: Rosa Achterberg'],
-    includes: ['Six measured pours', 'Paired cheese board', 'Tasting notes to take home'],
+    lineup: ['Khách mời nếm: Hoàng Nam'],
+    includes: ['Sáu ly nếm', 'Đĩa phô mai ghép', 'Ghi chú nếm mang về'],
   },
   {
     slug: 'vinyl-sundays',
-    title: 'Vinyl Sundays',
-    category: 'Live music',
+    title: 'Chủ Nhật Đĩa Than',
+    category: 'Nhạc sống',
     when: [0, 1],
     start: '16:00',
     end: '22:00',
@@ -202,37 +186,36 @@ const EVENT_SEEDS: EventSeed[] = [
     capacity: 90,
     remaining: 90,
     photo: 'vinyl',
-    summary: 'Bring a record, we play it. Free entry and slow Sunday cocktails.',
+    summary: 'Mang đĩa tới, chúng tôi bật. Vào cửa miễn phí, cocktail chiều thong thả.',
     description: [
-      'The turntable lives on the bar on Sundays. Bring a record and we will put it on; the best one of the night wins a round for your table.',
-      'Free entry. Booking holds you a table in the lounge.',
+      'Máy quay đĩa nằm trên quầy bar cả ngày Chủ nhật. Mang đĩa đến và chúng tôi sẽ bật lên; đĩa hay nhất tối đó được một vòng đồ uống cho cả bàn.',
+      'Miễn phí vào cửa. Đặt trước để giữ bàn ở khu lounge.',
     ],
-    lineup: ['Hosted by the bar team'],
-    includes: ['Free entry', 'Reserved lounge table'],
+    lineup: ['Đội bar Phố Đêm dẫn chuyện'],
+    includes: ['Vào cửa miễn phí', 'Bàn lounge đặt trước'],
   },
   {
     slug: 'champagne-supper',
-    title: 'Champagne Supper',
-    category: 'Supper club',
+    title: 'Tiệc Sâm Banh',
+    category: 'Tiệc tối',
     when: [6, 3],
     start: '19:00',
     end: '23:30',
-    price: 95,
+    price: 1150000,
     capacity: 36,
     remaining: 14,
     photo: 'champagne',
-    summary: 'Four grower champagnes, four courses and a coupe tower at midnight.',
+    summary: 'Bốn loại sâm banh nhà vườn, bốn món và tháp ly lúc nửa đêm.',
     description: [
-      'A long table in the Atrium, four small-house champagnes poured by the grower who made them, and a menu written around the bubbles.',
+      'Một bàn dài ở khu Atrium, bốn loại sâm banh nhà vườn rót bởi chính người làm ra chúng, thực đơn viết quanh vị bọt.',
     ],
-    lineup: ['Chef Ines Varga', 'Guest grower: Maison Albrecht'],
-    includes: ['Four courses', 'Four champagnes', 'The midnight coupe tower'],
+    lineup: ['Bếp trưởng Thuỳ An', 'Nhà vườn khách mời: Maison Albrecht'],
+    includes: ['Bốn món', 'Bốn ly sâm banh', 'Tháp ly lúc nửa đêm'],
   },
 ]
 
 export type VenueEvent = Omit<EventSeed, 'when'> & { date: string }
 
-/** YYYY-MM-DD in local time. */
 export function isoDate(d: Date) {
   const pad = (n: number) => String(n).padStart(2, '0')
   return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`
@@ -252,11 +235,7 @@ export function buildEvents(today = new Date()): VenueEvent[] {
 }
 
 export const EVENTS = buildEvents()
-
 export const findEvent = (slug: string | undefined) => EVENTS.find((e) => e.slug === slug)
-
-// ---------------------------------------------------------------------------
-// Private and special event spaces.
 
 export type Space = {
   slug: string
@@ -272,56 +251,53 @@ export type Space = {
 
 export const SPACES: Space[] = [
   {
-    slug: 'riverside-garden',
-    name: 'Riverside Garden',
-    kind: 'Outdoor',
+    slug: 'rooftop-garden',
+    name: 'Vườn Trời',
+    kind: 'Ngoài trời',
     photo: 'garden',
     summary:
-      'A walled garden on the water, with festoon lights, olive trees and heaters for cool nights. Made for summer parties and long golden hours.',
+      'Khu vườn trên cao nhìn ra phố, đèn dây, cây cọ và mái che cho đêm se lạnh. Hợp cho tiệc cuối tuần và giờ hoàng hôn kéo dài.',
     seated: 60,
     standing: 120,
-    minimumSpend: 2500,
-    features: ['Own garden bar', 'Heaters and canopy', 'Sound system for a DJ', 'Step-free access'],
+    minimumSpend: 25000000,
+    features: ['Quầy bar riêng ngoài trời', 'Mái che và đèn sưởi', 'Hệ thống âm thanh cho DJ', 'Lối đi không bậc'],
   },
   {
     slug: 'atrium-backbar',
-    name: 'Atrium Backbar',
-    kind: 'Food',
+    name: 'Atrium Quầy Sau',
+    kind: 'Tiệc tối',
     photo: 'ballroom',
     summary:
-      'Our grand room under the glass roof: chandeliers, a private backbar and space for long tables or rounds. Built for dinners, launches and weddings.',
+      'Phòng lớn dưới mái kính: đèn chùm, quầy bar riêng và chỗ cho bàn dài hoặc bàn tròn. Dành cho tiệc tối, ra mắt sản phẩm và tiệc cưới.',
     seated: 90,
     standing: 180,
-    minimumSpend: 4000,
-    features: ['Private backbar and bartenders', 'Chef’s set menus', 'Stage and projector', 'Cloakroom'],
+    minimumSpend: 40000000,
+    features: ['Quầy bar riêng và bartender', 'Thực đơn set của bếp trưởng', 'Sân khấu và máy chiếu', 'Gửi áo khoác'],
   },
   {
-    slug: 'velvet-room',
-    name: 'The Velvet Room',
-    kind: 'Private',
+    slug: 'phong-nhung',
+    name: 'Phòng Nhung',
+    kind: 'Riêng tư',
     photo: 'velvetRoom',
     summary:
-      'Behind the bookcase: green velvet, low lamps and a record player. A hidden lounge for birthdays, tastings and nights that should stay between friends.',
+      'Sau kệ sách: nhung xanh, đèn thấp và máy quay đĩa. Phòng lounge kín cho sinh nhật, buổi nếm và những đêm chỉ nên biết trong nhóm bạn.',
     seated: 18,
     standing: 30,
-    minimumSpend: 900,
-    features: ['Hidden entrance', 'Dedicated host', 'Your own playlist', 'Tasting flights'],
+    minimumSpend: 9000000,
+    features: ['Lối vào kín', 'Nhân viên phụ trách riêng', 'Danh sách nhạc của bạn', 'Set nếm cocktail'],
   },
 ]
 
-export const EVENT_TYPES = ['Birthday', 'Corporate', 'Wedding or engagement', 'Launch', 'Tasting', 'Something else']
+export const EVENT_TYPES = ['Sinh nhật', 'Công ty', 'Cưới hoặc lễ đính hôn', 'Ra mắt sản phẩm', 'Nếm thử', 'Mục khác']
 
 export const PACKAGES = [
-  { name: 'Aperitivo', price: 38, per: 'per guest', items: ['Two cocktails each', 'Three bar snacks', 'Two hours'] },
-  { name: 'Golden Hour', price: 72, per: 'per guest', items: ['Welcome spritz', 'Bowl food, five kinds', 'Four drinks each', 'Four hours'] },
-  { name: 'All Night', price: 120, per: 'per guest', items: ['Champagne on arrival', 'Seated dinner', 'Open bar until close', 'DJ or trio'] },
+  { name: 'Aperitivo', price: 380000, per: 'mỗi khách', items: ['Hai cocktail mỗi khách', 'Ba món ăn nhẹ', 'Hai giờ'] },
+  { name: 'Giờ Vàng', price: 720000, per: 'mỗi khách', items: ['Ly chào mừng', 'Năm loại đồ ăn dạng bát', 'Bốn ly mỗi khách', 'Bốn giờ'] },
+  { name: 'Trọn Đêm', price: 1200000, per: 'mỗi khách', items: ['Sâm banh lúc đón khách', 'Tiệc tối tại bàn', 'Quầy bar mở tới giờ đóng', 'DJ hoặc ban tam tấu'] },
 ]
 
-// ---------------------------------------------------------------------------
-// Menu.
-
-export type MenuTag = 'House favourite' | 'Zero proof' | 'Vegan' | 'Gluten free'
-export const MENU_TAGS: MenuTag[] = ['House favourite', 'Zero proof', 'Vegan', 'Gluten free']
+export type MenuTag = 'Được yêu thích' | 'Không cồn' | 'Thuần chay' | 'Không gluten'
+export const MENU_TAGS: MenuTag[] = ['Được yêu thích', 'Không cồn', 'Thuần chay', 'Không gluten']
 
 export type MenuItem = { name: string; description: string; price: number; tags: MenuTag[]; abv?: string }
 export type MenuSection = { id: string; label: string; intro: string; photo: PhotoKey; items: MenuItem[] }
@@ -329,189 +305,181 @@ export type MenuSection = { id: string; label: string; intro: string; photo: Pho
 export const MENU: MenuSection[] = [
   {
     id: 'signatures',
-    label: 'Signatures',
-    intro: 'Our own drinks, written each season by the bar team.',
+    label: 'Cocktail đặc trưng',
+    intro: 'Đồ uống riêng của quán, đội bar viết lại theo mùa.',
     photo: 'coupe',
     items: [
-      { name: 'Velvet Hour', description: 'Cognac, black fig, Amontillado, a drop of cacao. Stirred, served on a large cube.', price: 16, tags: ['House favourite', 'Vegan', 'Gluten free'], abv: '24%' },
-      { name: 'Lantern Row', description: 'Gin, white peach, chamomile, sparkling wine.', price: 15, tags: ['Vegan', 'Gluten free'], abv: '12%' },
-      { name: 'Midnight Garden', description: 'Mezcal, green chartreuse, cucumber, lime, sea salt.', price: 16, tags: ['Vegan', 'Gluten free'], abv: '18%' },
-      { name: 'Gold Leaf Sour', description: 'Bourbon, honey, lemon, egg white, edible gold.', price: 17, tags: ['House favourite', 'Gluten free'], abv: '16%' },
-      { name: 'Riverside Spritz', description: 'Rhubarb aperitivo, verjus, soda, orange.', price: 13, tags: ['Vegan', 'Gluten free'], abv: '8%' },
+      { name: 'Phố Đêm', description: 'Cognac, sung đen, rượu Amontillado, một giọt ca cao. Khuấy lạnh, rót đá lớn.', price: 250000, tags: ['Được yêu thích', 'Thuần chay', 'Không gluten'], abv: '24%' },
+      { name: 'Nam Kỳ', description: 'Gin, đào trắng, hoa cúc, sâm banh.', price: 240000, tags: ['Thuần chay', 'Không gluten'], abv: '12%' },
+      { name: 'Vườn Khuya', description: 'Mezcal, chartreuse xanh, dưa leo, chanh, muối biển.', price: 250000, tags: ['Thuần chay', 'Không gluten'], abv: '18%' },
+      { name: 'Sour Lá Vàng', description: 'Bourbon, mật ong, chanh, lòng trắng trứng, lá vàng thực phẩm.', price: 260000, tags: ['Được yêu thích', 'Không gluten'], abv: '16%' },
+      { name: 'Spritz Sông Sài Gòn', description: 'Aperitivo đại hoàng, verjus, soda, cam.', price: 210000, tags: ['Thuần chay', 'Không gluten'], abv: '8%' },
     ],
   },
   {
     id: 'classics',
-    label: 'Classics',
-    intro: 'The drinks that built the bar, made the way they were first written.',
+    label: 'Kinh điển',
+    intro: 'Những ly làm nên quán, pha đúng công thức gốc.',
     photo: 'negroni',
     items: [
-      { name: 'Negroni', description: 'Gin, Campari, sweet vermouth. Stirred, orange zest.', price: 14, tags: ['House favourite', 'Vegan', 'Gluten free'], abv: '26%' },
-      { name: 'Old Fashioned', description: 'Rye, demerara, Angostura and orange bitters.', price: 15, tags: ['Vegan', 'Gluten free'], abv: '32%' },
-      { name: 'Martini', description: 'Gin or vodka, dry vermouth, olive or twist. As cold as we can make it.', price: 15, tags: ['Vegan', 'Gluten free'], abv: '30%' },
-      { name: 'Daiquiri', description: 'White rum, lime, sugar. Nothing else.', price: 13, tags: ['Vegan', 'Gluten free'], abv: '20%' },
-      { name: 'Espresso Martini', description: 'Vodka, coffee liqueur, fresh espresso.', price: 14, tags: ['Vegan', 'Gluten free'], abv: '18%' },
+      { name: 'Negroni', description: 'Gin, Campari, vermouth đỏ. Khuấy lạnh, vỏ cam.', price: 220000, tags: ['Được yêu thích', 'Thuần chay', 'Không gluten'], abv: '26%' },
+      { name: 'Old Fashioned', description: 'Lúa mạch đen, đường demerara, Angostura và bitters cam.', price: 240000, tags: ['Thuần chay', 'Không gluten'], abv: '32%' },
+      { name: 'Martini', description: 'Gin hoặc vodka, vermouth khô, oliu hoặc vỏ chanh. Lạnh hết mức có thể.', price: 240000, tags: ['Thuần chay', 'Không gluten'], abv: '30%' },
+      { name: 'Daiquiri', description: 'Rum trắng, chanh, đường. Không gì khác.', price: 210000, tags: ['Thuần chay', 'Không gluten'], abv: '20%' },
+      { name: 'Espresso Martini', description: 'Vodka, rượu cà phê, espresso pha mới.', price: 220000, tags: ['Thuần chay', 'Không gluten'], abv: '18%' },
     ],
   },
   {
     id: 'zero',
-    label: 'Zero proof',
-    intro: 'Made with the same care, the same ice and the same glassware.',
+    label: 'Không cồn',
+    intro: 'Cùng sự chăm chút, cùng đá, cùng bộ ly.',
     photo: 'champagne',
     items: [
-      { name: 'Quiet Hour', description: 'Non-alcoholic aperitivo, pink grapefruit, tonic.', price: 9, tags: ['Zero proof', 'Vegan', 'Gluten free'] },
-      { name: 'Garden Party', description: 'Cucumber, elderflower, lime, soda, mint.', price: 9, tags: ['Zero proof', 'House favourite', 'Vegan', 'Gluten free'] },
-      { name: 'Smoked Cherry', description: 'Cherry, lapsang tea, lemon, a wisp of smoke.', price: 10, tags: ['Zero proof', 'Vegan', 'Gluten free'] },
+      { name: 'Giờ Yên', description: 'Aperitivo không cồn, bưởi hồng, tonic.', price: 150000, tags: ['Không cồn', 'Thuần chay', 'Không gluten'] },
+      { name: 'Vườn Tiệc', description: 'Dưa leo, hoa cơm cháy, chanh, soda, bạc hà.', price: 150000, tags: ['Không cồn', 'Được yêu thích', 'Thuần chay', 'Không gluten'] },
+      { name: 'Anh Đào Khói', description: 'Anh đào, trà nhãn xông khói, chanh, một làn khói.', price: 160000, tags: ['Không cồn', 'Thuần chay', 'Không gluten'] },
     ],
   },
   {
     id: 'wine',
-    label: 'Wine & bubbles',
-    intro: 'A short list from small growers, most by the glass.',
+    label: 'Vang & bọt',
+    intro: 'Danh sách ngắn từ các nhà vườn nhỏ, phần lớn bán theo ly.',
     photo: 'champagne',
     items: [
-      { name: 'Crémant de Loire, brut', description: 'Fine bubbles, green apple, brioche.', price: 12, tags: ['Vegan', 'Gluten free'] },
-      { name: 'Grower Champagne, extra brut', description: 'Chalky, lemon, almond. By the glass or bottle.', price: 19, tags: ['House favourite', 'Gluten free'] },
-      { name: 'Albariño', description: 'Salty, peach, bright. From Rías Baixas.', price: 11, tags: ['Vegan', 'Gluten free'] },
-      { name: 'Pinot Noir', description: 'Light, red cherry, a little earth.', price: 13, tags: ['Gluten free'] },
+      { name: 'Crémant de Loire, brut', description: 'Bọt mịn, táo xanh, bánh brioche.', price: 200000, tags: ['Thuần chay', 'Không gluten'] },
+      { name: 'Sâm banh nhà vườn, extra brut', description: 'Phấn, chanh, hạnh nhân. Theo ly hoặc chai.', price: 320000, tags: ['Được yêu thích', 'Không gluten'] },
+      { name: 'Albariño', description: 'Mặn, đào, sáng. Từ Rías Baixas.', price: 190000, tags: ['Thuần chay', 'Không gluten'] },
+      { name: 'Pinot Noir', description: 'Nhẹ, anh đào đỏ, chút đất.', price: 220000, tags: ['Không gluten'] },
     ],
   },
   {
     id: 'plates',
-    label: 'Small plates',
-    intro: 'From the kitchen until an hour before close.',
+    label: 'Món nhắm',
+    intro: 'Bếp phục vụ tới một giờ trước khi đóng cửa.',
     photo: 'candles',
     items: [
-      { name: 'Gildas', description: 'Anchovy, olive and guindilla pepper on a stick.', price: 7, tags: ['Gluten free'] },
-      { name: 'Truffle fries', description: 'Parmesan, rosemary salt, aioli.', price: 9, tags: ['House favourite'] },
-      { name: 'Burrata', description: 'Blood orange, pistachio, basil oil.', price: 14, tags: ['Gluten free'] },
-      { name: 'Crispy mushrooms', description: 'Oyster mushrooms, chilli honey, sesame.', price: 11, tags: ['Vegan'] },
-      { name: 'Cheese board', description: 'Three cheeses, quince, crackers.', price: 18, tags: [] },
+      { name: 'Gildas', description: 'Cá cơm, oliu và ớt guindilla xiên que.', price: 120000, tags: ['Không gluten'] },
+      { name: 'Khoai tây chiên nấm truffle', description: 'Parmesan, muối hương thảo, sốt aioli.', price: 150000, tags: ['Được yêu thích'] },
+      { name: 'Burrata', description: 'Cam đỏ, hạt dẻ cười, dầu húng quế.', price: 220000, tags: ['Không gluten'] },
+      { name: 'Nấm giòn', description: 'Nấm sò, mật ớt, mè.', price: 170000, tags: ['Thuần chay'] },
+      { name: 'Đĩa phô mai', description: 'Ba loại phô mai, mứt mộc qua, bánh giòn.', price: 280000, tags: [] },
     ],
   },
 ]
 
-// ---------------------------------------------------------------------------
-// Gallery.
-
-export type GalleryCategory = 'Bar' | 'Events' | 'Spaces' | 'Drinks'
-export const GALLERY_CATEGORIES: GalleryCategory[] = ['Bar', 'Events', 'Spaces', 'Drinks']
+export type GalleryCategory = 'Quầy bar' | 'Sự kiện' | 'Không gian' | 'Đồ uống'
+export const GALLERY_CATEGORIES: GalleryCategory[] = ['Quầy bar', 'Sự kiện', 'Không gian', 'Đồ uống']
 
 export const GALLERY: { photo: PhotoKey; caption: string; category: GalleryCategory; tall?: boolean }[] = [
-  { photo: 'hero', caption: 'Friday, nine o’clock', category: 'Bar', tall: true },
-  { photo: 'coupe', caption: 'The Velvet Hour, our house cocktail', category: 'Drinks' },
-  { photo: 'garden', caption: 'Riverside Garden at dusk', category: 'Spaces' },
-  { photo: 'shiningSparkle', caption: 'Shining Sparkle', category: 'Events', tall: true },
-  { photo: 'backbar', caption: 'The backbar', category: 'Bar' },
-  { photo: 'negroni', caption: 'Negroni, stirred', category: 'Drinks', tall: true },
-  { photo: 'ballroom', caption: 'The Atrium, set for a wedding', category: 'Spaces' },
-  { photo: 'jazz', caption: 'Velvet Jazz Sessions', category: 'Events' },
-  { photo: 'velvetRoom', caption: 'The Velvet Room', category: 'Spaces', tall: true },
-  { photo: 'candles', caption: 'Last orders', category: 'Bar' },
-  { photo: 'disco', caption: 'Midnight Disco', category: 'Events' },
-  { photo: 'whisky', caption: 'Smoke & Oak tasting', category: 'Drinks' },
+  { photo: 'hero', caption: 'Tối thứ Sáu, 9 giờ', category: 'Quầy bar', tall: true },
+  { photo: 'coupe', caption: 'Ly Phố Đêm, cocktail nhà làm', category: 'Đồ uống' },
+  { photo: 'garden', caption: 'Vườn Trời lúc chiều muộn', category: 'Không gian' },
+  { photo: 'shiningSparkle', caption: 'Đêm Lấp Lánh', category: 'Sự kiện', tall: true },
+  { photo: 'backbar', caption: 'Quầy bar sau', category: 'Quầy bar' },
+  { photo: 'negroni', caption: 'Negroni, khuấy lạnh', category: 'Đồ uống', tall: true },
+  { photo: 'ballroom', caption: 'Khu Atrium trong một tiệc cưới', category: 'Không gian' },
+  { photo: 'jazz', caption: 'Jazz Phố Đêm', category: 'Sự kiện' },
+  { photo: 'velvetRoom', caption: 'Phòng Nhung', category: 'Không gian', tall: true },
+  { photo: 'candles', caption: 'Giờ cuối', category: 'Quầy bar' },
+  { photo: 'disco', caption: 'Disco Nửa Đêm', category: 'Sự kiện' },
+  { photo: 'whisky', caption: 'Buổi nếm Khói & Gỗ Sồi', category: 'Đồ uống' },
 ]
-
-// ---------------------------------------------------------------------------
-// Reservations.
 
 export const RESERVATION = {
   minParty: 1,
   maxParty: 10,
-  /** Days ahead a table can be booked. */
   windowDays: 60,
   areas: [
-    { id: 'lounge', label: 'Lounge', note: 'Armchairs and low tables near the stage' },
-    { id: 'bar', label: 'Bar counter', note: 'Watch the bartenders work' },
-    { id: 'garden', label: 'Garden terrace', note: 'Heated, covered, by the water' },
+    { id: 'lounge', label: 'Lounge', note: 'Ghế bành và bàn thấp gần sân khấu' },
+    { id: 'bar', label: 'Quầy bar', note: 'Nhìn bartender pha chế' },
+    { id: 'garden', label: 'Sân vườn', note: 'Có mái che và đèn sưởi, nhìn ra phố' },
   ],
-  /** Seating times offered every open evening. */
   times: ['17:00', '17:30', '18:00', '18:30', '19:00', '19:30', '20:00', '20:30', '21:00', '21:30', '22:00'],
   holdMinutes: 15,
-  largeGroupNote: 'For eleven or more guests, send a private event enquiry and we will plan it with you.',
+  largeGroupNote: 'Nhóm từ 11 khách, hãy gửi yêu cầu tiệc riêng để chúng tôi lên kế hoạch cùng bạn.',
 }
 
 export const FAQ = [
-  { q: 'Do I need to book?', a: 'Walk-ins are always welcome at the bar. Booking holds a table in the lounge or garden, which we recommend on Fridays and Saturdays.' },
-  { q: 'Is there a dress code?', a: 'Smart casual. On DJ nights we love a little sparkle, but nobody is turned away for wearing trainers.' },
-  { q: 'How long is a table held?', a: 'We hold booked tables for fifteen minutes. If you are running late, call us and we will do what we can.' },
-  { q: 'Can I bring children?', a: 'Under 18s are welcome with an adult until 7pm in the garden. After 7pm the bar is 18+ and we check ID.' },
-  { q: 'Do you cater for allergies?', a: 'Yes. Tell us when you book or when you order and the kitchen and bar will adapt. Our menu marks vegan and gluten-free dishes.' },
-  { q: 'Is the venue accessible?', a: 'The ground floor, garden and accessible toilet are step-free. The Velvet Room is down a short flight of stairs.' },
+  { q: 'Có cần đặt bàn trước không?', a: 'Quầy bar luôn nhận khách vãng lai. Đặt trước giữ bàn khu lounge hoặc sân vườn, nên đặt vào tối thứ Sáu và thứ Bảy.' },
+  { q: 'Quán có quy định trang phục không?', a: 'Lịch sự thoải mái. Đêm DJ chúng tôi thích chút lấp lánh, nhưng không ai bị từ chối vì đi giày thể thao.' },
+  { q: 'Bàn đặt trước được giữ bao lâu?', a: 'Chúng tôi giữ bàn 15 phút. Nếu đến trễ, hãy gọi điện để quán sắp xếp.' },
+  { q: 'Có cho trẻ em vào không?', a: 'Khách dưới 18 tuổi đi cùng người lớn được vào khu sân vườn tới 19:00. Sau 19:00 quán dành cho khách 18+ và chúng tôi kiểm tra CCCD.' },
+  { q: 'Có phục vụ khách dị ứng không?', a: 'Có. Hãy nói khi đặt bàn hoặc gọi món để bếp và quầy bar điều chỉnh. Thực đơn có đánh dấu món thuần chay và không gluten.' },
+  { q: 'Quán có lối đi cho xe lăn không?', a: 'Tầng 12, sân vườn và nhà vệ sinh đều đi không bậc. Phòng Nhung đi xuống một đoạn cầu thang ngắn.' },
 ]
 
 export const GETTING_HERE = [
-  { label: 'Tram', text: 'Riverside stop, two minutes on foot.' },
-  { label: 'Parking', text: 'Lantern Row car park, free after 6pm.' },
-  { label: 'Bikes', text: 'Racks outside the garden gate.' },
+  { label: 'Xe máy', text: 'Gửi xe miễn phí ở tầng hầm toà nhà 91 Nam Kỳ Khởi Nghĩa.' },
+  { label: 'Taxi / Grab', text: 'Đến số 91 Nam Kỳ Khởi Nghĩa, lối vào sảnh đường Nguyễn Huệ.' },
+  { label: 'Metro', text: 'Ga Bến Thành, đi bộ 6 phút theo đường Nguyễn Huệ.' },
 ]
 
 export const ABOUT = {
-  heading: 'A lounge for every kind of evening',
-  body: 'Velvet Hour opened in an old boathouse on Lantern Row. We pour classic and seasonal cocktails, host live music most nights and keep the lights low until late.',
+  heading: 'Một chỗ ngồi cho mọi kiểu tối',
+  body: 'Phố Đêm mở ở tầng 12 một toà nhà cũ trên đường Nam Kỳ Khởi Nghĩa. Chúng tôi pha cocktail kinh điển và cocktail theo mùa, chơi nhạc sống gần như mỗi tối và giữ đèn thấp tới khuya.',
 }
 
 export const HOME = {
-  eyebrow: 'Events',
-  title: ['Every Night', 'Sparkles at Velvet Hour'],
-  intro: 'Velvet Hour nights glow with music and good company. Join us for live sets, DJ nights and tastings, and let every evening end a little later than planned.',
-  lineupEyebrow: 'Events',
-  lineupTitle: 'Our Events Lineup',
-  spacesEyebrow: 'Event spaces',
-  spacesTitle: 'Private and Special events',
+  eyebrow: 'Sự kiện',
+  title: ['Đêm nào cũng có', 'Điều đáng ở lại Phố Đêm'],
+  intro: 'Đêm ở Phố Đêm có nhạc, có bạn, có ly cocktail đúng vị. Ghé nghe nhạc sống, đêm DJ hay buổi nếm thử, rồi về muộn hơn dự tính một chút.',
+  lineupEyebrow: 'Lịch diễn',
+  lineupTitle: 'Tuần này có gì',
+  spacesEyebrow: 'Không gian',
+  spacesTitle: 'Tiệc riêng & sự kiện đặc biệt',
 }
 
 export const EVENTS_PAGE = {
-  eyebrow: 'What’s on',
-  title: 'Events at Velvet Hour',
-  intro: 'Live music on Thursdays, DJs at the weekend, tastings and supper clubs in between. Book tickets here; walk-ins welcome while space lasts.',
+  eyebrow: 'Đang diễn ra',
+  title: 'Sự kiện ở Phố Đêm',
+  intro: 'Nhạc sống tối thứ Năm, DJ cuối tuần, xen giữa là nếm thử và tiệc tối. Đặt vé ở đây; khách vãng lai được vào nếu còn chỗ.',
 }
 
 export const MENU_PAGE = {
-  eyebrow: 'Menu',
-  title: 'Drinks & small plates',
-  intro: 'Seasonal signatures, the classics done properly, zero-proof drinks with the same care, and small plates until an hour before close.',
+  eyebrow: 'Thực đơn',
+  title: 'Đồ uống & món nhắm',
+  intro: 'Cocktail theo mùa, đồ kinh điển pha đúng vị, đồ không cồn chăm chút như đồ có cồn, món nhắm phục vụ tới một giờ trước khi đóng cửa.',
 }
 
 export const PRIVATE_PAGE = {
-  eyebrow: 'Private events',
-  title: 'Make the room yours',
-  intro: 'Three spaces for ten to a hundred and eighty guests, a team that has hosted everything from proposals to product launches, and drinks written for your night.',
+  eyebrow: 'Tiệc riêng',
+  title: 'Thuê trọn không gian',
+  intro: 'Ba không gian cho 10 tới 180 khách, đội ngũ đã tổ chức từ lễ cầu hôn tới ra mắt sản phẩm, và thực đơn đồ uống viết riêng cho đêm của bạn.',
 }
 
 export const RESERVE_PAGE = {
-  eyebrow: 'Reservations',
-  title: 'Reserve a table',
-  intro: 'Book a table for up to ten in the lounge, at the bar or on the garden terrace. Walk-ins are always welcome at the bar.',
+  eyebrow: 'Đặt bàn',
+  title: 'Giữ bàn cho tối nay',
+  intro: 'Đặt bàn tối đa 10 khách ở khu lounge, quầy bar hoặc sân vườn. Quầy bar lúc nào cũng nhận khách vãng lai.',
 }
 
 export const BOOKINGS_PAGE = {
-  eyebrow: 'My bookings',
-  title: 'Your evenings',
-  intro: 'Tables and tickets booked in this browser. Cancel here, or call us if your plans change on the night.',
+  eyebrow: 'Lịch của tôi',
+  title: 'Những tối bạn đã đặt',
+  intro: 'Bàn và vé đặt trong trình duyệt này. Huỷ ở đây, hoặc gọi điện nếu kế hoạch đổi vào phút chót.',
 }
 
 export const GALLERY_PAGE = {
-  eyebrow: 'Gallery',
-  title: 'Inside Velvet Hour',
-  intro: 'The bar, the spaces and a few of the nights we remember.',
+  eyebrow: 'Thư viện ảnh',
+  title: 'Bên trong Phố Đêm',
+  intro: 'Quầy bar, các không gian và vài đêm chúng tôi còn nhớ.',
 }
 
 export const VISIT_PAGE = {
-  eyebrow: 'Visit',
-  title: 'Find us on Lantern Row',
-  intro: 'In the old boathouse by the river, two minutes from the Riverside tram stop.',
+  eyebrow: 'Ghé quán',
+  title: 'Tìm chúng tôi ở Nam Kỳ Khởi Nghĩa',
+  intro: 'Tầng 12 toà nhà số 91, phường Bến Nghé, Quận 1, TP.HCM.',
 }
 
 export const NOT_FOUND = {
-  page: { title: 'This door leads nowhere', body: 'The page you were after has moved or never existed. The bar, happily, is still where it was.', cta: 'Back to the lounge' },
-  event: { title: 'That night has passed', body: 'We could not find this event. It may have finished or changed date; the lineup has everything still to come.', cta: 'See the lineup' },
+  page: { title: 'Cánh cửa này không dẫn tới đâu', body: 'Trang bạn tìm đã dời đi hoặc chưa từng tồn tại. Còn quán thì vẫn ở chỗ cũ.', cta: 'Về phòng lounge' },
+  event: { title: 'Đêm đó đã qua rồi', body: 'Không tìm thấy sự kiện này. Có thể đã diễn ra hoặc đổi ngày; lịch sắp tới có đủ các đêm còn lại.', cta: 'Xem lịch diễn' },
 }
 
 export const NAV = [
-  { to: '/events', label: 'Events' },
-  { to: '/menu', label: 'Menu' },
-  { to: '/private-events', label: 'Private events' },
-  { to: '/gallery', label: 'Gallery' },
-  { to: '/visit', label: 'Visit' },
+  { to: '/events', label: 'Sự kiện' },
+  { to: '/menu', label: 'Thực đơn' },
+  { to: '/private-events', label: 'Tiệc riêng' },
+  { to: '/gallery', label: 'Thư viện ảnh' },
+  { to: '/visit', label: 'Ghé quán' },
 ]

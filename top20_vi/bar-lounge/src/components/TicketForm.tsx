@@ -88,14 +88,14 @@ export function TicketForm({ event, onDone }: { event: VenueEvent; onDone?: () =
         <span id={`tickets-${event.slug}`} className="text-[15px] font-semibold">
           Tickets
         </span>
-        <Stepper value={tickets} onChange={setTickets} min={1} max={max} label="Tickets" unit={['ticket', 'tickets']} />
+        <Stepper value={tickets} onChange={setTickets} min={1} max={max} label="Vé" unit={['ticket', 'tickets']} />
         <p className="text-[15px] text-muted">{remaining <= 12 ? `Only ${remaining} left.` : `${remaining} available.`} Up to {MAX_TICKETS} per booking.</p>
         {errors.tickets && <p className="text-[15px] text-danger">{errors.tickets}</p>}
       </div>
-      <Field label="Name" error={errors.name}>
+      <Field label="Họ và tên" error={errors.name}>
         {(p) => <Input {...p} autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} data-autofocus />}
       </Field>
-      <Field label="Email" error={errors.email} hint="We send the tickets here.">
+      <Field label="Email" error={errors.email} hint="Chúng tôi gửi vé qua đây.">
         {(p) => <Input {...p} type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />}
       </Field>
       {formError && <FormMessage tone="error">{formError}</FormMessage>}

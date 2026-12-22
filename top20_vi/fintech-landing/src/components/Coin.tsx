@@ -99,13 +99,13 @@ function CoinFace({ size, style }: { size: number; style: CSSProperties }) {
         <circle cx="100" cy="100" r="99" fill="url(#coin-sheen)" />
         <g fontFamily="'Inter Tight', Inter, sans-serif" fontWeight="700" fontSize="112" textAnchor="middle">
           <text x="102.5" y="141.5" fill="#56767c">
-            $
+            đ
           </text>
           <text x="98.5" y="137.5" fill="#e7f7f8">
-            $
+            đ
           </text>
           <text x="100" y="139.5" fill="#a5c3c7">
-            $
+            đ
           </text>
         </g>
       </svg>

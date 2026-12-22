@@ -24,7 +24,7 @@ import { useReducedMotion } from '../lib/useReducedMotion'
 
 const { mocks, ui } = featuresPage
 const ease = [0.22, 1, 0.36, 1] as const
-const money = (n: number) => '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+const money = (n: number) => n.toLocaleString('vi-VN') + 'đ'
 
 /* ------------------------------------------------------------------ */
 /* helpers                                                             */
@@ -77,7 +77,7 @@ function MockFrame({ label, children, className }: { label: string; children: Re
 }
 
 /* ------------------------------------------------------------------ */
-/* Cards mock: a fanned stack that cycles, plus "Issue card"           */
+/* Cards mock: a fanned stack that cycles, plus "Tạo thẻ"           */
 /* ------------------------------------------------------------------ */
 
 type StackCard = { id: string; name: string; theme: CardTheme; last: string; limit: string }
@@ -318,7 +318,7 @@ function InvoiceMock() {
           </ul>
           <div className="flex items-baseline justify-between border-t border-white/[0.06] pt-3">
             <span className="text-[14px] text-muted">{ui.invoice.total}</span>
-            <CountUp value={total} from={0} decimals={2} prefix="$" duration={0.5} className="font-display text-[24px] font-semibold tracking-[-0.03em] tabular" />
+            <CountUp value={total} from={0} decimals={2} suffix="đ" duration={0.5} className="font-display text-[24px] font-semibold tracking-[-0.03em] tabular" />
           </div>
 
           <AnimatePresence>
@@ -400,7 +400,7 @@ function AnalyticsMock() {
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="leading-tight">
             <div className="text-[13px] text-muted">{ui.analytics.spend}</div>
-            <CountUp value={period.total} decimals={2} prefix="$" duration={0.9} className="mt-1 block font-display text-[30px] font-semibold tracking-[-0.03em] tabular" />
+            <CountUp value={period.total} decimals={2} suffix="đ" duration={0.9} className="mt-1 block font-display text-[30px] font-semibold tracking-[-0.03em] tabular" />
             <div className="mt-1.5 flex items-center gap-2 text-[12px] text-muted">
               <Badge tone={period.change.startsWith('+') ? 'down' : 'up'} size="sm">
                 {period.change}

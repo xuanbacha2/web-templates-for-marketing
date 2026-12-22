@@ -29,8 +29,8 @@ function Detail({ event }: { event: VenueEvent }) {
   const facts = [
     { icon: CalendarDays, label: 'Date', value: formatDate(event.date) },
     { icon: Clock, label: 'Time', value: formatRange(event.start, event.end) },
-    { icon: Ticket, label: 'Price', value: event.price ? `${formatPrice(event.price)} per guest` : 'Free entry' },
-    { icon: Users, label: 'Capacity', value: `${event.capacity} guests` },
+    { icon: Ticket, label: 'Giá', value: event.price ? `${formatPrice(event.price)} per guest` : 'Vào cửa miễn phí' },
+    { icon: Users, label: 'Sức chứa', value: `${event.capacity} guests` },
   ]
 
   return (
@@ -114,7 +114,7 @@ function Detail({ event }: { event: VenueEvent }) {
       <section aria-labelledby="more-title" className="border-t border-line bg-[#faf8f5] py-16 lg:py-24">
         <div className="container-page">
           <Reveal>
-            <SectionHeading id="more-title" eyebrow="Also coming up" icon={CalendarDays} title="More nights" size="md" />
+            <SectionHeading id="more-title" eyebrow="Sắp tới" icon={CalendarDays} title="Đêm khác" size="md" />
           </Reveal>
           <div className="mt-6">
             {more.map((e) => (

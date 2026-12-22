@@ -24,10 +24,10 @@ export function openState(now = new Date()) {
   }
   for (let i = 1; i <= 7; i++) {
     const d = HOURS[(now.getDay() + i) % 7]
-    if (d.open) return { open: false, label: `Closed now. Opens ${i === 1 ? 'tomorrow' : d.day} at ${formatTime(d.open)}` }
+    if (d.open) return { open: false, label: `Closed now. Opens ${i === 1 ? 'ngày mai' : d.day} at ${formatTime(d.open)}` }
   }
-  return { open: false, label: 'Closed' }
+  return { open: false, label: 'Đang đóng' }
 }
 
 export const hoursLabel = (open: string | null, close: string | null) =>
-  open && close ? `${formatTime(open)} - ${formatTime(close)}` : 'Closed'
+  open && close ? `${formatTime(open)} - ${formatTime(close)}` : 'Đang đóng'

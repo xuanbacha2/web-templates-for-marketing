@@ -63,12 +63,12 @@ export function ContactPage() {
       const data = (await res.json().catch(() => ({}))) as { ok?: boolean; ref?: string; error?: string; errors?: ContactErrors }
       if (!res.ok) {
         setServerErrors(data.errors ?? {})
-        setStatus({ kind: 'error', message: data.error ?? 'Something went wrong. Try again.' })
+        setStatus({ kind: 'error', message: data.error ?? 'Có lỗi xảy ra. Thử lại.' })
         return
       }
       setStatus({ kind: 'done', ref: data.ref ?? '', name: values.name.trim().split(' ')[0], email: values.email.trim() })
     } catch {
-      setStatus({ kind: 'error', message: 'Could not reach the server. Check your connection and try again.' })
+      setStatus({ kind: 'error', message: 'Không kết nối được máy chủ. Kiểm tra mạng và thử lại.' })
     }
   }
 
@@ -126,9 +126,9 @@ export function ContactPage() {
                     animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
                     className="flex flex-col gap-5"
-                    aria-label="Contact form"
+                    aria-label="Biểu mẫu liên hệ"
                   >
-                    <p className="text-[13px] text-muted">Demo form. Messages are not saved or sent.</p>
+                    <p className="text-[13px] text-muted">Biểu mẫu demo. Lời nhắn không được lưu hay gửi đi.</p>
                     {status.kind === 'error' ? <Notice tone="error" title={status.message} /> : null}
                     <div className="grid gap-5 sm:grid-cols-2">
                       <Field label={f.name} error={errorFor('name')}>

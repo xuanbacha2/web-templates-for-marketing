@@ -17,7 +17,7 @@ export function validateEmail(email: string): string | undefined {
 export function validateContact(v: Partial<ContactInput>): ContactErrors {
   const e: ContactErrors = {}
   const name = (v.name ?? '').trim()
-  if (name.length < 2) e.name = 'Enter your full name.'
+  if (name.length < 2) e.name = 'Nhập họ và tên.'
   else if (name.length > 80) e.name = 'Keep your name under 80 characters.'
   const email = validateEmail(v.email ?? '')
   if (email) e.email = email

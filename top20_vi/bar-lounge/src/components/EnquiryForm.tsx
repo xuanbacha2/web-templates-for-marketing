@@ -35,7 +35,7 @@ export function EnquiryForm({ initialSpace }: { initialSpace?: string }) {
     const local = validateEnquiry(body)
     setErrors(local)
     if (Object.keys(local).length) {
-      setFormError('Please check the highlighted fields.')
+      setFormError('Vui lòng kiểm tra các ô được đánh dấu.')
       return
     }
     setLoading(true)
@@ -68,7 +68,7 @@ export function EnquiryForm({ initialSpace }: { initialSpace?: string }) {
 
   return (
     <form onSubmit={submit} noValidate className="grid gap-6 sm:grid-cols-2">
-      <Field label="Space" error={errors.space}>
+      <Field label="Không gian" error={errors.space}>
         {(p) => (
           <Select {...p} value={form.space} onChange={set('space')}>
             <option value="any">Not sure yet</option>
@@ -80,7 +80,7 @@ export function EnquiryForm({ initialSpace }: { initialSpace?: string }) {
           </Select>
         )}
       </Field>
-      <Field label="Kind of event" error={errors.type}>
+      <Field label="Loại sự kiện" error={errors.type}>
         {(p) => (
           <Select {...p} value={form.type} onChange={set('type')}>
             {EVENT_TYPES.map((t) => (
@@ -89,23 +89,23 @@ export function EnquiryForm({ initialSpace }: { initialSpace?: string }) {
           </Select>
         )}
       </Field>
-      <Field label="Guests" error={errors.guests} hint="From 8 guests.">
+      <Field label="Số khách" error={errors.guests} hint="Từ 8 khách.">
         {(p) => <Input {...p} type="number" inputMode="numeric" min={8} max={250} value={form.guests} onChange={set('guests')} />}
       </Field>
-      <Field label="Preferred date" error={errors.date}>
+      <Field label="Ngày mong muốn" error={errors.date}>
         {(p) => <Input {...p} type="date" min={firstOpenDate()} value={form.date} onChange={set('date')} />}
       </Field>
-      <Field label="Name" error={errors.name}>
+      <Field label="Họ và tên" error={errors.name}>
         {(p) => <Input {...p} autoComplete="name" value={form.name} onChange={set('name')} />}
       </Field>
       <Field label="Email" error={errors.email}>
         {(p) => <Input {...p} type="email" autoComplete="email" value={form.email} onChange={set('email')} />}
       </Field>
-      <Field label="Phone" optional error={errors.phone} className="sm:col-span-2">
+      <Field label="Số điện thoại" optional error={errors.phone} className="sm:col-span-2">
         {(p) => <Input {...p} type="tel" autoComplete="tel" value={form.phone} onChange={set('phone')} />}
       </Field>
-      <Field label="Tell us about the night" optional error={errors.message} className="sm:col-span-2">
-        {(p) => <Textarea {...p} value={form.message} onChange={set('message')} placeholder="Timings, food, music, anything we should know" />}
+      <Field label="Kể chúng tôi nghe về buổi tiệc" optional error={errors.message} className="sm:col-span-2">
+        {(p) => <Textarea {...p} value={form.message} onChange={set('message')} placeholder="Giờ giấc, đồ ăn, âm nhạc, mọi điều cần lưu ý" />}
       </Field>
       {formError && (
         <div className="sm:col-span-2">

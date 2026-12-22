@@ -48,7 +48,7 @@ export function Cta() {
                   {state !== 'loading' && <ArrowRight className="size-[18px] transition-transform group-hover/button:translate-x-1" />}
                 </Button>
               </form>
-              <p className="mt-3 text-[13px] text-muted">Demo form. Addresses are not saved and no email is sent.</p>
+              <p className="mt-3 text-[13px] text-muted">Biểu mẫu demo. Email không được lưu và không có thư nào được gửi.</p>
               <AnimatePresence>
                 {(state === 'done' || state === 'error') && (
                   <motion.p

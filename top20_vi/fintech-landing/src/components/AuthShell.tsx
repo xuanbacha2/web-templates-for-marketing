@@ -13,7 +13,7 @@ const ease = [0.22, 1, 0.36, 1] as const
 
 /**
  * Two-column frame for the sign-up and log-in screens: the form card on the
- * left with a "Demo" flag, the product art and a customer quote on the right
+ * left with a "Bản demo" flag, the product art and a customer quote on the right
  * (hidden below lg).
  */
 export function AuthShell({ title, body, children, footer }: { title: string; body: string; children: ReactNode; footer: ReactNode }) {
@@ -23,9 +23,7 @@ export function AuthShell({ title, body, children, footer }: { title: string; bo
       <div className="relative mx-auto grid w-full max-w-[1240px] items-center gap-12 px-4 sm:px-8 lg:grid-cols-[minmax(0,520px)_1fr] lg:px-[45px]">
         <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease }}>
           <Card padding="lg" className="mx-auto w-full max-w-[520px]">
-            <Badge tone="info" icon={<FlaskConical className="size-3.5" aria-hidden />}>
-              Demo
-            </Badge>
+            <Badge tone="info" icon={<FlaskConical className="size-3.5" aria-hidden />}>Bản demo</Badge>
             <h1 className="mt-5 font-display text-[34px] font-semibold leading-[1.08] tracking-[-0.038em] sm:text-[40px]">{title}</h1>
             <p className="mt-3 text-[16px] leading-relaxed text-muted">{body}</p>
             <div className="mt-8">{children}</div>

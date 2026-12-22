@@ -35,10 +35,10 @@ export function SignUp() {
 
   const strength = scorePassword(password)
   const errors = {
-    name: name.trim().length < 2 ? 'Enter your full name.' : undefined,
+    name: name.trim().length < 2 ? 'Nhập họ và tên.' : undefined,
     email: validateEmail(email),
-    password: password.length < 8 ? 'Use at least 8 characters.' : strength.score < 2 ? 'Choose a stronger password (aim for Good or Strong).' : undefined,
-    terms: terms ? undefined : 'Accept the terms to continue.',
+    password: password.length < 8 ? 'Dùng ít nhất 8 ký tự.' : strength.score < 2 ? 'Chọn mật khẩu mạnh hơn.' : undefined,
+    terms: terms ? undefined : 'Đồng ý điều khoản để tiếp tục.',
   }
   const show = (k: keyof typeof errors) => (tried ? errors[k] : undefined)
 
@@ -79,7 +79,7 @@ export function SignUp() {
             </Button>
           </motion.div>
         ) : (
-          <motion.form key="form" ref={form} onSubmit={submit} noValidate exit={{ opacity: 0 }} className="flex flex-col gap-5" aria-label="Sign up">
+          <motion.form key="form" ref={form} onSubmit={submit} noValidate exit={{ opacity: 0 }} className="flex flex-col gap-5" aria-label="Mở ví">
             {plan ? (
               <div className="flex items-center gap-2 text-[14px] text-muted">
                 <Badge tone="violet">{plan.name} plan</Badge> selected ·{' '}
@@ -88,13 +88,13 @@ export function SignUp() {
                 </Link>
               </div>
             ) : null}
-            <Field label="Full name" error={show('name')}>
+            <Field label="Họ và tên" error={show('name')}>
               {(p) => <Input {...p} autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} />}
             </Field>
-            <Field label="Work email" error={show('email')}>
+            <Field label="Email" error={show('email')}>
               {(p) => <Input {...p} type="email" autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} />}
             </Field>
-            <Field label="Password" error={show('password')}>
+            <Field label="Mật khẩu" error={show('password')}>
               {(p) => <PasswordInput {...p} autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} />}
             </Field>
             <PasswordStrength password={password} className="-mt-1" />

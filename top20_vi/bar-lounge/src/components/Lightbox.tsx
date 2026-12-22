@@ -45,7 +45,7 @@ function Viewer({ items, index, onIndex, onClose }: { items: LightboxItem[]; ind
         <p className="eyebrow text-gold-light" aria-live="polite">
           {index + 1} / {items.length}
         </p>
-        <IconButton tone="dark" aria-label="Close photo" onClick={onClose} data-autofocus>
+        <IconButton tone="dark" aria-label="Đóng ảnh" onClick={onClose} data-autofocus>
           <X className="size-5" />
         </IconButton>
       </div>
@@ -62,10 +62,10 @@ function Viewer({ items, index, onIndex, onClose }: { items: LightboxItem[]; ind
             transition={{ duration: 0.3 }}
           />
         </AnimatePresence>
-        <IconButton tone="glass" aria-label="Previous photo" onClick={() => go(-1)} className="absolute top-1/2 left-3 -translate-y-1/2 sm:left-6">
+        <IconButton tone="glass" aria-label="Ảnh trước" onClick={() => go(-1)} className="absolute top-1/2 left-3 -translate-y-1/2 sm:left-6">
           <ChevronLeft className="size-5" />
         </IconButton>
-        <IconButton tone="glass" aria-label="Next photo" onClick={() => go(1)} className="absolute top-1/2 right-3 -translate-y-1/2 sm:right-6">
+        <IconButton tone="glass" aria-label="Ảnh sau" onClick={() => go(1)} className="absolute top-1/2 right-3 -translate-y-1/2 sm:right-6">
           <ChevronRight className="size-5" />
         </IconButton>
       </div>

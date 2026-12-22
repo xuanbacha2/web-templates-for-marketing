@@ -12,7 +12,7 @@ import { isCurrent, Link, useLocation } from '../lib/router'
 
 /*
   Fixed top bar. Links are pages; the active one is violet with a sliding
-  underline. On the home page "Features" stays highlighted over the hero, as
+  underline. On the home page "Tính năng" stays highlighted over the hero, as
   in the reference. Below lg the links move into a side sheet.
 */
 export function Nav() {
@@ -44,7 +44,7 @@ export function Nav() {
       <Container className="relative flex items-center justify-between">
         <Logo />
 
-        <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-[46px] lg:flex" aria-label="Main">
+        <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-[46px] lg:flex" aria-label="Nội dung chính">
           {nav.links.map((link) => {
             const isActive = active === link.href
             return (
@@ -78,7 +78,7 @@ export function Nav() {
             type="button"
             onClick={() => setOpen(true)}
             className="grid size-11 place-items-center rounded-[12px] bg-[#1a1a1b] transition-colors hover:bg-[#252527] lg:hidden"
-            aria-label="Open menu"
+            aria-label="Mở menu"
             aria-expanded={open}
             aria-haspopup="dialog"
           >
@@ -88,7 +88,7 @@ export function Nav() {
       </Container>
 
       <Sheet open={open} onClose={() => setOpen(false)} title="Menu">
-        <nav aria-label="Mobile" className="mt-2 flex flex-col">
+        <nav aria-label="Di động" className="mt-2 flex flex-col">
           {[{ href: '/', label: 'Home' }, ...nav.links].map((link, i) => {
             const current = link.href === '/' ? path === '/' : isCurrent(link.href, path)
             return (

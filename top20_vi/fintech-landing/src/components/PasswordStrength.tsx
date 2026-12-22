@@ -10,16 +10,16 @@ export type Strength = { score: 0 | 1 | 2 | 3 | 4; label: string; checks: { labe
 /** Scores a password 0–4 from length, character mix and a short common list. */
 export function scorePassword(pw: string): Strength {
   const checks = [
-    { label: 'At least 10 characters', ok: pw.length >= 10 },
-    { label: 'Upper and lower case', ok: /[a-z]/.test(pw) && /[A-Z]/.test(pw) },
-    { label: 'A number', ok: /\d/.test(pw) },
-    { label: 'A symbol', ok: /[^A-Za-z0-9]/.test(pw) },
+    { label: 'Ít nhất 10 ký tự', ok: pw.length >= 10 },
+    { label: 'Có chữ hoa và chữ thường', ok: /[a-z]/.test(pw) && /[A-Z]/.test(pw) },
+    { label: 'Có chữ số', ok: /\d/.test(pw) },
+    { label: 'Có ký tự đặc biệt', ok: /[^A-Za-z0-9]/.test(pw) },
   ]
   let score = checks.filter((c) => c.ok).length
   if (pw.length < 8) score = Math.min(score, 1)
   if (common.some((w) => pw.toLowerCase().includes(w))) score = Math.min(score, 1)
   if (!pw) score = 0
-  const labels = ['Too short', 'Weak', 'Fair', 'Good', 'Strong']
+  const labels = ['Quá ngắn', 'Yếu', 'Tạm được', 'Tốt', 'Mạnh']
   return { score: score as Strength['score'], label: pw ? labels[score] : 'Enter a password', checks }
 }
 

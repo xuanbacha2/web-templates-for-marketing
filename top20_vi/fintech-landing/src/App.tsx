@@ -28,19 +28,19 @@ const StyleGuide = page(() => import('./pages/StyleGuide'), 'StyleGuide')
 type Route = { path: string; title: string | ((p: Record<string, string>) => string); render: (p: Record<string, string>) => ReactNode }
 
 const routes: Route[] = [
-  { path: '/', title: 'Revio', render: () => <Home /> },
-  { path: '/features', title: 'Features', render: () => <FeaturesPage /> },
-  { path: '/pricing', title: 'Pricing', render: () => <PricingPage /> },
-  { path: '/company', title: 'Company', render: () => <CompanyPage /> },
-  { path: '/blog', title: 'Blog', render: () => <BlogIndex /> },
+  { path: '/', title: 'MoMo', render: () => <Home /> },
+  { path: '/features', title: 'Tính năng', render: () => <FeaturesPage /> },
+  { path: '/pricing', title: 'Biểu phí', render: () => <PricingPage /> },
+  { path: '/company', title: 'Về MoMo', render: () => <CompanyPage /> },
+  { path: '/blog', title: 'Góc tài chính', render: () => <BlogIndex /> },
   {
     path: '/blog/:slug',
-    title: (p) => posts.find((x) => x.slug === p.slug)?.title ?? 'Not found',
+    title: (p) => posts.find((x) => x.slug === p.slug)?.title ?? 'Không tìm thấy',
     render: (p) => <BlogPost slug={p.slug} />,
   },
-  { path: '/contact', title: 'Contact', render: () => <ContactPage /> },
-  { path: '/signup', title: 'Sign up', render: () => <SignUp /> },
-  { path: '/login', title: 'Log in', render: () => <LogIn /> },
+  { path: '/contact', title: 'Liên hệ', render: () => <ContactPage /> },
+  { path: '/signup', title: 'Mở ví', render: () => <SignUp /> },
+  { path: '/login', title: 'Đăng nhập', render: () => <LogIn /> },
   { path: '/styleguide', title: 'Style guide', render: () => <StyleGuide /> },
 ]
 
@@ -57,10 +57,10 @@ export function App() {
   const hit = resolve(path)
   const main = useRef<HTMLElement>(null)
   const first = useRef(true)
-  const title = hit ? (typeof hit.route.title === 'function' ? hit.route.title(hit.params) : hit.route.title) : 'Page not found'
+  const title = hit ? (typeof hit.route.title === 'function' ? hit.route.title(hit.params) : hit.route.title) : 'Không tìm thấy trang'
 
   useEffect(() => {
-    document.title = title === 'Revio' ? 'Revio' : `${title} · Revio`
+    document.title = title === 'MoMo' ? 'MoMo — Siêu ứng dụng tài chính' : `${title} · MoMo`
   }, [title])
 
   // On navigation: jump to the hash target (after the page renders) or the

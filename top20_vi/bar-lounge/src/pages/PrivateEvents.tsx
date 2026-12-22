@@ -11,7 +11,7 @@ import { formatMoney } from '../lib/format'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function PrivateEvents() {
-  useDocumentTitle('Private events')
+  useDocumentTitle('Tiệc riêng')
   const [params] = useSearchParams()
   return (
     <>
@@ -22,7 +22,7 @@ export function PrivateEvents() {
       <section aria-labelledby="spaces-title" className="py-20 lg:py-28">
         <div className="container-page">
           <Reveal>
-            <SectionHeading id="spaces-title" eyebrow="Event spaces" icon={Sparkles} title="Three rooms, one team" align="center" />
+            <SectionHeading id="spaces-title" eyebrow="Không gian sự kiện" icon={Sparkles} title="Ba không gian, một đội ngũ" align="center" />
           </Reveal>
           <div className="mt-16 flex flex-col gap-24 lg:mt-20 lg:gap-32">
             {SPACES.map((s, i) => (
@@ -35,7 +35,7 @@ export function PrivateEvents() {
       <section aria-labelledby="packages-title" className="border-y border-line bg-[#faf8f5] py-20 lg:py-28">
         <div className="container-page">
           <Reveal>
-            <SectionHeading id="packages-title" eyebrow="Packages" icon={Wine} title="Drinks and food, sorted" align="center" intro="Start from a package and we will shape it around you. Prices are per guest; minimum spends apply per space." />
+            <SectionHeading id="packages-title" eyebrow="Gói tiệc" icon={Wine} title="Đồ uống và đồ ăn, đã có sẵn" align="center" intro="Chọn một gói làm mốc rồi chúng tôi chỉnh theo ý bạn. Giá tính theo khách; mức chi tối thiểu áp dụng theo từng không gian." />
           </Reveal>
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {PACKAGES.map((p, i) => (
@@ -63,7 +63,7 @@ export function PrivateEvents() {
 
       <section id="enquire" aria-labelledby="enquire-title" className="scroll-mt-20 bg-[linear-gradient(115deg,#ffffff_0%,var(--color-cream)_50%,var(--color-cream-2)_100%)] py-20 lg:py-28">
         <div className="container-page max-w-[60rem]">
-          <SectionHeading id="enquire-title" eyebrow="Enquire" icon={ConciergeBell} title="Plan your event" align="center" intro="Tell us the shape of the night and our events team will send availability and a proposal." />
+          <SectionHeading id="enquire-title" eyebrow="Gửi yêu cầu" icon={ConciergeBell} title="Lên kế hoạch tiệc" align="center" intro="Cho chúng tôi biết buổi tiệc của bạn ra sao, đội tổ chức sẽ gửi lịch trống và báo giá." />
           <div className="mt-12 border border-gold/30 bg-paper/80 p-6 sm:p-10">
             <EnquiryForm key={params.get("space") ?? "any"} initialSpace={params.get("space") ?? undefined} />
           </div>

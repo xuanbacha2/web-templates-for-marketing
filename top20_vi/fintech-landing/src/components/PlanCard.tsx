@@ -28,7 +28,7 @@ export function PlanCard({ plan, yearly, highlight = false, className }: { plan:
     >
       {plan.featured && (
         <Badge tone="violet" className="absolute right-6 top-6">
-          Most popular
+          Phổ biến nhất
         </Badge>
       )}
       <h3 className="font-display text-[20px] font-semibold tracking-[-0.02em]">{plan.name}</h3>
@@ -37,11 +37,11 @@ export function PlanCard({ plan, yearly, highlight = false, className }: { plan:
         <CountUp
           value={yearly ? plan.yearly : plan.monthly}
           from={plan.monthly}
-          prefix="$"
+          suffix="đ"
           duration={0.6}
           className="font-display text-[52px] font-semibold leading-none tracking-[-0.04em] tabular"
         />
-        <span className="mb-1.5 text-[14px] text-muted">/ month{yearly && plan.yearly > 0 ? ', billed yearly' : ''}</span>
+        <span className="mb-1.5 text-[14px] text-muted">/ tháng{yearly && plan.yearly > 0 ? ', thanh toán theo năm' : ''}</span>
       </div>
       <Button href={plan.href} variant={featured ? 'primary' : 'outline'} size="lg" className="mt-7 w-full text-[15px]">
         {plan.cta}

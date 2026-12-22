@@ -19,7 +19,7 @@ import { useDocumentTitle } from '../lib/useDocumentTitle'
 const dateOf = (b: Booking) => (b.kind === 'table' ? b.date : (findEvent(b.event)?.date ?? ''))
 
 export function Bookings() {
-  useDocumentTitle('My bookings')
+  useDocumentTitle('Lịch của tôi')
   const { bookings, cancel, remove } = useBookings()
   const toast = useToast()
   const [confirming, setConfirming] = useState<Booking | null>(null)
@@ -38,7 +38,7 @@ export function Bookings() {
           {bookings.length === 0 ? (
             <EmptyState
               icon={CalendarX2}
-              title="No bookings yet"
+              title="Chưa có lịch đặt nào"
               action={
                 <div className="flex flex-wrap justify-center gap-3">
                   <ButtonLink to="/reservations" size="lg">
@@ -79,7 +79,7 @@ export function Bookings() {
                         booking={b}
                         muted
                         action={
-                          <Button variant="ghost" onClick={() => { remove(b.reference); toast('Booking removed from this list.') }} aria-label={`Remove booking ${b.reference}`}>
+                          <Button variant="ghost" onClick={() => { remove(b.reference); toast('Đã xoá lịch đặt khỏi danh sách.') }} aria-label={`Remove booking ${b.reference}`}>
                             Remove
                           </Button>
                         }
@@ -93,7 +93,7 @@ export function Bookings() {
         </div>
       </section>
 
-      <Modal open={!!confirming} onClose={() => setConfirming(null)} title="Cancel this booking?" description={confirming ? summary(confirming) : undefined}>
+      <Modal open={!!confirming} onClose={() => setConfirming(null)} title="Huỷ lịch đặt này?" description={confirming ? summary(confirming) : undefined}>
         <p className="text-muted">We will release the {confirming?.kind === 'table' ? 'table' : 'tickets'} for someone else. This cannot be undone here.</p>
         <div className="mt-8 flex flex-wrap justify-end gap-3">
           <Button variant="outline" onClick={() => setConfirming(null)} data-autofocus>
@@ -103,7 +103,7 @@ export function Bookings() {
             onClick={() => {
               if (confirming) cancel(confirming.reference)
               setConfirming(null)
-              toast('Booking cancelled.')
+              toast('Đã huỷ lịch đặt.')
             }}
           >
             Cancel booking
@@ -117,7 +117,7 @@ export function Bookings() {
 function summary(b: Booking) {
   if (b.kind === 'table') return `Table for ${b.party}, ${formatDate(b.date)} at ${formatTime(b.time)}`
   const e = findEvent(b.event)
-  return `${b.tickets} × ${e?.title ?? 'event'}${e ? `, ${formatDate(e.date)}` : ''}`
+  return `${b.tickets} × ${e?.title ?? 'sự kiện'}${e ? `, ${formatDate(e.date)}` : ''}`
 }
 
 function BookingRow({ booking: b, action, muted }: { booking: Booking; action: React.ReactNode; muted?: boolean }) {
@@ -134,7 +134,7 @@ function BookingRow({ booking: b, action, muted }: { booking: Booking; action: R
       )}
       <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-2">
-          <h3 className="font-display text-[1.35rem]">{b.kind === 'table' ? `Table for ${b.party}` : (event?.title ?? 'Event')}</h3>
+          <h3 className="font-display text-[1.35rem]">{b.kind === 'table' ? `Table for ${b.party}` : (event?.title ?? 'Sự kiện')}</h3>
           {b.cancelled && <Badge tone="danger">Cancelled</Badge>}
           {b.kind === 'tickets' && (
             <Badge tone="gold">
@@ -147,7 +147,7 @@ function BookingRow({ booking: b, action, muted }: { booking: Booking; action: R
             ? `${formatDate(b.date)}, ${formatTime(b.time)}, ${area}`
             : event
               ? `${formatDate(event.date)}, ${formatRange(event.start, event.end)}${b.total ? `, ${formatMoney(b.total)} at the door` : ''}`
-              : 'This event is no longer listed'}
+              : 'Sự kiện này không còn trong lịch'}
         </p>
         <p className="mt-1 text-[15px] text-muted">Reference {b.reference}</p>
       </div>

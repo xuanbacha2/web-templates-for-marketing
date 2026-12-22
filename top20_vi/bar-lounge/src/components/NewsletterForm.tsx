@@ -15,7 +15,7 @@ export function NewsletterForm({ className }: { className?: string }) {
     e.preventDefault()
     if (!validEmail(email)) {
       setState('error')
-      setError('Enter a valid email address.')
+      setError('Nhập địa chỉ email hợp lệ.')
       return
     }
     setState('loading')
@@ -39,7 +39,7 @@ export function NewsletterForm({ className }: { className?: string }) {
           id="newsletter-email"
           type="email"
           autoComplete="email"
-          placeholder="Your email address"
+          placeholder="Địa chỉ email của bạn"
           value={email}
           onChange={(e) => {
             setEmail(e.target.value)
@@ -52,14 +52,14 @@ export function NewsletterForm({ className }: { className?: string }) {
         <button
           type="submit"
           disabled={state === 'loading'}
-          aria-label="Subscribe"
+          aria-label="Đăng ký nhận tin"
           className="inline-flex size-12 items-center justify-center text-gold-light transition-transform hover:translate-x-0.5 disabled:opacity-50"
         >
           <ArrowRight className="size-5" />
         </button>
       </div>
       <p id="newsletter-status" role="status" className={cx('mt-2 min-h-6 text-[15px]', state === 'error' ? 'text-[#f0a08f]' : 'text-smoke/75')}>
-        {state === 'done' ? 'You are on the list. See you soon.' : state === 'error' ? error : state === 'loading' ? 'Signing you up…' : ''}
+        {state === 'done' ? 'Bạn đã có trong danh sách. Hẹn gặp lại.' : state === 'error' ? error : state === 'loading' ? 'Đang đăng ký…' : ''}
       </p>
     </form>
   )

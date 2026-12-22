@@ -21,7 +21,7 @@ import { useDocumentTitle } from '../lib/useDocumentTitle'
 type Avail = { state: 'loading' } | { state: 'error'; message: string } | { state: 'ready'; slots: Slot[] }
 
 export function Reservations() {
-  useDocumentTitle('Reserve a table')
+  useDocumentTitle('Đặt bàn')
   const [params] = useSearchParams()
   const { add } = useBookings()
   const initialParty = Math.min(RESERVATION.maxParty, Math.max(1, Number(params.get('party')) || 2))
@@ -75,7 +75,7 @@ export function Reservations() {
     const local = validateReservation(body)
     setErrors(local)
     if (Object.keys(local).length) {
-      setFormError('Please check the highlighted fields.')
+      setFormError('Vui lòng kiểm tra các ô được đánh dấu.')
       return
     }
     setSubmitting(true)
@@ -97,8 +97,8 @@ export function Reservations() {
 
   return (
     <>
-      <PageHero photo="candles" eyebrow={RESERVE_PAGE.eyebrow} icon={ConciergeBell} title={confirmed ? 'See you soon' : RESERVE_PAGE.title}>
-        <p>{confirmed ? 'Your table is booked. We have sent the details to your email.' : RESERVE_PAGE.intro}</p>
+      <PageHero photo="candles" eyebrow={RESERVE_PAGE.eyebrow} icon={ConciergeBell} title={confirmed ? 'Hẹn gặp bạn' : RESERVE_PAGE.title}>
+        <p>{confirmed ? 'Đã giữ bàn. Chi tiết đã được gửi vào email của bạn.' : RESERVE_PAGE.intro}</p>
       </PageHero>
 
       <section className="bg-[linear-gradient(180deg,#ffffff_0%,#faf8f5_100%)] py-14 lg:py-24">
@@ -108,11 +108,11 @@ export function Reservations() {
           ) : (
             <form onSubmit={submit} noValidate className="grid gap-12 lg:grid-cols-[1fr_22rem] lg:gap-16">
               <div className="flex flex-col gap-14">
-                <Step n={1} title="Guests, date and seating">
+                <Step n={1} title="Khách, ngày và chỗ ngồi">
                   <div className="grid gap-8 sm:grid-cols-2">
                     <div className="flex flex-col gap-2">
                       <span className="text-[15px] font-semibold">Guests</span>
-                      <Stepper value={party} onChange={setParty} min={RESERVATION.minParty} max={RESERVATION.maxParty} label="Guests" unit={['guest', 'guests']} />
+                      <Stepper value={party} onChange={setParty} min={RESERVATION.minParty} max={RESERVATION.maxParty} label="Số khách" unit={['guest', 'guests']} />
                       {party === RESERVATION.maxParty && (
                         <p className="flex gap-2 text-[15px] text-muted">
                           <Info className="mt-1 size-4 shrink-0 text-gold" aria-hidden />
@@ -149,7 +149,7 @@ export function Reservations() {
                   </fieldset>
                 </Step>
 
-                <Step n={2} title="Choose a time" titleId="time-label">
+                <Step n={2} title="Chọn giờ" titleId="time-label">
                   {avail.state === 'error' ? (
                     <FormMessage tone="error">{avail.message}</FormMessage>
                   ) : avail.state === 'ready' && !avail.slots.some((s) => s.available) ? (
@@ -163,33 +163,33 @@ export function Reservations() {
                   <p className="mt-4 text-[15px] text-muted">We hold tables for {RESERVATION.holdMinutes} minutes and ask for them back after two and a half hours.</p>
                 </Step>
 
-                <Step n={3} title="Your details">
+                <Step n={3} title="Thông tin của bạn">
                   <div className="grid gap-6 sm:grid-cols-2">
-                    <Field label="Name" error={errors.name}>
+                    <Field label="Họ và tên" error={errors.name}>
                       {(p) => <Input {...p} autoComplete="name" value={details.name} onChange={setDetail('name')} />}
                     </Field>
                     <Field label="Email" error={errors.email}>
                       {(p) => <Input {...p} type="email" autoComplete="email" value={details.email} onChange={setDetail('email')} />}
                     </Field>
-                    <Field label="Phone" optional error={errors.phone} hint="Only used if we need to reach you on the night.">
+                    <Field label="Số điện thoại" optional error={errors.phone} hint="Chỉ dùng khi quán cần liên hệ trong đêm.">
                       {(p) => <Input {...p} type="tel" autoComplete="tel" value={details.phone} onChange={setDetail('phone')} />}
                     </Field>
-                    <Field label="Occasion or requests" optional error={errors.notes}>
-                      {(p) => <Input {...p} value={details.notes} onChange={setDetail('notes')} placeholder="Birthday, allergies, a quiet corner" />}
+                    <Field label="Dịp đặc biệt hoặc yêu cầu thêm" optional error={errors.notes}>
+                      {(p) => <Input {...p} value={details.notes} onChange={setDetail('notes')} placeholder="Sinh nhật, dị ứng, góc yên tĩnh" />}
                     </Field>
                   </div>
                 </Step>
               </div>
 
-              <aside aria-label="Booking summary" className="lg:sticky lg:top-28 lg:self-start">
+              <aside aria-label="Tóm tắt đặt bàn" className="lg:sticky lg:top-28 lg:self-start">
                 <div className="border border-gold/45 bg-paper p-6 shadow-[var(--shadow-card)] sm:p-8">
                   <Eyebrow icon={CalendarCheck}>Your table</Eyebrow>
                   <dl className="mt-6 divide-y divide-line border-y border-line">
                     {[
-                      ['Guests', `${party} ${party === 1 ? 'guest' : 'guests'}`],
-                      ['Date', dateError(date) ? 'Choose a date' : formatDate(date)],
-                      ['Time', time ? formatTime(time) : 'Choose a time'],
-                      ['Seating', areaLabel],
+                      ['Số khách', `${party} khách`],
+                      ['Date', dateError(date) ? 'Chọn ngày' : formatDate(date)],
+                      ['Time', time ? formatTime(time) : 'Chọn giờ'],
+                      ['Khu ngồi', areaLabel],
                     ].map(([k, v]) => (
                       <div key={k} className="flex justify-between gap-4 py-3">
                         <dt className="text-muted">{k}</dt>

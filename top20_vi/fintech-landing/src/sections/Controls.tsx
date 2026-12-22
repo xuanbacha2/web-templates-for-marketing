@@ -20,7 +20,7 @@ const swatch: Record<CardTheme, string> = {
   pearl: 'linear-gradient(135deg,#ffffff,#c8cbd6)',
 }
 
-const money = (n: number) => n.toLocaleString('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2 })
+const money = (n: number) => n.toLocaleString('vi-VN') + 'đ'
 
 export function Controls() {
   const [theme, setTheme] = useState<CardTheme>('graphite')
@@ -29,7 +29,7 @@ export function Controls() {
   const [toggles, setToggles] = useState<Record<string, boolean>>(() =>
     Object.fromEntries(controls.toggles.map((t) => [t.id, t.on])),
   )
-  const spent = 3284.32
+  const spent = 3284320
   const pct = Math.min(100, (spent / limit) * 100)
 
   return (
@@ -56,7 +56,7 @@ export function Controls() {
                     </span>
                     <div className="leading-tight">
                       <div className="text-[14px] font-medium">{r.merchant}</div>
-                      <div className="text-[12px] text-faint">{declined ? 'Declined: card frozen' : r.category}</div>
+                      <div className="text-[12px] text-faint">{declined ? 'Bị từ chối: thẻ đang khóa' : r.category}</div>
                     </div>
                     <span
                       className={cx(
@@ -78,8 +78,8 @@ export function Controls() {
             <Card>
               <div className="flex items-center justify-between">
                 <div>
-                  <div className="text-[13px] text-faint">Studio Seven · Virtual</div>
-                  <div className="mt-1 font-display text-[22px] font-semibold tracking-[-0.03em]">Card settings</div>
+                  <div className="text-[13px] text-faint">NGUYEN VAN AN · Thẻ ảo</div>
+                  <div className="mt-1 font-display text-[22px] font-semibold tracking-[-0.03em]">Cài đặt thẻ</div>
                 </div>
                 <button
                   type="button"
@@ -101,23 +101,23 @@ export function Controls() {
                       {frozen ? <Unlock className="size-4" /> : <Snowflake className="size-4" />}
                     </motion.span>
                   </AnimatePresence>
-                  {frozen ? 'Unfreeze' : 'Freeze card'}
+                  {frozen ? 'Mở khóa thẻ' : 'Khóa thẻ'}
                 </button>
               </div>
 
               <div className="mt-7">
                 <Slider
-                  label="Monthly limit"
+                  label="Hạn mức tháng"
                   min={controls.limit.min}
                   max={controls.limit.max}
                   step={controls.limit.step}
                   value={limit}
                   onChange={setLimit}
-                  format={(n) => <CountUp value={n} from={n} prefix="$" duration={0.4} className="text-[22px]" />}
+                  format={(n) => <CountUp value={n} from={n} suffix="đ" duration={0.4} className="text-[22px]" />}
                 />
                 <div className="mt-4 rounded-[14px] bg-white/[0.04] p-3.5">
                   <div className="flex justify-between text-[13px]">
-                    <span className="text-muted">Spent this month</span>
+                    <span className="text-muted">Đã chi tháng này</span>
                     <span className="tabular">
                       {money(spent)} <span className="text-faint">/ {money(limit)}</span>
                     </span>
@@ -151,8 +151,8 @@ export function Controls() {
               </div>
 
               <div className="mt-5 flex items-center justify-between">
-                <span className="text-[14px] text-muted">Card design</span>
-                <div className="flex gap-2" role="radiogroup" aria-label="Card design">
+                <span className="text-[14px] text-muted">Mẫu thẻ</span>
+                <div className="flex gap-2" role="radiogroup" aria-label="Mẫu thẻ">
                   {controls.themes.map((th) => (
                     <button
                       key={th.id}
@@ -171,8 +171,7 @@ export function Controls() {
                 </div>
               </div>
               <p className="mt-5 flex items-center gap-2 text-[12px] text-faint">
-                <Lock className="size-3.5" aria-hidden /> Changes apply instantly to every terminal.
-              </p>
+                <Lock className="size-3.5" aria-hidden />Thay đổi có hiệu lực ngay trên mọi thiết bị.</p>
             </Card>
           </Reveal>
         </div>

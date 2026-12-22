@@ -39,7 +39,7 @@ function AnalyticsViz() {
       <div className="flex items-end justify-between">
         <div>
           <div className="text-[13px] text-faint">Spend this month</div>
-          <CountUp value={84210.5} decimals={2} prefix="$" className="font-display text-[34px] font-semibold tracking-[-0.03em] tabular" />
+          <CountUp value={84210.5} decimals={2} suffix="đ" className="font-display text-[34px] font-semibold tracking-[-0.03em] tabular" />
         </div>
         <Badge tone="up">−12.4% vs plan</Badge>
       </div>
@@ -122,13 +122,13 @@ function CurrencyViz() {
 }
 
 function InvoiceViz() {
-  const steps = ['Sent', 'Viewed', 'Paid']
+  const steps = ['Đã gửi', 'Đã xem', 'Đã thu']
   return (
     <div className="relative rounded-[16px] bg-white/[0.04] p-4">
       <div className="flex items-center gap-2 text-[14px]">
         <FileText className="size-4 text-violet-text" />
         <span className="font-medium">INV-2041</span>
-        <span className="ml-auto tabular">$3,480.00</span>
+        <span className="ml-auto tabular">3.480.000đ</span>
       </div>
       <div className="mt-4 flex items-center">
         {steps.map((s, i) => (

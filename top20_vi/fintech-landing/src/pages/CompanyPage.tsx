@@ -133,15 +133,15 @@ function Team() {
 
 function Careers() {
   const { careers } = company
-  const [dept, setDept] = useState('All')
-  const roles = careers.roles.filter((r) => dept === 'All' || r.department === dept)
+  const [dept, setDept] = useState('Tất cả')
+  const roles = careers.roles.filter((r) => dept === 'Tất cả' || r.department === dept)
   return (
     <Section id="careers">
       <SectionHeading eyebrow={careers.eyebrow} title={careers.title} body={careers.body} />
       <Reveal className="mx-auto mt-10 flex max-w-full justify-center">
         <div className="-mx-4 max-w-[calc(100%+2rem)] overflow-x-auto px-4 pb-1 [scrollbar-width:none]">
           <SegmentedControl
-            label="Filter roles by department"
+            label="Lọc vị trí theo bộ phận"
             value={dept}
             onChange={setDept}
             size="sm"
@@ -172,7 +172,7 @@ function Careers() {
                       <Badge tone="up">{r.type}</Badge>
                     </div>
                   </div>
-                  <Button href={careers.applyHref} variant="outline" size="sm" className="self-start sm:self-auto" aria-label={`Apply for ${r.title}`}>
+                  <Button href={careers.applyHref} variant="outline" size="sm" className="self-start sm:self-auto" aria-label={`Ứng tuyển ${r.title}`}>
                     Apply <ArrowUpRight className="size-4 transition-transform group-hover/button:-translate-y-0.5 group-hover/button:translate-x-0.5" aria-hidden />
                   </Button>
                 </Card>

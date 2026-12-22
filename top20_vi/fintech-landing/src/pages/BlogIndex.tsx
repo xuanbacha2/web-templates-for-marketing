@@ -64,12 +64,12 @@ function Subscribe() {
           <p className="mt-2 text-[16px] leading-relaxed text-muted">{blogPage.subscribe.body}</p>
         </div>
         {state === 'done' ? (
-          <Notice tone="success" title="You are subscribed">
+          <Notice tone="success" title="Bạn đã đăng ký nhận tin">
             Look out for the next issue at {email}.
           </Notice>
         ) : (
           <form onSubmit={submit} noValidate className="flex flex-col gap-3">
-            <Field label="Email address" error={state === 'error' ? error : undefined}>
+            <Field label="Địa chỉ email" error={state === 'error' ? error : undefined}>
               {(p) => (
                 <div className="flex flex-col gap-3 sm:flex-row">
                   <Input
@@ -99,21 +99,21 @@ function Subscribe() {
 export function BlogIndex() {
   const featured = posts.find((p) => p.featured) ?? posts[0]
   const rest = posts.filter((p) => p !== featured)
-  const tags = useMemo(() => ['All', ...Array.from(new Set(posts.map((p) => p.tag)))], [])
-  const [tag, setTag] = useState('All')
+  const tags = useMemo(() => ['Tất cả', ...Array.from(new Set(posts.map((p) => p.tag)))], [])
+  const [tag, setTag] = useState('Tất cả')
   const [query, setQuery] = useState('')
-  const filtering = tag !== 'All' || query.trim() !== ''
+  const filtering = tag !== 'Tất cả' || query.trim() !== ''
 
   const q = query.trim().toLowerCase()
   // While filtering, search every post (the featured one included).
   const results = (filtering ? posts : rest).filter(
     (p) =>
-      (tag === 'All' || p.tag === tag) &&
+      (tag === 'Tất cả' || p.tag === tag) &&
       (!q || [p.title, p.excerpt, p.tag, p.author.name].some((s) => s.toLowerCase().includes(q))),
   )
 
   const clear = () => {
-    setTag('All')
+    setTag('Tất cả')
     setQuery('')
   }
 
@@ -127,7 +127,7 @@ export function BlogIndex() {
 
           <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <div className="-mx-4 max-w-[calc(100%+2rem)] overflow-x-auto px-4 pb-1 [scrollbar-width:none] md:mx-0 md:max-w-full md:px-0">
-              <SegmentedControl label="Filter by topic" size="sm" value={tag} onChange={setTag} options={tags.map((t) => ({ value: t, label: t }))} />
+              <SegmentedControl label="Lọc theo chủ đề" size="sm" value={tag} onChange={setTag} options={tags.map((t) => ({ value: t, label: t }))} />
             </div>
             <div className="relative w-full md:w-[320px]">
               <label htmlFor="blog-search" className="sr-only">
@@ -146,7 +146,7 @@ export function BlogIndex() {
                     <button
                       type="button"
                       onClick={() => setQuery('')}
-                      aria-label="Clear search"
+                      aria-label="Xóa tìm kiếm"
                       className="grid size-10 place-items-center rounded-[10px] text-muted transition-colors hover:bg-white/[0.06] hover:text-white"
                     >
                       <X className="size-4" aria-hidden />
@@ -158,7 +158,7 @@ export function BlogIndex() {
           </div>
 
           <p className="sr-only" aria-live="polite">
-            {filtering ? `${results.length} article${results.length === 1 ? '' : 's'} found` : ''}
+            {filtering ? `${results.length} bài viết` : ''}
           </p>
 
           {results.length ? (

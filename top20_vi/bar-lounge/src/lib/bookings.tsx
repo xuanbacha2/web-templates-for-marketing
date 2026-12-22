@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 
 // Table reservations and event tickets made in this browser, kept in
-// localStorage so "My bookings" survives a reload. Connect the Worker routes
+// localStorage so "Lịch của tôi" survives a reload. Connect the Worker routes
 // to a real booking system to keep them server-side.
 const KEY = 'velvet-hour.bookings.v1'
 

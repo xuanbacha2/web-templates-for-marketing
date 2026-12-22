@@ -22,7 +22,7 @@ const plans = pricing.plans
 type PlanId = keyof typeof pricingPage.calculator.revio
 
 const usd = (n: number, digits = 0) =>
-  n.toLocaleString('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: digits, maximumFractionDigits: digits })
+  n.toLocaleString('vi-VN', { maximumFractionDigits: digits }) + 'đ'
 
 export function PricingPage() {
   const [yearly, setYearly] = useState(false)
@@ -118,7 +118,7 @@ function Calculator() {
         <Reveal className="h-full">
           <Card className="flex h-full flex-col justify-around gap-8">
             <Slider label={inputs.spend.label} min={inputs.spend.min} max={inputs.spend.max} step={inputs.spend.step} value={spend} onChange={setSpend} format={(n) => usd(n)} />
-            <Slider label={inputs.fx.label} min={inputs.fx.min} max={inputs.fx.max} step={inputs.fx.step} value={fx} onChange={setFx} format={(n) => `${n}%`} hint={`${usd(spend * (fx / 100))} a month in foreign currency`} />
+            <Slider label={inputs.fx.label} min={inputs.fx.min} max={inputs.fx.max} step={inputs.fx.step} value={fx} onChange={setFx} format={(n) => `${n}%`} hint={`${usd(spend * (fx / 100))} mỗi tháng bằng ngoại tệ`} />
             <Slider label={inputs.payouts.label} min={inputs.payouts.min} max={inputs.payouts.max} step={inputs.payouts.step} value={payouts} onChange={setPayouts} />
             <Slider label={inputs.cards.label} min={inputs.cards.min} max={inputs.cards.max} step={inputs.cards.step} value={cards} onChange={setCards} />
           </Card>
@@ -152,7 +152,7 @@ function Calculator() {
                 <CountUp
                   value={result.saving}
                   from={result.saving}
-                  prefix="$"
+                  suffix="đ"
                   duration={0.5}
                   className="font-display text-[48px] font-semibold leading-none tracking-[-0.04em] tabular"
                 />
@@ -160,10 +160,10 @@ function Calculator() {
               </div>
               <div className="mt-3 flex flex-wrap items-center gap-2 text-[14px] text-soft">
                 <Badge tone="up">
-                  <CountUp value={result.saving * 12} from={result.saving * 12} prefix="$" duration={0.5} className="tabular" /> {labels.perYear}
+                  <CountUp value={result.saving * 12} from={result.saving * 12} suffix="đ" duration={0.5} className="tabular" /> {labels.perYear}
                 </Badge>
                 <Badge tone="neutral" icon={<Sparkles className="size-3" aria-hidden />}>
-                  <CountUp value={result.cashback} from={result.cashback} prefix="+$" duration={0.5} className="tabular" /> {labels.cashback}
+                  <CountUp value={result.cashback} from={result.cashback} prefix="+" suffix="đ" duration={0.5} className="tabular" /> {labels.cashback}
                 </Badge>
               </div>
             </div>
@@ -174,7 +174,7 @@ function Calculator() {
                 <div className="mt-1 flex items-center gap-2">
                   <span className="font-display text-[20px] font-semibold tracking-[-0.02em]">{result.plan.name}</span>
                   <Badge tone="violet" size="sm">
-                    {result.plan.monthly === 0 ? 'Free' : `${usd(result.plan.monthly)}/mo`}
+                    {result.plan.monthly === 0 ? 'Miễn phí' : `${usd(result.plan.monthly)}/mo`}
                   </Badge>
                 </div>
               </div>

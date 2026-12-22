@@ -15,7 +15,7 @@ import { formatDate } from '../lib/format'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function Events() {
-  useDocumentTitle('Events')
+  useDocumentTitle('Sự kiện')
   const [params, setParams] = useSearchParams()
   const category = (params.get('category') ?? '') as EventCategory | ''
   const q = params.get('q') ?? ''
@@ -59,10 +59,10 @@ export function Events() {
         <p>{EVENTS_PAGE.intro}</p>
       </PageHero>
 
-      <section aria-label="Events" className="py-16 lg:py-24">
+      <section aria-label="Sự kiện" className="py-16 lg:py-24">
         <div className="container-page">
           <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
-            <div role="group" aria-label="Filter by kind" className="flex flex-wrap gap-2">
+            <div role="group" aria-label="Lọc theo loại" className="flex flex-wrap gap-2">
               <Chip active={!category} count={EVENTS.length} onClick={() => update({ category: null })}>
                 All
               </Chip>
@@ -83,7 +83,7 @@ export function Events() {
               <Input
                 id="event-search"
                 type="search"
-                placeholder="Search events or artists"
+                placeholder="Tìm sự kiện hoặc nghệ sĩ"
                 value={q}
                 onChange={(e) => update({ q: e.target.value || null })}
                 className="h-12 pl-11"
@@ -98,7 +98,7 @@ export function Events() {
           {filtered.length === 0 ? (
             <EmptyState
               icon={CalendarSearch}
-              title="Nothing matches"
+              title="Không có kết quả phù hợp"
               className="mt-8"
               action={
                 <Button variant="outline" onClick={() => setParams({}, { replace: true })}>

@@ -121,7 +121,7 @@ export function CreditCard({
         <div className="relative flex h-full flex-col px-[33px] pt-[31px] pb-[32px]">
           <div className="flex items-start justify-between">
             <Chip color={t.chip} />
-            <span className="font-display text-[20px] font-semibold tracking-[-0.03em] leading-none mt-1.5">Revio</span>
+            <span className="font-display text-[20px] font-semibold tracking-[-0.03em] leading-none mt-1.5">MoMo</span>
           </div>
           <div className="mt-auto">
             <div className="text-[18px] tracking-[-0.02em]" style={{ color: t.sub }}>

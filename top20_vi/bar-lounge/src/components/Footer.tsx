@@ -30,7 +30,7 @@ export function Footer() {
         <div>
           <h2 className="eyebrow text-gold-light">Visit</h2>
           <ul className="mt-5 space-y-0.5">
-            {[...NAV, { to: '/reservations', label: 'Reserve a table' }, { to: '/bookings', label: 'My bookings' }].map((n) => (
+            {[...NAV, { to: '/reservations', label: 'Đặt bàn' }, { to: '/bookings', label: 'Lịch của tôi' }].map((n) => (
               <li key={n.to}>
                 <Link to={n.to} className="link-underline inline-flex min-h-10 min-w-11 items-center text-smoke/85 hover:text-smoke">
                   {n.label}
@@ -55,15 +55,12 @@ export function Footer() {
       <div className="border-t border-smoke/10">
         <div className="container-page flex flex-col gap-2 py-6 text-[15px] text-smoke/70 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {SITE.name}. Please drink responsibly.
+            © {new Date().getFullYear()} {SITE.name}. Uống có trách nhiệm, không lái xe sau khi uống rượu.
           </p>
           <div className="flex gap-6">
             <a href={SITE.instagram} target="_blank" rel="noreferrer" className="link-underline inline-flex min-h-10 items-center hover:text-smoke">
               Instagram
             </a>
-            <Link to="/styleguide" className="link-underline inline-flex min-h-10 items-center hover:text-smoke">
-              Style guide
-            </Link>
           </div>
         </div>
       </div>

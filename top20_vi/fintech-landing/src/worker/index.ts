@@ -44,7 +44,7 @@ app.post('/api/contact', async (c) => {
   return c.json({ ok: true, demo: true, ref }, 201)
 })
 
-app.all('/api/*', (c) => c.json({ error: 'Not found' }, 404))
+app.all('/api/*', (c) => c.json({ error: 'Không tìm thấy' }, 404))
 
 app.all('*', (c) => c.env.ASSETS.fetch(c.req.raw))
 

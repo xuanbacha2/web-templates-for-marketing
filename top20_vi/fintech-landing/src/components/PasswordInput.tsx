@@ -16,7 +16,7 @@ export const PasswordInput = forwardRef<HTMLInputElement, Omit<InputHTMLAttribut
         <button
           type="button"
           onClick={() => setShow((s) => !s)}
-          aria-label={show ? 'Hide password' : 'Show password'}
+          aria-label={show ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'}
           aria-pressed={show}
           className="grid size-10 place-items-center rounded-[8px] text-muted transition-colors hover:bg-white/[0.06] hover:text-white"
         >

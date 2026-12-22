@@ -88,7 +88,7 @@ export function Visit() {
       <section aria-labelledby="about-title" className="border-y border-line bg-[#faf8f5] py-16 lg:py-24">
         <div className="container-page grid gap-14 lg:grid-cols-[1fr_1.2fr] lg:gap-20">
           <Reveal>
-            <SectionHeading id="about-title" eyebrow="Questions" icon={MessageCircle} title={ABOUT.heading} intro={ABOUT.body} size="md" />
+            <SectionHeading id="about-title" eyebrow="Câu hỏi thường gặp" icon={MessageCircle} title={ABOUT.heading} intro={ABOUT.body} size="md" />
           </Reveal>
           <Reveal delay={0.1}>
             <Accordion items={FAQ} defaultOpen={0} />
@@ -98,7 +98,7 @@ export function Visit() {
 
       <section aria-labelledby="contact-title" className="py-16 lg:py-24">
         <div className="container-page max-w-[52rem]">
-          <SectionHeading id="contact-title" eyebrow="Contact" icon={MessageCircle} title="Write to us" align="center" intro="For bookings, the quickest route is the reservation page. For everything else, send a note." size="md" />
+          <SectionHeading id="contact-title" eyebrow="Liên hệ" icon={MessageCircle} title="Nhắn cho chúng tôi" align="center" intro="Đặt bàn nhanh nhất là qua trang đặt bàn. Các việc khác, bạn gửi lời nhắn ở đây." size="md" />
           <div className="mt-12">
             <ContactForm />
           </div>

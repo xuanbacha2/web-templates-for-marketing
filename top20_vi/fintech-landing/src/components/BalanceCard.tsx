@@ -19,7 +19,7 @@ export function AppIcon({ className }: { className?: string }) {
   )
 }
 
-// The white "Business Account" balance card from the hero.
+// The white "Tài khoản ví" balance card from the hero.
 export function BalanceCard({
   name,
   label,
@@ -58,7 +58,7 @@ export function BalanceCard({
             <CountUp
               value={balance}
               decimals={2}
-              prefix="$"
+              suffix="đ"
               duration={2.2}
               delay={0.7}
               className="font-display text-[20px] font-medium tracking-[-0.02em] tabular"

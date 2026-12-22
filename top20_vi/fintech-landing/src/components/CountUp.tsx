@@ -28,7 +28,7 @@ export function CountUp({
   const inView = useInView(ref, { once: true, margin: '0px 0px -10% 0px' })
   const mv = useMotionValue(from)
   const fmt = (n: number) =>
-    prefix + n.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) + suffix
+    prefix + n.toLocaleString('vi-VN', { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) + suffix
   const [text, setText] = useState(fmt(from))
   useMotionValueEvent(mv, 'change', (v) => setText(fmt(v)))
 

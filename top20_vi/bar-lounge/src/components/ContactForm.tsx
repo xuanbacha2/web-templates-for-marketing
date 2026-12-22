@@ -18,7 +18,7 @@ export function ContactForm() {
     setStatus(null)
     const local = validateContact(form)
     setErrors(local)
-    if (Object.keys(local).length) return setStatus({ tone: 'error', text: 'Please check the highlighted fields.' })
+    if (Object.keys(local).length) return setStatus({ tone: 'error', text: 'Vui lòng kiểm tra các ô được đánh dấu.' })
     setLoading(true)
     const res = await postJson('/api/contact', form)
     setLoading(false)
@@ -27,18 +27,18 @@ export function ContactForm() {
       return setStatus({ tone: 'error', text: res.error })
     }
     setForm({ name: '', email: '', message: '' })
-    setStatus({ tone: 'success', text: 'Thank you. We reply to every message within a day.' })
+    setStatus({ tone: 'success', text: 'Cảm ơn bạn. Chúng tôi trả lời mọi tin nhắn trong vòng một ngày.' })
   }
 
   return (
     <form onSubmit={submit} noValidate className="grid gap-6 sm:grid-cols-2">
-      <Field label="Name" error={errors.name}>
+      <Field label="Họ và tên" error={errors.name}>
         {(p) => <Input {...p} autoComplete="name" value={form.name} onChange={set('name')} />}
       </Field>
       <Field label="Email" error={errors.email}>
         {(p) => <Input {...p} type="email" autoComplete="email" value={form.email} onChange={set('email')} />}
       </Field>
-      <Field label="Message" error={errors.message} className="sm:col-span-2">
+      <Field label="Lời nhắn" error={errors.message} className="sm:col-span-2">
         {(p) => <Textarea {...p} value={form.message} onChange={set('message')} />}
       </Field>
       {status && (

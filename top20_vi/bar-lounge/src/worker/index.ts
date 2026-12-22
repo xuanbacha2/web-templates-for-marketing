@@ -33,7 +33,7 @@ async function readBody(req: Request): Promise<Record<string, unknown> | null> {
 }
 
 const invalid = (fieldErrors: FieldErrors) =>
-  Response.json({ error: 'Please check the highlighted fields.', fieldErrors }, { status: 422 })
+  Response.json({ error: 'Vui lòng kiểm tra các ô được đánh dấu.', fieldErrors }, { status: 422 })
 const badJson = () => Response.json({ error: 'Send a JSON object.' }, { status: 400 })
 
 app.get('/api/health', (c) => c.json({ ok: true }))
@@ -55,7 +55,7 @@ app.post('/api/reservations', async (c) => {
   if (Object.keys(errors).length) return invalid(errors)
   const slot = slotsFor(String(body.date), Number(body.party)).find((s) => s.time === body.time)
   if (!slot?.available) {
-    return c.json({ error: 'That time has just been booked. Choose another.', fieldErrors: { time: 'No tables left at this time.' } }, 409)
+    return c.json({ error: 'Khung giờ này vừa được đặt. Chọn giờ khác.', fieldErrors: { time: 'Khung giờ này đã hết bàn.' } }, 409)
   }
   return c.json({ ok: true, reference: reference('VH') }, 201)
 })
@@ -65,7 +65,7 @@ app.post('/api/event-bookings', async (c) => {
   if (!body) return badJson()
   const errors = validateTickets(body)
   const event = EVENTS.find((e) => e.slug === body.event)
-  if (!errors.event && !event) errors.event = 'That event is no longer on.'
+  if (!errors.event && !event) errors.event = 'Sự kiện này không còn diễn ra.'
   if (Object.keys(errors).length) return invalid(errors)
   if (event!.remaining === 0) return c.json({ error: `${event!.title} is sold out.` }, 409)
   if (Number(body.tickets) > event!.remaining) {
@@ -101,7 +101,7 @@ app.post('/api/subscribe', async (c) => {
   return c.json({ ok: true }, 201)
 })
 
-app.all('/api/*', (c) => c.json({ error: 'Not found' }, 404))
+app.all('/api/*', (c) => c.json({ error: 'Không tìm thấy' }, 404))
 
 app.all('*', (c) => c.env.ASSETS.fetch(c.req.raw))
 

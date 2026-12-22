@@ -40,8 +40,8 @@ export function MenuPage() {
 
       <section className="py-16 lg:py-24">
         <div className="container-page">
-          <Tabs idBase="menu" label="Menu sections" tabs={MENU.map((m) => ({ id: m.id, label: m.label }))} value={sectionId} onChange={(id) => set({ section: id })} />
-          <div role="group" aria-label="Dietary filters" className="mt-6 flex flex-wrap gap-2">
+          <Tabs idBase="menu" label="Nhóm thực đơn" tabs={MENU.map((m) => ({ id: m.id, label: m.label }))} value={sectionId} onChange={(id) => set({ section: id })} />
+          <div role="group" aria-label="Lọc theo khẩu vị" className="mt-6 flex flex-wrap gap-2">
             {MENU_TAGS.map((t) => (
               <Chip key={t} active={tags.includes(t)} onClick={() => toggleTag(t)}>
                 {t}
@@ -68,7 +68,7 @@ export function MenuPage() {
               {items.length === 0 && (
                 <EmptyState
                   icon={GlassWater}
-                  title="Nothing in this section"
+                  title="Chưa có món trong nhóm này"
                   action={
                     <Button variant="outline" onClick={() => set({ tags: null })}>
                       Clear dietary filters
@@ -100,7 +100,7 @@ export function MenuRow({ item }: { item: MenuItem }) {
       {(item.tags.length > 0 || item.abv) && (
         <div className="mt-3 flex flex-wrap gap-1.5">
           {item.tags.map((t) => (
-            <Badge key={t} tone={t === 'House favourite' ? 'gold' : 'muted'}>
+            <Badge key={t} tone={t === 'Được yêu thích' ? 'gold' : 'muted'}>
               {t}
             </Badge>
           ))}

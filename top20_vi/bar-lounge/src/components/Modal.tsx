@@ -109,7 +109,7 @@ function ModalPanel({ onClose, title, description, children, className }: Omit<P
               </p>
             )}
           </div>
-          <IconButton aria-label="Close" onClick={onClose} className="-mt-1 -mr-1">
+          <IconButton aria-label="Đóng" onClick={onClose} className="-mt-1 -mr-1">
             <X className="size-4" />
           </IconButton>
         </div>

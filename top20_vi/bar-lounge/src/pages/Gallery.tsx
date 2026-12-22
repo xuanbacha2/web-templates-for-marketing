@@ -12,7 +12,7 @@ import { cx } from '../lib/cx'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function Gallery() {
-  useDocumentTitle('Gallery')
+  useDocumentTitle('Thư viện ảnh')
   const [params, setParams] = useSearchParams()
   const category = GALLERY_CATEGORIES.includes(params.get('show') as GalleryCategory) ? (params.get('show') as GalleryCategory) : null
   const items = GALLERY.filter((g) => !category || g.category === category)
@@ -25,7 +25,7 @@ export function Gallery() {
       </PageHero>
       <section className="py-14 lg:py-24">
         <div className="container-page">
-          <div role="group" aria-label="Filter photos" className="flex flex-wrap gap-2">
+          <div role="group" aria-label="Lọc ảnh" className="flex flex-wrap gap-2">
             <Chip active={!category} count={GALLERY.length} onClick={() => setParams({}, { replace: true, preventScrollReset: true })}>
               All
             </Chip>

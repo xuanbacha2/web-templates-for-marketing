@@ -29,19 +29,14 @@ export function Footer() {
         </div>
         <div className="mt-14 flex flex-col gap-3 border-t border-white/[0.06] pt-6 text-[12px] text-muted sm:flex-row sm:items-center sm:justify-between">
           <span>
-            © {new Date().getFullYear()} Revio, Inc. ·{' '}
-            <Link href={footer.styleguide.href} className="inline-flex min-h-[40px] items-center underline-offset-4 transition-colors hover:text-white hover:underline">
-              {footer.styleguide.label}
-            </Link>
+            © {new Date().getFullYear()} MoMo Concept Demo ·{' '}
           </span>
           <span className="max-w-[640px] sm:text-right">{footer.legal}</span>
         </div>
       </Container>
       {/* Giant watermark. SVG text so it scales with the viewport and is not read as body copy. */}
       <svg aria-hidden viewBox="0 0 1000 250" className="pointer-events-none mt-10 block w-full select-none">
-        <text x="500" y="215" textAnchor="middle" fontFamily="'Inter Tight', Inter, sans-serif" fontWeight="600" fontSize="345" letterSpacing="-20" fill="rgb(255 255 255 / 0.035)">
-          Revio
-        </text>
+        <text x="500" y="215" textAnchor="middle" fontFamily="'Inter Tight', Inter, sans-serif" fontWeight="600" fontSize="345" letterSpacing="-20" fill="rgb(255 255 255 / 0.035)">MoMo</text>
       </svg>
     </footer>
   )

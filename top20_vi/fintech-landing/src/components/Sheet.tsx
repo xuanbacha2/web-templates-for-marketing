@@ -104,7 +104,7 @@ export function Sheet({
                 type="button"
                 onClick={onClose}
                 className="grid size-11 place-items-center rounded-[12px] bg-[#1a1a1b] transition-colors hover:bg-[#252527]"
-                aria-label="Close menu"
+                aria-label="Đóng menu"
               >
                 <X className="size-5" aria-hidden />
               </button>

@@ -72,7 +72,7 @@ function CopyLink() {
           {state === 'copied' ? <Check className="size-4 text-[#4ade80]" aria-hidden /> : <Link2 className="size-4" aria-hidden />}
         </motion.span>
       </AnimatePresence>
-      {state === 'copied' ? 'Copied' : state === 'failed' ? 'Copy failed' : 'Copy link'}
+      {state === 'copied' ? 'Đã sao chép' : state === 'failed' ? 'Sao chép thất bại' : 'Sao chép liên kết'}
     </Button>
   )
 }
@@ -184,7 +184,7 @@ export function BlogPost({ slug }: { slug?: string }) {
             <div className="mt-14 flex flex-wrap items-center gap-4 border-t border-white/[0.06] pt-8">
               <Avatar name={post.author.name} size={52} />
               <div className="leading-tight">
-                <div className="text-[13px] text-muted">Written by</div>
+                <div className="text-[13px] text-muted">Tác giả</div>
                 <div className="mt-1 text-[16px] font-medium">{post.author.name}</div>
                 <div className="mt-0.5 text-[13px] text-muted">{post.author.role}</div>
               </div>
@@ -196,9 +196,9 @@ export function BlogPost({ slug }: { slug?: string }) {
         </Container>
       </article>
 
-      <Section label="Keep reading">
+      <Section label="Đọc tiếp">
         <Reveal className="mx-auto flex max-w-[1120px] items-end justify-between gap-4">
-          <h2 className="font-display text-[30px] font-semibold tracking-[-0.035em] sm:text-[36px]">Keep reading</h2>
+          <h2 className="font-display text-[30px] font-semibold tracking-[-0.035em] sm:text-[36px]">Đọc tiếp</h2>
           <Button href="/blog" variant="ghost" size="sm" className="text-[15px]">
             All articles
           </Button>

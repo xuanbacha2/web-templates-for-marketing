@@ -376,7 +376,7 @@ export function Styleguide() {
               {(p) => <Input {...p} defaultValue="ines@" />}
             </Field>
             <Field label="Disabled" hint="Shown when a field cannot change.">
-              {(p) => <Input {...p} disabled defaultValue="Velvet Room" />}
+              {(p) => <Input {...p} disabled defaultValue="Phòng Nhung" />}
             </Field>
             <Field label="Select" optional>
               {(p) => (

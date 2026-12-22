@@ -23,7 +23,7 @@ export function SlotPicker({
 }) {
   if (loading) {
     return (
-      <div className="grid grid-cols-3 gap-2 sm:grid-cols-4" role="status" aria-busy="true" aria-label="Checking availability">
+      <div className="grid grid-cols-3 gap-2 sm:grid-cols-4" role="status" aria-busy="true" aria-label="Đang kiểm tra chỗ trống">
         {Array.from({ length: 8 }, (_, i) => (
           <Skeleton key={i} className="h-14" />
         ))}
@@ -55,7 +55,7 @@ export function SlotPicker({
             />
             <span className="font-display text-[17px] leading-none">{formatTime(s.time)}</span>
             <span className={cx('mt-1 text-[13px] leading-none', checked ? 'text-white/85' : 'text-muted')}>
-              {s.available ? (s.tablesLeft <= 2 ? `${s.tablesLeft} left` : 'Available') : 'Full'}
+              {s.available ? (s.tablesLeft <= 2 ? `${s.tablesLeft} left` : 'Còn chỗ') : 'Hết chỗ'}
             </span>
           </label>
         )

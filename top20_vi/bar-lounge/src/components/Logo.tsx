@@ -14,7 +14,7 @@ export function Logo({ tone = 'gold', size = 'md', className }: { tone?: 'gold' 
         {/* notes */}
         <path d="M44 9.5V2.5l6-1.2v7M44 9.5a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 0 1 2.8 0ZM50 8.3a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 0 1 2.8 0Z" />
       </svg>
-      <span className="sr-only">Velvet Hour</span>
+      <span className="sr-only">Phố Đêm</span>
     </span>
   )
 }

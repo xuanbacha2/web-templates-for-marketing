@@ -31,7 +31,7 @@ export function LogIn() {
 
   const errors = {
     email: validateEmail(email),
-    password: password ? undefined : 'Enter your password.',
+    password: password ? undefined : 'Nhập mật khẩu.',
   }
   const show = (k: keyof typeof errors) => (tried ? errors[k] : undefined)
   const l = auth.login
@@ -82,10 +82,10 @@ export function LogIn() {
             </Button>
           </motion.div>
         ) : (
-          <motion.form key="form" ref={form} onSubmit={submit} noValidate exit={{ opacity: 0 }} className="flex flex-col gap-5" aria-label="Log in">
+          <motion.form key="form" ref={form} onSubmit={submit} noValidate exit={{ opacity: 0 }} className="flex flex-col gap-5" aria-label="Đăng nhập">
             {state === 'error' ? <Notice tone="error">{l.error}</Notice> : null}
             {forgot === 'sent' ? <Notice tone="info">{l.forgotSent.replace('{email}', email.trim())}</Notice> : null}
-            <Field label="Email" error={show('email') ?? (forgot === 'need-email' ? 'Enter your email first, then press “Forgot password?”.' : undefined)}>
+            <Field label="Email" error={show('email') ?? (forgot === 'need-email' ? 'Nhập email trước rồi bấm “Quên mật khẩu?”.' : undefined)}>
               {(p) => (
                 <Input
                   {...p}
@@ -101,7 +101,7 @@ export function LogIn() {
               )}
             </Field>
             <Field
-              label="Password"
+              label="Mật khẩu"
               error={show('password')}
               labelAction={
                 <button
