@@ -13,8 +13,8 @@ import { NotFound } from './NotFound'
 export function SpeakerPage() {
   const { slug = '' } = useParams()
   const s = speakerBySlug(slug)
-  useDocumentTitle(s?.name ?? 'Speaker not found')
-  if (!s) return <NotFound what="speaker" back={{ to: '/speakers', label: 'See all speakers' }} />
+  useDocumentTitle(s?.name ?? 'Không tìm thấy diễn giả')
+  if (!s) return <NotFound what="speaker" back={{ to: '/speakers', label: 'Xem tất cả diễn giả' }} />
   const idx = SPEAKERS.indexOf(s)
   const prev = SPEAKERS[(idx - 1 + SPEAKERS.length) % SPEAKERS.length]
   const next = SPEAKERS[(idx + 1) % SPEAKERS.length]
@@ -29,7 +29,7 @@ export function SpeakerPage() {
           </div>
           <div>
             <Link to="/speakers" className="inline-flex min-h-10 items-center gap-2 font-mono text-sm hover:text-pink">
-              <ArrowLeft aria-hidden className="size-4" /> All speakers
+              <ArrowLeft aria-hidden className="size-4" /> Tất cả diễn giả
             </Link>
             <h1 className="grain display mt-4 text-[clamp(3.4rem,9vw,8rem)]">{s.name}</h1>
             <p className="mt-5 inline-block -rotate-1 bg-pink px-4 py-2 text-lg font-semibold text-ink">
@@ -57,7 +57,7 @@ export function SpeakerPage() {
           </ul>
           {recs.length > 0 && (
             <div className="mt-10">
-              <h2 className="display text-[2.2rem]">Past talks</h2>
+              <h2 className="display text-[2.2rem]">Bản ghi các kỳ trước</h2>
               <ul className="mt-4 grid gap-2">
                 {recs.map((r) => (
                   <li key={r.id}>
@@ -80,7 +80,7 @@ export function SpeakerPage() {
           )}
         </div>
         <div>
-          <h2 className="display text-[2.2rem]">At Assembly 27</h2>
+          <h2 className="display text-[2.2rem]">Tại VTAS 2026</h2>
           <div className="mt-4 grid gap-3">
             {talks.map((t) => (
               <SessionCard key={t.id} session={t} />

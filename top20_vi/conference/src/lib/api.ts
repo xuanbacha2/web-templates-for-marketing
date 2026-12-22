@@ -9,6 +9,6 @@ export async function postJson<T>(url: string, body: unknown): Promise<ApiResult
       return { ok: false, error: (json.error as string) ?? `Request failed (${res.status}).`, fields: json.fields as Record<string, string> | undefined }
     return { ok: true, data: json as T }
   } catch {
-    return { ok: false, error: 'Can’t reach the server. Check your connection and try again.' }
+    return { ok: false, error: 'Không kết nối được máy chủ. Kiểm tra mạng và thử lại.' }
   }
 }

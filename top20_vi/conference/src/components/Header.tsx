@@ -9,7 +9,7 @@ import { ButtonLink, IconButton } from './Button'
 import { Drawer } from './Overlay'
 import { Wordmark } from './Wordmark'
 
-/** The pink top bar: wordmark, tick-separated mono links, Buy Ticket pill. */
+/** The pink top bar: wordmark, tick-separated mono links, Mua vé pill. */
 export function Header() {
   const [open, setOpen] = useState(false)
   const { saved } = useStore()
@@ -21,7 +21,7 @@ export function Header() {
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-10 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-paper"
       >
-        Skip to content
+        Tới nội dung chính
       </a>
       <div className="mx-auto flex h-[68px] max-w-[1440px] items-center gap-6 px-4 sm:px-6 lg:h-[72px] lg:px-10">
         <Link to="/" aria-label={`${SITE.name} home`} className="shrink-0 rounded-[var(--radius-xs)] py-2">
@@ -51,7 +51,7 @@ export function Header() {
             className="relative inline-flex h-11 items-center gap-2 rounded-full px-3 font-mono text-sm text-ink transition-colors hover:bg-ink/8"
           >
             <Bookmark aria-hidden className="size-[18px]" />
-            <span className="max-xl:sr-only">My schedule</span>
+            <span className="max-xl:sr-only">Lịch của tôi</span>
             {saved.length > 0 && (
               <span className="grid h-5 min-w-5 place-items-center rounded-full bg-ink px-1 text-[0.6875rem] font-bold text-paper">
                 {saved.length}
@@ -60,7 +60,7 @@ export function Header() {
             )}
           </Link>
           <ButtonLink to="/tickets" chevrons className="max-sm:hidden">
-            Buy Ticket
+            Mua vé
           </ButtonLink>
           <IconButton tone="ink" aria-label="Open menu" aria-expanded={open} onClick={() => setOpen(true)} className="lg:hidden">
             <Menu className="size-5" />
@@ -70,7 +70,7 @@ export function Header() {
       <Drawer open={open} onClose={() => setOpen(false)} label="Menu">
         <nav aria-label="Mobile" className="mt-6 flex flex-1 flex-col">
           <ul className="grid gap-1">
-            {[...NAV, { to: '/schedule', label: 'My schedule' }, { to: '/venue', label: 'Venue' }, { to: '/faq', label: 'FAQ' }].map((n) => (
+            {[...NAV, { to: '/schedule', label: 'Lịch của tôi' }, { to: '/venue', label: 'Venue' }, { to: '/faq', label: 'FAQ' }].map((n) => (
               <li key={n.to}>
                 <NavLink
                   to={n.to}
@@ -84,7 +84,7 @@ export function Header() {
           </ul>
           <div className="mt-auto grid gap-3 pt-8">
             <ButtonLink to="/tickets" variant="pink" size="lg" chevrons>
-              Buy Ticket
+              Mua vé
             </ButtonLink>
             <p className="text-center font-mono text-xs text-on-dark-muted">
               {SITE.dates} · {SITE.venue}, {SITE.venueArea}

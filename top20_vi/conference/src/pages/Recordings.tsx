@@ -1,4 +1,4 @@
-import { Pause, Play, Search, VideoOff } from 'lucide-react'
+import { Pause, Play, Tìm, VideoOff } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 
@@ -9,7 +9,7 @@ import { SearchInput } from '../components/Field'
 import { Modal } from '../components/Overlay'
 import { PageHeader } from '../components/PageHeader'
 import { Reveal } from '../components/Reveal'
-import { FilterChip, Segmented } from '../components/Segmented'
+import { LọcChip, Segmented } from '../components/Segmented'
 import { TrackTag } from '../components/Tag'
 import { RECORDINGS, TRACKS, type Recording, type TrackId } from '../content'
 import { speakerBySlug } from '../lib/format'
@@ -48,7 +48,7 @@ function Player({ rec }: { rec: Recording }) {
               <span aria-hidden className="size-3 animate-ping rounded-full bg-lime" /> Buffering…
             </span>
           ) : (
-            <span className="rounded-full bg-midnight/70 px-3 py-1 font-mono text-xs text-paper">Preview player · connect your video host</span>
+            <span className="rounded-full bg-midnight/70 px-3 py-1 font-mono text-xs text-paper">Trình phát xem trước · kết nối dịch vụ video của bạn</span>
           )}
         </div>
       </div>
@@ -110,22 +110,22 @@ export function Recordings() {
             label="Year"
             value={year}
             onChange={(v) => set({ year: v === 'all' ? null : v })}
-            options={YEARS.map((y) => ({ value: y, label: y === 'all' ? 'All years' : y }))}
+            options={YEARS.map((y) => ({ value: y, label: y === 'all' ? 'Mọi năm' : y }))}
           />
           <SearchInput
-            label="Search recordings"
+            label="Tìm recordings"
             icon={<Search className="size-4" />}
-            placeholder="Search talks or speakers"
+            placeholder="Tìm talks or speakers"
             value={q}
             onChange={(e) => set({ q: e.target.value })}
             className="lg:ml-auto lg:w-80"
           />
         </div>
-        <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Filter by track">
+        <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Lọc by track">
           {TRACK_IDS.map((t) => (
-            <FilterChip key={t} pressed={track === t} onClick={() => set({ track: track === t ? null : t })}>
+            <LọcChip key={t} pressed={track === t} onClick={() => set({ track: track === t ? null : t })}>
               {TRACKS[t].label}
-            </FilterChip>
+            </LọcChip>
           ))}
         </div>
         {list.length === 0 ? (
@@ -135,11 +135,11 @@ export function Recordings() {
             title="No recordings match"
             action={
               <Button onClick={() => setParams({}, { replace: true })} chevrons>
-                Show all recordings
+                Xem tất cả bản ghi
               </Button>
             }
           >
-            Try another year or track.
+            Thử năm khác hoặc chuyên đề khác.
           </EmptyState>
         ) : (
           <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

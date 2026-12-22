@@ -15,7 +15,7 @@ import { useStore } from '../lib/store'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function Schedule() {
-  useDocumentTitle('My schedule')
+  useDocumentTitle('Lịch của tôi')
   const { saved, clearSaved } = useStore()
   const toast = useToast()
   const [confirm, setConfirm] = useState(false)
@@ -35,17 +35,17 @@ export function Schedule() {
     <>
       <PageHeader
         eyebrow="Saved in this browser"
-        title="My schedule"
-        strap={mine.length ? `${mine.length} session${mine.length === 1 ? '' : 's'} saved across two days.` : 'Your personal agenda lives here.'}
+        title="Lịch của tôi"
+        strap={mine.length ? `${mine.length} session${mine.length === 1 ? '' : 's'} saved across two days.` : 'Lịch cá nhân của bạn nằm ở đây.'}
       />
       <Container className="py-10 sm:py-14">
         {mine.length === 0 ? (
           <EmptyState
             icon={<Bookmark className="size-7" />}
-            title="Nothing saved yet"
+            title="Chưa lưu gì"
             action={
               <ButtonLink to="/agenda" chevrons>
-                Browse the agenda
+                Xem lịch trình
               </ButtonLink>
             }
           >
@@ -55,10 +55,10 @@ export function Schedule() {
           <>
             <div className="flex flex-wrap items-center gap-3">
               <Button icon={<CalendarPlus className="size-4" />} onClick={exportAll}>
-                Export to calendar
+                Xuất ra lịch
               </Button>
               <Button variant="outline" icon={<Trash2 className="size-4" />} onClick={() => setConfirm(true)}>
-                Clear all
+                Xoá hết
               </Button>
             </div>
             {clash.size > 0 && (
@@ -96,17 +96,17 @@ export function Schedule() {
       >
         <div className="flex flex-wrap justify-end gap-2">
           <Button variant="outline" onClick={() => setConfirm(false)} data-autofocus>
-            Keep them
+            Giữ lại vé
           </Button>
           <Button
             variant="dark"
             onClick={() => {
               clearSaved()
               setConfirm(false)
-              toast('Schedule cleared')
+              toast('Đã xoá lịch')
             }}
           >
-            Clear all
+            Xoá hết
           </Button>
         </div>
       </Modal>

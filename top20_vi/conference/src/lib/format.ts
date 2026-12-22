@@ -1,12 +1,10 @@
-import { SESSIONS, SPEAKERS, type Session } from '../content'
+import { SESSIONS, SPEAKERS, type Phiên } from '../content'
 
-export const money = (n: number) => '$' + n.toLocaleString('en-US')
+export const money = (n: number) => n.toLocaleString('vi-VN') + 'đ'
 
 /** "09:00" → "9:00 AM" */
 export function time12(t: string) {
-  const [h, m] = t.split(':').map(Number)
-  const suffix = h >= 12 ? 'PM' : 'AM'
-  return `${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${suffix}`
+  return t
 }
 
 export const minutes = (t: string) => {

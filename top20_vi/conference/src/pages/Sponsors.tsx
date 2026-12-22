@@ -28,10 +28,10 @@ export function Sponsors() {
   const submit = async (e: React.FormEvent) => {
     e.preventDefault()
     const v: Fields = {}
-    if (form.name.trim().length < 2) v.name = 'Enter your name.'
-    if (!EMAIL_RE.test(form.email.trim())) v.email = 'Enter a valid work email.'
-    if (form.company.trim().length < 2) v.company = 'Enter your company.'
-    if (!form.package) v.package = 'Pick a package.'
+    if (form.name.trim().length < 2) v.name = 'Nhập tên bạn.'
+    if (!EMAIL_RE.test(form.email.trim())) v.email = 'Nhập email công việc hợp lệ.'
+    if (form.company.trim().length < 2) v.company = 'Nhập tên công ty.'
+    if (!form.package) v.package = 'Chọn gói tài trợ.'
     setErrors(v)
     setFormError('')
     if (Object.keys(v).length) return
@@ -83,7 +83,7 @@ export function Sponsors() {
         <Container className="grid items-start gap-8 lg:grid-cols-[1fr_1.3fr]">
           <div>
             <SectionTitle>
-              <span id="enq">Get the deck</span>
+              <span id="enq">Tải bộ slide</span>
             </SectionTitle>
             <p className="mt-4 max-w-md text-lg">
               Tell us a little about your team and we’ll send the full prospectus with audience numbers within one working day.
@@ -105,7 +105,7 @@ export function Sponsors() {
                     setState('idle')
                   }}
                 >
-                  Send another enquiry
+                  Gửi câu hỏi khác
                 </Button>
               </div>
             ) : (
@@ -131,7 +131,7 @@ export function Sponsors() {
                 </div>
                 <div className="sm:col-span-2">
                   <Button type="submit" size="lg" loading={state === 'loading'} icon={<Send className="size-4" />}>
-                    Send enquiry
+                    Gửi câu hỏi
                   </Button>
                 </div>
               </form>

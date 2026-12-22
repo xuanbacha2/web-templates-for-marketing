@@ -19,10 +19,10 @@ export function Tickets() {
       <PageHeader eyebrow="Early-bird pricing" title={TICKETS.title} strap={TICKETS.intro}>
         <div className="flex flex-wrap items-center gap-4">
           <Countdown to={HOME.earlyBird.deadline} />
-          <p className="font-mono text-sm text-on-dark-muted">until early-bird ends</p>
+          <p className="font-mono text-sm text-on-dark-muted">tới khi hết giá sớm</p>
         </div>
       </PageHeader>
-      <section aria-label="Ticket types" className="grid-paper-orange py-14 sm:py-20">
+      <section aria-label="Loại vés" className="grid-paper-orange py-14 sm:py-20">
         <Container>
           <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {TIERS.map((t, i) => {
@@ -37,7 +37,7 @@ export function Tickets() {
                       )}
                     >
                       <div className="flex min-h-7 flex-wrap items-center gap-2">
-                        {t.featured && <Tag tone="ink">Most popular</Tag>}
+                        {t.featured && <Tag tone="ink">Được chọn nhiều nhất</Tag>}
                         {t.left < 60 && !sold && <Tag tone="pink">Only {t.left} left</Tag>}
                         {t.min && (
                           <Tag tone="paper">
@@ -85,7 +85,7 @@ export function Tickets() {
       <section aria-labelledby="cmp" className="bg-paper py-16 sm:py-24">
         <Container>
           <SectionTitle>
-            <span id="cmp">Compare passes</span>
+            <span id="cmp">So sánh các loại vé</span>
           </SectionTitle>
           <div
             className="mt-8 overflow-x-auto rounded-[var(--radius-md)] border-2 border-ink"
@@ -96,7 +96,7 @@ export function Tickets() {
               <thead className="bg-ink text-paper">
                 <tr>
                   <th scope="col" className="p-4 font-mono text-xs tracking-[0.06em] uppercase">
-                    What you get
+                    Bạn nhận được gì
                   </th>
                   {TIERS.map((t) => (
                     <th key={t.id} scope="col" className="p-4 text-center font-semibold">
@@ -134,10 +134,10 @@ export function Tickets() {
         <Container className="grid gap-10 lg:grid-cols-[22rem_1fr]">
           <div>
             <SectionTitle>
-              <span id="tq">Ticket questions</span>
+              <span id="tq">Câu hỏi về vé</span>
             </SectionTitle>
             <ButtonLink to="/faq" variant="outline" chevrons className="mt-6">
-              All FAQs
+              Tất cả câu hỏi
             </ButtonLink>
           </div>
           <Accordion items={FAQS.filter((f) => /refund|invoice|discount|workshops/i.test(f.q))} />

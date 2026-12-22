@@ -19,8 +19,8 @@ export function SessionPage() {
   const { id = '' } = useParams()
   const s = sessionById(id)
   const toast = useToast()
-  useDocumentTitle(s?.title ?? 'Session not found')
-  if (!s || s.kind === 'break') return <NotFound what="session" back={{ to: '/agenda', label: 'Back to the agenda' }} />
+  useDocumentTitle(s?.title ?? 'Không tìm thấy phiên')
+  if (!s || s.kind === 'break') return <NotFound what="session" back={{ to: '/agenda', label: 'Về lịch trình' }} />
   const day = DAYS[s.day - 1]
   const people = s.speakers.map(speakerBySlug).filter((x) => !!x)
   const parallel = SESSIONS.filter((o) => o.kind !== 'break' && overlaps(o, s))
@@ -28,10 +28,10 @@ export function SessionPage() {
     <>
       <PageHeader
         eyebrow={`${day.label} · ${day.date}`}
-        title={s.kind === 'keynote' ? 'Keynote' : s.kind === 'workshop' ? 'Workshop' : s.kind === 'social' ? 'After hours' : 'Talk'}
+        title={s.kind === 'keynote' ? 'Keynote' : s.kind === 'workshop' ? 'Workshop' : s.kind === 'social' ? 'Sau giờ hội nghị' : 'Talk'}
       >
         <Link to="/agenda" className="inline-flex min-h-10 items-center gap-2 font-mono text-sm text-paper hover:text-pink">
-          <ArrowLeft aria-hidden className="size-4" /> All sessions
+          <ArrowLeft aria-hidden className="size-4" /> Tất cả phiên
         </Link>
       </PageHeader>
       <Container className="py-12 sm:py-16">
@@ -96,22 +96,22 @@ export function SessionPage() {
                   icon={<CalendarPlus className="size-4" />}
                   onClick={() => {
                     downloadIcs(`assembly-${s.id}.ics`, icsFor(s, day.iso, SITE.address))
-                    toast('Calendar file downloaded')
+                    toast('Đã tải tệp lịch')
                   }}
                 >
-                  Add to calendar
+                  Thêm vào lịch
                 </Button>
               </div>
             </div>
             <ButtonLink to="/tickets" chevrons className="mt-4 w-full">
-              Get a ticket
+              Mua vé
             </ButtonLink>
           </aside>
         </div>
         {parallel.length > 0 && (
           <section aria-labelledby="same-time" className="mt-16 border-t-2 border-ink pt-10">
             <h3 id="same-time" className="display text-[2.2rem]">
-              Also at this time
+              Cũng giờ này
             </h3>
             <div className="mt-5 grid gap-3">
               {parallel.map((o) => (

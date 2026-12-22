@@ -15,7 +15,7 @@ function Wrap({ id, label, hint, error, optional, children }: Shared & { id: str
     <div className="grid gap-1.5">
       <label htmlFor={id} className="flex items-baseline justify-between gap-2 text-sm font-semibold text-ink">
         {label}
-        {optional && <span className="font-mono text-[0.6875rem] font-normal text-muted uppercase">Optional</span>}
+        {optional && <span className="font-mono text-[0.6875rem] font-normal text-muted uppercase">Không bắt buộc</span>}
       </label>
       {children}
       {error ? (

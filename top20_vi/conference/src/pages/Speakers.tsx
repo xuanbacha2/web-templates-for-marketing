@@ -8,7 +8,7 @@ import { EmptyState } from '../components/EmptyState'
 import { SearchInput } from '../components/Field'
 import { PageHeader } from '../components/PageHeader'
 import { Reveal } from '../components/Reveal'
-import { FilterChip } from '../components/Segmented'
+import { LọcChip } from '../components/Segmented'
 import { SpeakerCard } from '../components/SpeakerCard'
 import { SPEAKERS, TRACKS, type TrackId } from '../content'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
@@ -35,18 +35,18 @@ export function Speakers() {
       <PageHeader eyebrow="42 speakers · 31 countries" title="Speakers" strap="People who ship for a living, not people who talk about it." />
       <Container className="py-10 sm:py-14">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by track">
-            <FilterChip pressed={!track} onClick={() => set('track', null)}>
-              Everyone
-            </FilterChip>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Lọc by track">
+            <LọcChip pressed={!track} onClick={() => set('track', null)}>
+              Mọi người
+            </LọcChip>
             {TRACK_IDS.map((t) => (
-              <FilterChip key={t} pressed={track === t} onClick={() => set('track', track === t ? null : t)}>
+              <LọcChip key={t} pressed={track === t} onClick={() => set('track', track === t ? null : t)}>
                 {TRACKS[t].label}
-              </FilterChip>
+              </LọcChip>
             ))}
           </div>
           <SearchInput
-            label="Search speakers"
+            label="Tìm speakers"
             icon={<Search className="size-4" />}
             placeholder="Name, role or company"
             value={q}
@@ -64,11 +64,11 @@ export function Speakers() {
             title="No speakers found"
             action={
               <Button onClick={() => setParams({}, { replace: true })} chevrons>
-                Show everyone
+                Xem mọi người
               </Button>
             }
           >
-            More speakers are announced every month. Clear the filters or check back soon.
+            Diễn giả mới được công bố mỗi tháng. Hãy xoá bộ lọc hoặc quay lại sau.
           </EmptyState>
         ) : (
           <ul className="mt-8 grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">

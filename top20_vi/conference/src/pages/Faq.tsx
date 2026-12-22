@@ -14,7 +14,7 @@ export function Faq() {
       <PageHeader eyebrow="Help" title="FAQ" strap="Everything people ask before they book." />
       <Container className="grid gap-10 py-14 sm:py-20 lg:grid-cols-[20rem_1fr]">
         <div>
-          <p className="text-muted">Can’t find it here?</p>
+          <p className="text-muted">Không tìm thấy điều bạn cần?</p>
           <ButtonLink to={`mailto:${SITE.email}`} variant="outline" icon={<Mail className="size-4" />} className="mt-3">
             {SITE.email}
           </ButtonLink>
@@ -26,7 +26,7 @@ export function Faq() {
           <div>
             <ShieldAlert aria-hidden className="size-10" />
             <SectionTitle className="mt-4">
-              <span id="conduct-title">Code of conduct</span>
+              <span id="conduct-title">Quy tắc ứng xử</span>
             </SectionTitle>
           </div>
           <ol className="grid gap-4">

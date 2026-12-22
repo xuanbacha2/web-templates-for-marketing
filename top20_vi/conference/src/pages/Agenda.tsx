@@ -7,7 +7,7 @@ import { Container } from '../components/Container'
 import { EmptyState } from '../components/EmptyState'
 import { SearchInput } from '../components/Field'
 import { PageHeader } from '../components/PageHeader'
-import { FilterChip, Segmented } from '../components/Segmented'
+import { LọcChip, Segmented } from '../components/Segmented'
 import { SessionCard } from '../components/SessionCard'
 import { DAYS, SESSIONS, SITE, TRACKS, type TrackId } from '../content'
 import { clashes, speakerBySlug, time12 } from '../lib/format'
@@ -77,9 +77,9 @@ export function Agenda() {
             options={DAYS.map((d) => ({ value: String(d.day) as '1' | '2', label: d.label, sub: d.date }))}
           />
           <SearchInput
-            label="Search sessions"
+            label="Tìm sessions"
             icon={<Search className="size-4" />}
-            placeholder="Search talks, speakers, rooms"
+            placeholder="Tìm talks, speakers, rooms"
             value={q}
             onChange={(e) => update({ q: e.target.value })}
             className="lg:ml-auto lg:w-80"
@@ -87,16 +87,16 @@ export function Agenda() {
         </Container>
       </div>
       <Container className="py-10 sm:py-14">
-        <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by track">
+        <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Lọc by track">
           {TRACK_IDS.map((t) => (
-            <FilterChip key={t} pressed={tracks.includes(t)} onClick={() => toggleTrack(t)}>
+            <LọcChip key={t} pressed={tracks.includes(t)} onClick={() => toggleTrack(t)}>
               {TRACKS[t].label}
-            </FilterChip>
+            </LọcChip>
           ))}
           <span aria-hidden className="mx-1 hidden h-6 w-px bg-ink/20 sm:block" />
-          <FilterChip pressed={savedOnly} onClick={() => update({ saved: savedOnly ? null : '1' })}>
+          <LọcChip pressed={savedOnly} onClick={() => update({ saved: savedOnly ? null : '1' })}>
             <Bookmark aria-hidden className="size-4" /> Saved only ({saved.length})
-          </FilterChip>
+          </LọcChip>
           {filtering && (
             <Button
               variant="outline"
@@ -105,7 +105,7 @@ export function Agenda() {
               onClick={() => update({ tracks: null, q: null, saved: null })}
               className="border-transparent"
             >
-              Clear filters
+              Xoá bộ lọc
             </Button>
           )}
         </div>
@@ -116,14 +116,14 @@ export function Agenda() {
           <EmptyState
             className="mt-8"
             icon={<Search className="size-7" />}
-            title={savedOnly && !saved.length ? 'Nothing saved yet' : 'No sessions match'}
+            title={savedOnly && !saved.length ? 'Chưa lưu gì' : 'Không có phiên phù hợp'}
             action={
               <Button variant="primary" onClick={() => update({ tracks: null, q: null, saved: null })}>
-                Show every session
+                Xem mọi phiên
               </Button>
             }
           >
-            {savedOnly && !saved.length ? 'Tap the bookmark on any session to add it to your schedule.' : 'Try another track or day, or clear the search.'}
+            {savedOnly && !saved.length ? 'Bấm dấu trang ở phiên bất kỳ để thêm vào lịch của bạn.' : 'Thử chuyên đề khác, ngày khác, hoặc xoá tìm kiếm.'}
           </EmptyState>
         ) : (
           <ol className="mt-6 grid gap-8">

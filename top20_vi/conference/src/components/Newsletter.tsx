@@ -12,7 +12,7 @@ export function Newsletter() {
   const [error, setError] = useState('')
   const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    if (!EMAIL_RE.test(email.trim())) return setError('Enter a valid email address.')
+    if (!EMAIL_RE.test(email.trim())) return setError('Nhập email hợp lệ.')
     setError('')
     setState('loading')
     const res = await postJson('/api/subscribe', { email })
@@ -25,7 +25,7 @@ export function Newsletter() {
   if (state === 'done')
     return (
       <p role="status" className="inline-flex items-center gap-2 font-semibold text-lime">
-        <Check aria-hidden className="size-5" /> You’re on the list. Speaker drops land in your inbox first.
+        <Check aria-hidden className="size-5" /> Bạn đã có trong danh sách. Tin diễn giả sẽ vào hộp thư bạn trước.
       </p>
     )
   return (

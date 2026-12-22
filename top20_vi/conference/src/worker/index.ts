@@ -22,11 +22,11 @@ async function body<T>(req: Request): Promise<T> {
 
 app.get('/api/health', (c) => c.json({ ok: true }))
 
-// Promo code check used by checkout's "Apply" button.
+// Mã giảm giá check used by checkout's "Apply" button.
 app.post('/api/promo', async (c) => {
   const { code } = await body<{ code?: unknown }>(c.req.raw)
   const promo = findPromo(code)
-  if (!promo) return c.json({ error: 'That code isn’t valid.' }, 400)
+  if (!promo) return c.json({ error: 'Mã không hợp lệ.' }, 400)
   return c.json({ ok: true, code: promo.code, percent: promo.percent, label: promo.label })
 })
 
@@ -45,17 +45,17 @@ app.post('/api/orders', async (c) => {
 
 app.post('/api/subscribe', async (c) => {
   const { email } = await body<{ email?: unknown }>(c.req.raw)
-  if (typeof email !== 'string' || !EMAIL_RE.test(email.trim())) return c.json({ error: 'Enter a valid email address.' }, 400)
+  if (typeof email !== 'string' || !EMAIL_RE.test(email.trim())) return c.json({ error: 'Nhập email hợp lệ.' }, 400)
   return c.json({ ok: true })
 })
 
 app.post('/api/sponsor-enquiry', async (c) => {
   const b = await body<{ name?: unknown; email?: unknown; company?: unknown; package?: unknown; message?: unknown }>(c.req.raw)
   const fields: Record<string, string> = {}
-  if (typeof b.name !== 'string' || b.name.trim().length < 2) fields.name = 'Enter your name.'
-  if (typeof b.email !== 'string' || !EMAIL_RE.test(b.email.trim())) fields.email = 'Enter a valid work email.'
-  if (typeof b.company !== 'string' || b.company.trim().length < 2) fields.company = 'Enter your company.'
-  if (!['headline', 'stage', 'community', 'unsure'].includes(String(b.package))) fields.package = 'Pick a package.'
+  if (typeof b.name !== 'string' || b.name.trim().length < 2) fields.name = 'Nhập tên bạn.'
+  if (typeof b.email !== 'string' || !EMAIL_RE.test(b.email.trim())) fields.email = 'Nhập email công việc hợp lệ.'
+  if (typeof b.company !== 'string' || b.company.trim().length < 2) fields.company = 'Nhập tên công ty.'
+  if (!['headline', 'stage', 'community', 'unsure'].includes(String(b.package))) fields.package = 'Chọn gói tài trợ.'
   if (typeof b.message === 'string' && b.message.length > 2000) fields.message = 'Keep it under 2,000 characters.'
   if (Object.keys(fields).length) return c.json({ error: 'Check the highlighted fields.', fields }, 400)
   return c.json({ ok: true }, 201)

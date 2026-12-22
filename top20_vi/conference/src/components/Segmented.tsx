@@ -81,7 +81,7 @@ export function Segmented<T extends string>({
 }
 
 /** Toggle chip used for multi-select filters. */
-export function FilterChip({
+export function LọcChip({
   pressed,
   onClick,
   children,

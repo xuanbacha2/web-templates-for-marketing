@@ -100,10 +100,10 @@ function Summit() {
                 </dl>
                 <div className="mt-9 flex flex-wrap gap-3">
                   <ButtonLink to="/tickets" variant="lime" size="lg" chevrons>
-                    Get tickets
+                    Mua vé ngay
                   </ButtonLink>
                   <ButtonLink to="/agenda" variant="light" size="lg">
-                    See the agenda
+                    Xem lịch trình
                   </ButtonLink>
                 </div>
               </div>
@@ -138,7 +138,7 @@ function Speakers() {
             <p className="mt-3 max-w-md text-lg text-muted">{HOME.speakersIntro}</p>
           </div>
           <ButtonLink to="/speakers" variant="outline" chevrons>
-            All speakers
+            Tất cả diễn giả
           </ButtonLink>
         </div>
         <ul className="mt-12 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
@@ -157,7 +157,7 @@ function Speakers() {
 
 function AgendaPreview() {
   const [day, setDay] = useState<'1' | '2'>('1')
-  const list = SESSIONS.filter((s) => s.day === Number(day) && s.room === 'Main Stage' && s.kind !== 'social').slice(0, 6)
+  const list = SESSIONS.filter((s) => s.day === Number(day) && s.room === 'Sân khấu chính' && s.kind !== 'social').slice(0, 6)
   return (
     <section aria-labelledby="ag-title" className="border-t-2 border-ink bg-cloud py-16 sm:py-24">
       <Container>
@@ -167,7 +167,7 @@ function AgendaPreview() {
             <SectionTitle className="mt-4">
               <span id="ag-title">{HOME.agendaTitle}</span>
             </SectionTitle>
-            <p className="mt-4 text-muted">Save the talks you want and we will build your day, clash warnings included.</p>
+            <p className="mt-4 text-muted">Lưu các phiên bạn muốn, chúng tôi xếp ngày giúp bạn, có cảnh báo trùng giờ.</p>
             <Segmented
               label="Agenda day"
               className="mt-6"
@@ -177,7 +177,7 @@ function AgendaPreview() {
             />
             <div className="mt-6">
               <ButtonLink to={`/agenda?day=${day}`} chevrons>
-                Full agenda
+                Toàn bộ lịch trình
               </ButtonLink>
             </div>
           </div>
@@ -199,10 +199,10 @@ function TicketsPreview() {
       <Container>
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionTitle>
-            <span id="tk-title">Pick your pass</span>
+            <span id="tk-title">Chọn loại vé</span>
           </SectionTitle>
           <Link to="/tickets" className="inline-flex min-h-10 items-center gap-2 font-semibold underline decoration-2 underline-offset-4 hover:text-cobalt">
-            Compare all tickets <ArrowRight aria-hidden className="size-4" />
+            So sánh mọi loại vé <ArrowRight aria-hidden className="size-4" />
           </Link>
         </div>
         <ul className="mt-10 grid gap-5 md:grid-cols-3">
@@ -213,7 +213,7 @@ function TicketsPreview() {
             >
               <div className="flex items-center justify-between gap-2">
                 <h3 className="display text-[1.9rem]">{t.name}</h3>
-                {t.featured && <Tag tone="ink">Most popular</Tag>}
+                {t.featured && <Tag tone="ink">Được chọn nhiều nhất</Tag>}
               </div>
               <p className="mt-2 text-sm text-ink/75">{t.blurb}</p>
               <p className="mt-6 flex items-baseline gap-2">

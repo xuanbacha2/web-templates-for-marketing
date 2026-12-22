@@ -58,7 +58,7 @@ function MiniMap() {
 }
 
 export function Venue() {
-  useDocumentTitle('Venue & travel')
+  useDocumentTitle('Địa điểm và đi lại')
   const toast = useToast()
   const copy = async (code: string) => {
     try {
@@ -70,7 +70,7 @@ export function Venue() {
   }
   return (
     <>
-      <PageHeader eyebrow={SITE.address} title="Venue & travel" strap={VENUE.title} />
+      <PageHeader eyebrow={SITE.address} title="Địa điểm và đi lại" strap={VENUE.title} />
       <section className="bg-paper py-14 sm:py-20">
         <Container className="grid items-start gap-10 lg:grid-cols-[1.3fr_1fr]">
           <div className="-rotate-1 bg-paper p-3 shadow-[var(--shadow-float)] ring-2 ring-ink">
@@ -93,7 +93,7 @@ export function Venue() {
         <Container className="grid gap-10 lg:grid-cols-2">
           <div>
             <SectionTitle>
-              <span id="travel">Getting there</span>
+              <span id="travel">Đường đi</span>
             </SectionTitle>
             <ul className="mt-8 grid gap-4">
               {VENUE.travel.map((t, i) => {
@@ -122,9 +122,9 @@ export function Venue() {
       <section aria-labelledby="stay" className="on-dark grid-paper py-14 text-paper sm:py-20">
         <Container>
           <SectionTitle className="text-lime">
-            <span id="stay">Where to stay</span>
+            <span id="stay">Nơi ở</span>
           </SectionTitle>
-          <p className="mt-3 max-w-xl text-on-dark-muted">Rates held for attendees until 1 May 2027. Quote the code when you book.</p>
+          <p className="mt-3 max-w-xl text-on-dark-muted">Giá giữ cho người tham dự tới hết ngày 30 tháng 11 năm 2026. Đọc mã khi đặt phòng.</p>
           <ul className="mt-8 grid gap-5 md:grid-cols-3">
             {VENUE.hotels.map((h) => (
               <li key={h.name} className="rounded-[var(--radius-md)] bg-paper p-6 text-ink">

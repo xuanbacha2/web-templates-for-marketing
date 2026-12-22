@@ -93,14 +93,14 @@ export function OrderPage() {
   const { orders } = useStore()
   const toast = useToast()
   const order = orders.find((o) => o.ref === ref)
-  useDocumentTitle(order ? `Booking ${order.ref}` : 'Booking not found')
-  if (!order) return <NotFound what="booking" back={{ to: '/orders', label: 'My tickets' }} />
+  useDocumentTitle(order ? `Booking ${order.ref}` : 'Không tìm thấy vé đã đặt')
+  if (!order) return <NotFound what="booking" back={{ to: '/orders', label: 'Vé của tôi' }} />
   const fresh = params.get('new') === '1'
   return (
     <>
       <PageHeader
-        eyebrow={fresh ? 'Payment received (demo)' : 'Your booking'}
-        title={fresh ? 'You’re in!' : 'Your ticket'}
+        eyebrow={fresh ? 'Đã nhận thanh toán (minh hoạ)' : 'Vé đã đặt của bạn'}
+        title={fresh ? 'Đặt vé xong!' : 'Vé của bạn'}
         strap={`A confirmation is on its way to ${order.email}.`}
       />
       <Container className="py-12 sm:py-16">
@@ -130,16 +130,16 @@ export function OrderPage() {
                   'END:VCALENDAR',
                 ].join('\r\n'),
               )
-              toast('Calendar file downloaded')
+              toast('Đã tải tệp lịch')
             }}
           >
-            Add to calendar
+            Thêm vào lịch
           </Button>
           <ButtonLink to="/agenda" variant="outline" chevrons>
-            Plan your days
+            Xếp lịch hai ngày
           </ButtonLink>
           <ButtonLink to="/venue" variant="outline">
-            Getting there
+            Đường đi
           </ButtonLink>
         </div>
       </Container>
@@ -148,11 +148,11 @@ export function OrderPage() {
 }
 
 export function Orders() {
-  useDocumentTitle('My tickets')
+  useDocumentTitle('Vé của tôi')
   const { orders } = useStore()
   return (
     <>
-      <PageHeader eyebrow="Saved in this browser" title="My tickets" />
+      <PageHeader eyebrow="Saved in this browser" title="Vé của tôi" />
       <Container className="py-12 sm:py-16">
         {orders.length === 0 ? (
           <EmptyState
@@ -160,11 +160,11 @@ export function Orders() {
             title="No tickets yet"
             action={
               <ButtonLink to="/tickets" chevrons>
-                Get your ticket
+                Chọn vé của bạn
               </ButtonLink>
             }
           >
-            Bookings you make on this device show up here with their entry code.
+            Vé bạn đặt trên thiết bị này sẽ hiện ở đây kèm mã vào cổng.
           </EmptyState>
         ) : (
           <ul className="grid gap-4">

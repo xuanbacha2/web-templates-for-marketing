@@ -5,21 +5,21 @@ import { cx } from '../lib/cx'
 import { useStore } from '../lib/store'
 import { useToast } from './Toast'
 
-/** Adds or removes a session from "My schedule" (localStorage). */
+/** Adds or removes a session from "Lịch của tôi" (localStorage). */
 export function SaveButton({ id, title, variant = 'icon', force }: { id: string; title: string; variant?: 'icon' | 'full'; force?: 'hover' | 'focus' }) {
   const { isSaved, toggleSaved } = useStore()
   const toast = useToast()
   const saved = isSaved(id)
   const onClick = () => {
     const now = toggleSaved(id)
-    toast(now ? 'Added to My schedule' : 'Removed from My schedule')
+    toast(now ? 'Added to Lịch của tôi' : 'Bỏd from Lịch của tôi')
   }
   const Icon = saved ? BookmarkCheck : Bookmark
   return (
     <button
       type="button"
       aria-pressed={saved}
-      aria-label={variant === 'icon' ? `${saved ? 'Remove' : 'Save'} “${title}” ${saved ? 'from' : 'to'} My schedule` : undefined}
+      aria-label={variant === 'icon' ? `${saved ? 'Bỏ' : 'Save'} “${title}” ${saved ? 'from' : 'to'} Lịch của tôi` : undefined}
       data-force={force}
       onClick={onClick}
       className={cx(
@@ -31,7 +31,7 @@ export function SaveButton({ id, title, variant = 'icon', force }: { id: string;
       <motion.span key={String(saved)} initial={{ scale: 0.4 }} animate={{ scale: 1 }} transition={{ type: 'spring', bounce: 0.6, duration: 0.4 }}>
         <Icon aria-hidden className="size-[18px]" />
       </motion.span>
-      {variant === 'full' && <span>{saved ? 'In my schedule' : 'Add to my schedule'}</span>}
+      {variant === 'full' && <span>{saved ? 'Đã có trong lịch' : 'Thêm vào lịch của tôi'}</span>}
     </button>
   )
 }

@@ -16,7 +16,7 @@ import { useStore } from '../lib/store'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 import { EMAIL_RE, MAX_QTY, findTier, priceOrder, type FieldErrors, type TierId } from '../shared/tickets'
 
-const STEPS = ['Tickets', 'Your details', 'Payment']
+const STEPS = ['Tickets', 'Thông tin của bạn', 'Payment']
 const DECLINE_CARD = '4000000000000002'
 
 function luhn(num: string) {
@@ -39,15 +39,15 @@ type CardErrors = Partial<Record<'card' | 'exp' | 'cvc' | 'cardName', string>>
 function validateCard(card: string, exp: string, cvc: string, cardName: string): CardErrors {
   const e: CardErrors = {}
   const digits = card.replace(/\D/g, '')
-  if (!luhn(digits)) e.card = 'Enter a valid card number.'
+  if (!luhn(digits)) e.card = 'Nhập số thẻ hợp lệ.'
   const m = /^(\d{2})\s*\/\s*(\d{2})$/.exec(exp)
-  if (!m || Number(m[1]) < 1 || Number(m[1]) > 12) e.exp = 'Use MM / YY.'
+  if (!m || Number(m[1]) < 1 || Number(m[1]) > 12) e.exp = 'Dùng định dạng MM/YY.'
   else {
     const end = new Date(2000 + Number(m[2]), Number(m[1]), 1)
-    if (end <= new Date()) e.exp = 'This card has expired.'
+    if (end <= new Date()) e.exp = 'Thẻ đã hết hạn.'
   }
   if (!/^\d{3,4}$/.test(cvc)) e.cvc = '3 or 4 digits.'
-  if (cardName.trim().length < 2) e.cardName = 'Enter the name on the card.'
+  if (cardName.trim().length < 2) e.cardName = 'Nhập tên trên thẻ.'
   return e
 }
 
@@ -93,7 +93,7 @@ export function Checkout() {
   const price = useMemo(() => priceOrder(tierId, qty, promo?.code), [tierId, qty, promo])
 
   const applyPromo = async () => {
-    if (!promoInput.trim()) return setPromoError('Enter a code first.')
+    if (!promoInput.trim()) return setPromoError('Nhập mã trước.')
     setPromoState('loading')
     setPromoError('')
     const res = await postJson<{ code: string; label: string }>('/api/promo', { code: promoInput })
@@ -112,8 +112,8 @@ export function Checkout() {
     }
     if (step === 1) {
       const e: FieldErrors = {}
-      if (name.trim().length < 2) e.name = 'Enter the ticket holder’s full name.'
-      if (!EMAIL_RE.test(email.trim())) e.email = 'Enter a valid email address.'
+      if (name.trim().length < 2) e.name = 'Nhập họ tên người dùng vé.'
+      if (!EMAIL_RE.test(email.trim())) e.email = 'Nhập email hợp lệ.'
       setErrors(e)
       if (Object.keys(e).length) return
       return setStep(2)
@@ -133,8 +133,8 @@ export function Checkout() {
     await new Promise((r) => setTimeout(r, 700))
     if (digits === DECLINE_CARD) {
       setSubmitting(false)
-      setErrors({ card: 'Card declined (demo decline number).' })
-      return setFormError('Your card was declined. Try 4242 4242 4242 4242.')
+      setErrors({ card: 'Thẻ bị từ chối (số thử từ chối).' })
+      return setFormError('Thẻ bị từ chối. Thử số 4242 4242 4242 4242.')
     }
     const res = await postJson<{ ref: string; total: number; discount: number; fees: number }>('/api/orders', {
       tier: tierId,
@@ -190,7 +190,7 @@ export function Checkout() {
             {step === 0 && (
               <div className="mt-6 grid gap-6">
                 <fieldset>
-                  <legend className="mb-3 text-sm font-semibold">Ticket type</legend>
+                  <legend className="mb-3 text-sm font-semibold">Loại vé</legend>
                   <div className="grid gap-3 sm:grid-cols-2">
                     {TIERS.map((t) => (
                       <label
@@ -212,7 +212,7 @@ export function Checkout() {
                 </fieldset>
                 <div className="flex flex-wrap items-center justify-between gap-4">
                   <div>
-                    <p className="text-sm font-semibold">How many?</p>
+                    <p className="text-sm font-semibold">Bao nhiêu vé?</p>
                     <p className="text-sm text-muted">{tier.min ? `At least ${tier.min} for the team rate.` : `Up to ${MAX_QTY} per order.`}</p>
                   </div>
                   <Quantity label="Number of tickets" value={qty} onChange={setQty} min={tier.min ?? 1} max={Math.min(MAX_QTY, tier.left)} />
@@ -320,13 +320,13 @@ export function Checkout() {
                 <span />
               )}
               <Button type="submit" size="lg" chevrons={!submitting} loading={submitting} icon={step === 2 ? <CreditCard className="size-4" /> : undefined}>
-                {step < 2 ? 'Continue' : submitting ? 'Processing…' : `Pay ${money(price.total)}`}
+                {step < 2 ? 'Continue' : submitting ? 'Đang xử lý…' : `Pay ${money(price.total)}`}
               </Button>
             </div>
           </div>
 
           <aside aria-label="Order summary" className="on-dark rounded-[var(--radius-lg)] bg-forest p-6 text-paper lg:sticky lg:top-28">
-            <h2 className="display text-[2rem] text-lime">Your order</h2>
+            <h2 className="display text-[2rem] text-lime">Đơn của bạn</h2>
             <p className="mt-1 font-mono text-xs text-on-dark-muted">
               {SITE.edition} · {SITE.dates}
             </p>
@@ -344,7 +344,7 @@ export function Checkout() {
                     <button
                       type="button"
                       onClick={() => setPromo(null)}
-                      aria-label={`Remove code ${promo.code}`}
+                      aria-label={`Bỏ code ${promo.code}`}
                       className="grid size-10 place-items-center rounded-full hover:bg-paper/10"
                     >
                       <X aria-hidden className="size-4" />
@@ -365,7 +365,7 @@ export function Checkout() {
             {!promo && (
               <div className="mt-5">
                 <label htmlFor="promo" className="flex items-center gap-2 text-sm font-semibold">
-                  <TagIcon aria-hidden className="size-4" /> Promo code
+                  <TagIcon aria-hidden className="size-4" /> Mã giảm giá
                 </label>
                 <div className="mt-2 flex gap-2">
                   <input
@@ -395,8 +395,8 @@ export function Checkout() {
               </div>
             )}
             <div className="mt-5 flex flex-wrap gap-2">
-              <Tag tone="lime">Refundable to 1 May</Tag>
-              <Tag tone="pink">Free name changes</Tag>
+              <Tag tone="lime">Hoàn tiền tới 30/11</Tag>
+              <Tag tone="pink">Đổi tên miễn phí</Tag>
             </div>
           </aside>
         </form>

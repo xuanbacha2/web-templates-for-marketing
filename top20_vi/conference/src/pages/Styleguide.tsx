@@ -13,7 +13,7 @@ import { PageHeader } from '../components/PageHeader'
 import { Quantity } from '../components/Quantity'
 import { SaveButton } from '../components/SaveButton'
 import { ScallopBadge } from '../components/ScallopBadge'
-import { FilterChip, Segmented } from '../components/Segmented'
+import { LọcChip, Segmented } from '../components/Segmented'
 import { SessionCard } from '../components/SessionCard'
 import { SpeakerCard } from '../components/SpeakerCard'
 import { Stepper } from '../components/Stepper'
@@ -292,7 +292,7 @@ export function Styleguide() {
             <Input label="Hover" placeholder="you@company.com" force="hover" />
             <Input label="Focus" placeholder="you@company.com" force="focus" />
             <Input label="With hint" optional hint="Printed on your badge." />
-            <Input label="Error" defaultValue="ada@" error="Enter a valid email address." />
+            <Input label="Error" defaultValue="ada@" error="Nhập email hợp lệ." />
             <Input label="Disabled" defaultValue="Locked" disabled />
             <Select
               label="Select"
@@ -302,10 +302,10 @@ export function Styleguide() {
                 { value: 'b', label: 'Stage' },
               ]}
             />
-            <Select label="Select error" placeholder="Choose one" options={[{ value: 'a', label: 'Headline' }]} error="Pick a package." />
+            <Select label="Select error" placeholder="Choose one" options={[{ value: 'a', label: 'Headline' }]} error="Chọn gói tài trợ." />
             <Textarea label="Textarea" optional placeholder="Anything else?" />
             <div className="grid content-start gap-4">
-              <SearchInput label="Search" icon={<Search className="size-4" />} placeholder="Search talks, speakers, rooms" />
+              <SearchInput label="Tìm" icon={<Search className="size-4" />} placeholder="Tìm talks, speakers, rooms" />
               <Quantity label="Quantity" value={qty} onChange={setQty} min={1} max={5} />
             </div>
           </div>
@@ -325,21 +325,21 @@ export function Styleguide() {
             ))}
           </Row>
           <Row label="filter chip">
-            <FilterChip pressed={chip} onClick={() => setChip(!chip)}>
+            <LọcChip pressed={chip} onClick={() => setChip(!chip)}>
               Toggle me
-            </FilterChip>
-            <FilterChip pressed={false} onClick={() => {}}>
+            </LọcChip>
+            <LọcChip pressed={false} onClick={() => {}}>
               Off
-            </FilterChip>
-            <FilterChip pressed={false} force="hover" onClick={() => {}}>
+            </LọcChip>
+            <LọcChip pressed={false} force="hover" onClick={() => {}}>
               Hover
-            </FilterChip>
-            <FilterChip pressed={false} force="focus" onClick={() => {}}>
+            </LọcChip>
+            <LọcChip pressed={false} force="focus" onClick={() => {}}>
               Focus
-            </FilterChip>
-            <FilterChip pressed onClick={() => {}}>
+            </LọcChip>
+            <LọcChip pressed onClick={() => {}}>
               <Bookmark aria-hidden className="size-4" /> On
-            </FilterChip>
+            </LọcChip>
           </Row>
         </Section>
 
@@ -370,7 +370,7 @@ export function Styleguide() {
             </span>
           </Row>
           <Row label="stepper">
-            <Stepper steps={['Tickets', 'Your details', 'Payment']} current={1} onSelect={() => toast('Step selected')} />
+            <Stepper steps={['Tickets', 'Thông tin của bạn', 'Payment']} current={1} onSelect={() => toast('Step selected')} />
           </Row>
           <Row label="accordion">
             <div className="w-full max-w-2xl">
@@ -416,7 +416,7 @@ export function Styleguide() {
 
         <Section id="feedback" title="Feedback">
           <Row label="toast">
-            <Button variant="lime" onClick={() => toast('Added to My schedule')}>
+            <Button variant="lime" onClick={() => toast('Added to Lịch của tôi')}>
               Show toast
             </Button>
           </Row>
@@ -439,7 +439,7 @@ export function Styleguide() {
           </Row>
           <Row label="error">
             <p role="alert" className="rounded-[var(--radius-sm)] border-2 border-danger bg-[#fff0f2] p-3 text-sm font-medium text-danger">
-              Your card was declined. Try 4242 4242 4242 4242.
+              Thẻ bị từ chối. Thử số 4242 4242 4242 4242.
             </p>
           </Row>
           <div className="mt-4">

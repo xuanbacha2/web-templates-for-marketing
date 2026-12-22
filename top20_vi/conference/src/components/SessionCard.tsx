@@ -1,7 +1,7 @@
 import { AlertTriangle, Coffee, MapPin, PartyPopper } from 'lucide-react'
 import { Link } from 'react-router'
 
-import type { Session } from '../content'
+import type { Phiên } from '../content'
 import { cx } from '../lib/cx'
 import { speakerBySlug, time12 } from '../lib/format'
 import { SaveButton } from './SaveButton'
@@ -45,7 +45,7 @@ export function SessionCard({ session, clash, force }: { session: Session; clash
           {session.track && <TrackTag track={session.track} />}
           {clash && (
             <Tag tone="paper" className="text-tangerine-ink ring-tangerine">
-              <AlertTriangle aria-hidden className="size-3" /> Clashes
+              <AlertTriangle aria-hidden className="size-3" /> Trùng giờ
             </Tag>
           )}
         </div>
