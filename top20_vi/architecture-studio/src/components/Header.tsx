@@ -60,13 +60,13 @@ export function Header() {
           </nav>
           <div className="flex items-center gap-2">
             <ButtonLink to="/contact" size="sm" iconRight={<ButtonArrow />} className="max-[359px]:hidden">
-              Start a project
+              Bắt đầu dự án
             </ButtonLink>
             <MenuButton open={open} onClick={() => setOpen(true)} className="lg:hidden" />
           </div>
         </div>
       </header>
-      <MenuOverlay open={open} onClose={() => setOpen(false)} />
+      <MenuOverlay open={open} onĐóng={() => setOpen(false)} />
     </>
   )
 }

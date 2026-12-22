@@ -17,7 +17,7 @@ export function Footer() {
           <NewsletterForm className="mt-6" />
         </div>
         <nav aria-label="Footer">
-          <h2 className="label-track text-night-muted">Pages</h2>
+          <h2 className="label-track text-night-muted">Trang</h2>
           <ul className="mt-5 grid grid-cols-2 gap-x-6">
             {NAV.map((n) => (
               <li key={n.to}>
@@ -27,9 +27,6 @@ export function Footer() {
               </li>
             ))}
             <li>
-              <Link to="/styleguide" className="link-underline inline-flex min-h-10 min-w-10 items-center text-[15px]">
-                Style guide
-              </Link>
             </li>
           </ul>
         </nav>

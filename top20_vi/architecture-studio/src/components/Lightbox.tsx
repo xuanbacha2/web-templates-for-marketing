@@ -8,16 +8,16 @@ import { IconButton } from './Button'
 import { useFocusTrap } from './Modal'
 
 /** Full-screen image viewer. Arrow keys step, Escape closes, focus returns to the opener. */
-export function Lightbox({ photos, index, onIndex, onClose, title }: { photos: PhotoKey[]; index: number | null; onIndex: (i: number) => void; onClose: () => void; title: string }) {
+export function Lightbox({ photos, index, onIndex, onĐóng, title }: { photos: PhotoKey[]; index: number | null; onIndex: (i: number) => void; onĐóng: () => void; title: string }) {
   return createPortal(
-    <AnimatePresence>{index !== null && <Panel {...{ photos, index, onIndex, onClose, title }} />}</AnimatePresence>,
+    <AnimatePresence>{index !== null && <Panel {...{ photos, index, onIndex, onĐóng, title }} />}</AnimatePresence>,
     document.body,
   )
 }
 
-function Panel({ photos, index, onIndex, onClose, title }: { photos: PhotoKey[]; index: number; onIndex: (i: number) => void; onClose: () => void; title: string }) {
+function Panel({ photos, index, onIndex, onĐóng, title }: { photos: PhotoKey[]; index: number; onIndex: (i: number) => void; onĐóng: () => void; title: string }) {
   const ref = useRef<HTMLDivElement>(null)
-  useFocusTrap(true, ref, onClose)
+  useFocusTrap(true, ref, onĐóng)
   const step = (d: number) => onIndex((index + d + photos.length) % photos.length)
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -43,7 +43,7 @@ function Panel({ photos, index, onIndex, onClose, title }: { photos: PhotoKey[];
         <p className="text-sm text-night-muted tabular-nums">
           {index + 1} / {photos.length}
         </p>
-        <IconButton tone="glass" aria-label="Close" onClick={onClose} data-autofocus>
+        <IconButton tone="glass" aria-label="Đóng" onClick={onĐóng} data-autofocus>
           <X className="size-5" />
         </IconButton>
       </div>

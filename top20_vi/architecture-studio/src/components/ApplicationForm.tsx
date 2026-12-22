@@ -23,7 +23,7 @@ export function ApplicationForm({ role, onDone }: { role: string; onDone?: () =>
     const found = validateApplication(v)
     setErrors(found)
     if (Object.keys(found).length) {
-      setFormError('Please check the highlighted fields.')
+      setFormError('Vui lòng kiểm tra các ô được đánh dấu.')
       return
     }
     setFormError(undefined)
@@ -46,7 +46,7 @@ export function ApplicationForm({ role, onDone }: { role: string; onDone?: () =>
           Thank you, {v.name.split(' ')[0]}. Your application is in. Your reference is <strong className="font-semibold">{reference}</strong>; we reply within two weeks.
         </p>
         <Button variant="outline" onClick={onDone}>
-          Close
+          Đóng
         </Button>
       </div>
     )
@@ -84,7 +84,7 @@ export function ApplicationForm({ role, onDone }: { role: string; onDone?: () =>
         {(a) => <Textarea {...a} value={v.note} onChange={set('note')} rows={4} />}
       </Field>
       <Button type="submit" loading={loading} className="self-start" size="lg">
-        Send application
+        Gửi hồ sơ
       </Button>
     </form>
   )

@@ -30,8 +30,8 @@ export function ProjectPlate({ project, force, className, interactive = true }: 
       </p>
       <div className="mt-auto">
         {interactive ? (
-          <BracketLink to={`/work/${project.slug}`} force={force} aria-label={`View project: ${project.name}`} className="text-[13px]">
-            View project
+          <BracketLink to={`/work/${project.slug}`} force={force} aria-label={`Xem công trình: ${project.name}`} className="text-[13px]">
+            Xem công trình
           </BracketLink>
         ) : null}
       </div>

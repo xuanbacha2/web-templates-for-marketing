@@ -23,7 +23,7 @@ export function Journal() {
       <section aria-label="Articles" className="container-page py-12">
         <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by category">
           <Chip active={!cat} count={POSTS.length} onClick={() => pick(null)}>
-            All
+            Tất cả
           </Chip>
           {CATEGORIES.map((c) => (
             <Chip key={c} active={cat === c} count={POSTS.filter((p) => p.category === c).length} onClick={() => pick(cat === c ? null : c)}>
@@ -32,7 +32,7 @@ export function Journal() {
           ))}
         </div>
         {!lead ? (
-          <EmptyState className="mt-10" title="No articles yet" body="Nothing in this category yet." action={<Button variant="outline" onClick={() => pick(null)}>Show all articles</Button>} />
+          <EmptyState className="mt-10" title="No articles yet" body="Nothing in this category yet." action={<Button variant="outline" onClick={() => pick(null)}>Xem tất cả bài</Button>} />
         ) : (
           <>
             <PostCard post={lead} size="lg" className="mt-10" />

@@ -44,7 +44,7 @@ export function Studio() {
       </section>
 
       <section aria-labelledby="team" className="container-page py-16">
-        <SectionHeading id="team" eyebrow="People" title="The team" action={<BracketLink to="/careers">Join us</BracketLink>} />
+        <SectionHeading id="team" eyebrow="People" title="The team" action={<BracketLink to="/careers">Gia nhập văn phòng</BracketLink>} />
         <ul className="mt-12 grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-3 lg:grid-cols-6">
           {TEAM.map((t) => (
               <li key={t.name}>
@@ -62,9 +62,9 @@ export function Studio() {
         <div className="container-page grid gap-12 py-20 lg:grid-cols-[1fr_2fr]">
           <div>
             <BracketLabel tone="light" as="h2">
-              <span id="awards">Recognition</span>
+              <span id="awards">Ghi nhận</span>
             </BracketLabel>
-            <p className="mt-8 max-w-sm text-[15px] text-night-muted">Awards are not why we build, but we are grateful to the juries and to the clients who made the work possible.</p>
+            <p className="mt-8 max-w-sm text-[15px] text-night-muted">Giải thưởng không phải lý do chúng tôi làm nghề, nhưng chúng tôi biết ơn ban giám khảo và các khách hàng đã cùng làm nên công trình.</p>
           </div>
           <ul className="border-t border-night-line">
             {AWARDS.map((a) => (

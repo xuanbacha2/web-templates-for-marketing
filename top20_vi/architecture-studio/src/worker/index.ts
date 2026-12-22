@@ -23,7 +23,7 @@ async function readBody(req: Request): Promise<Record<string, unknown> | null> {
   }
 }
 
-const invalid = (fieldErrors: FieldErrors) => Response.json({ error: 'Please check the highlighted fields.', fieldErrors }, { status: 422 })
+const invalid = (fieldErrors: FieldErrors) => Response.json({ error: 'Vui lòng kiểm tra các ô được đánh dấu.', fieldErrors }, { status: 422 })
 const badJson = () => Response.json({ error: 'Send a JSON object.' }, { status: 400 })
 
 app.get('/api/health', (c) => c.json({ ok: true }))

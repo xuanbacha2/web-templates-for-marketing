@@ -21,7 +21,7 @@ export function ProjectCard({ project, size = 'md', force, className }: { projec
           imgClassName="transition-transform duration-[900ms] ease-[var(--ease-out-soft)] group-hover/card:scale-[1.04] group-data-[force=hover]/card:scale-[1.04]"
         />
         <div className="absolute top-3 left-3 flex gap-2">
-          <Tag tone={project.status === 'Completed' ? 'ink' : 'signal'} size="sm">
+          <Tag tone={project.status === 'Hoàn thành' ? 'ink' : 'signal'} size="sm">
             {project.status}
           </Tag>
         </div>

@@ -148,7 +148,7 @@ export function Styleguide() {
   const [lightbox, setLightbox] = useState<number | null>(null)
   const [seg, setSeg] = useState<'grid' | 'list'>('grid')
   const [step, setStep] = useState(1)
-  const [choice, setChoice] = useState('New house')
+  const [choice, setChoice] = useState('Nhà mới')
   const [chip, setChip] = useState(true)
   const [replay, setReplay] = useState(0)
   const p = PROJECTS[0]
@@ -376,7 +376,7 @@ export function Styleguide() {
                 </Cell>
               ))}
               <Cell label="Bracket button disabled">
-                <BracketButton disabled>View project</BracketButton>
+                <BracketButton disabled>Xem công trình</BracketButton>
               </Cell>
               <Cell label="Bracket label (static)">
                 <BracketLabel>Our approach</BracketLabel>
@@ -453,7 +453,7 @@ export function Styleguide() {
           <Block id="forms" title="Form fields">
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               <Field label="Default" hint="Hint text">
-                {(a) => <Input {...a} placeholder="Kamakura, Japan" />}
+                {(a) => <Input {...a} placeholder="Thảo Điền, TP.HCM" />}
               </Field>
               <Field label="Hover">
                 {(a) => <Input {...a} force="hover" defaultValue="Kamakura" />}
@@ -470,7 +470,7 @@ export function Styleguide() {
               <Field label="Select" optional>
                 {(a) => (
                   <Select {...a} defaultValue="">
-                    <option value="">Choose a range</option>
+                    <option value="">Chọn khoảng</option>
                     <option>Under ¥50m</option>
                   </Select>
                 )}
@@ -483,12 +483,12 @@ export function Styleguide() {
               </Field>
             </div>
             <div className="mt-8 grid gap-6 lg:grid-cols-2">
-              <ChoiceGroup name="sg-choice" label="Choice tiles" options={['New house', 'Interior', 'Hospitality', 'Workplace']} value={choice} onChange={setChoice} />
+              <ChoiceGroup name="sg-choice" label="Choice tiles" options={['Nhà mới', 'Interior', 'Hospitality', 'Workplace']} value={choice} onChange={setChoice} />
               <ChoiceGroup name="sg-choice-err" label="Choice tiles, error" options={['I have a site', 'Just exploring']} value="" onChange={() => {}} error="Choose where you are with the site." />
             </div>
             <div className="mt-8 grid gap-3 md:grid-cols-2">
               <FormMessage tone="error">Please check the highlighted fields.</FormMessage>
-              <FormMessage tone="success">Brief received. Your reference is PL-7K2Q9A.</FormMessage>
+              <FormMessage tone="success">Đã nhận đề bài. Your reference is PL-7K2Q9A.</FormMessage>
             </div>
             <div className="on-dark mt-8 max-w-md rounded-[var(--radius-lg)] bg-night p-6">
               <NewsletterForm />
@@ -512,7 +512,7 @@ export function Styleguide() {
               <Stepper steps={['Project', 'Scope', 'You', 'Review']} current={step} onSelect={setStep} />
               <div className="mt-4 flex gap-2">
                 <Button size="sm" variant="outline" onClick={() => setStep((s) => Math.max(0, s - 1))}>
-                  Back
+                  Quay lại
                 </Button>
                 <Button size="sm" onClick={() => setStep((s) => Math.min(3, s + 1))}>
                   Next step
@@ -617,7 +617,7 @@ export function Styleguide() {
                 Show toast
               </Button>
             </div>
-            <Modal open={modal} onClose={() => setModal(false)} title="A dialog" description="Focus is trapped here; Escape closes and focus returns to the button.">
+            <Modal open={modal} onĐóng={() => setModal(false)} title="A dialog" description="Focus is trapped here; Escape closes and focus returns to the button.">
               <div className="flex flex-col gap-5">
                 <Field label="Your name">{(a) => <Input {...a} data-autofocus />}</Field>
                 <div className="flex gap-3">
@@ -628,7 +628,7 @@ export function Styleguide() {
                 </div>
               </div>
             </Modal>
-            <Lightbox photos={p.gallery} index={lightbox} onIndex={setLightbox} onClose={() => setLightbox(null)} title={p.name} />
+            <Lightbox photos={p.gallery} index={lightbox} onIndex={setLightbox} onĐóng={() => setLightbox(null)} title={p.name} />
           </Block>
 
           <Block id="lists" title="Lists and empty">
@@ -638,11 +638,11 @@ export function Styleguide() {
                 <ProjectRow key={q.slug} project={q} />
               ))}
             </ul>
-            <EmptyState className="mt-10" title="Nothing saved yet" body="Use the bookmark on any project to keep it here." action={<Button variant="outline">Show all projects</Button>} />
+            <EmptyState className="mt-10" title="Nothing saved yet" body="Use the bookmark on any project to keep it here." action={<Button variant="outline">Xem tất cả công trình</Button>} />
           </Block>
 
           <Block id="bands" title="Bands and headers">
-            <SectionHeading title="Section heading" eyebrow="Eyebrow" action={<BracketLink to="/work">All projects</BracketLink>} />
+            <SectionHeading title="Section heading" eyebrow="Eyebrow" action={<BracketLink to="/work">Tất cả công trình</BracketLink>} />
           </Block>
         </div>
       </div>

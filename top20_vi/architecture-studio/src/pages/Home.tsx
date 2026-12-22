@@ -166,7 +166,7 @@ function Showcase() {
           items={[
             { label: 'Project', value: p.name },
             { label: 'Location', value: `${p.city}, ${p.country}` },
-            { label: 'Floor area', value: `${formatNumber(p.area)} m²` },
+            { label: 'Diện tích sàn', value: `${formatNumber(p.area)} m²` },
             { label: 'Typology', value: p.typology },
           ]}
         />
@@ -210,7 +210,7 @@ function Showcase() {
           <p className="text-[14px] leading-relaxed text-white/85">{p.body[0]}</p>
           <div className="flex items-center gap-4">
             <BracketLink to={`/work/${p.slug}`} tone="light" className="text-[13px]">
-              View full project
+              Xem toàn bộ dự án
             </BracketLink>
           </div>
           <div className="flex gap-2">
@@ -269,7 +269,7 @@ function Approach() {
               {a.lead} <span className="text-ash">{a.rest}</span>
             </p>
           </Reveal>
-          <ul className="mt-8 flex flex-wrap gap-2" aria-label="Principles">
+          <ul className="mt-8 flex flex-wrap gap-2" aria-label="Nguyên tắc">
             {a.tags.map((t) => (
               <li key={t.label}>
                 <Tag tone={t.tone}>{t.label}</Tag>

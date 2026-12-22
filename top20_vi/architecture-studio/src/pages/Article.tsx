@@ -15,16 +15,16 @@ import { NotFound } from './NotFound'
 export function Article() {
   const { slug } = useParams()
   const post = POSTS.find((p) => p.slug === slug)
-  useDocumentTitle(post?.title ?? 'Page not found')
+  useDocumentTitle(post?.title ?? 'Không tìm thấy trang')
   const toast = useToast()
   if (!post) return <NotFound />
   const related = POSTS.filter((p) => p.slug !== post.slug).slice(0, 3)
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(window.location.href)
-      toast('Link copied')
+      toast('Đã chép link')
     } catch {
-      toast('Copy the address from your browser bar')
+      toast('Chép địa chỉ trên thanh trình duyệt')
     }
   }
   return (
@@ -47,9 +47,9 @@ export function Article() {
       </div>
       <div className="container-page grid gap-10 py-16 lg:grid-cols-[1fr_2fr]">
         <aside className="flex flex-col items-start gap-4">
-          <BracketLabel>Plinth journal</BracketLabel>
+          <BracketLabel>Góc nghề Mộc Lan</BracketLabel>
           <Button variant="outline" size="sm" icon={<Link2 className="size-4" aria-hidden />} onClick={copy}>
-            Copy link
+            Chép link
           </Button>
         </aside>
         <div className="max-w-2xl">
@@ -64,7 +64,7 @@ export function Article() {
       <section aria-labelledby="more" className="border-t border-line">
         <div className="container-page py-16">
           <h2 id="more" className="font-display text-[clamp(2rem,1.5rem+1.5vw,3rem)]">
-            More from the journal
+            Đọc thêm trong góc nghề
           </h2>
           <div className="mt-10 grid gap-x-6 gap-y-12 md:grid-cols-3">
             {related.map((p) => (

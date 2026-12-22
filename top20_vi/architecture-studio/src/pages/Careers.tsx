@@ -14,15 +14,15 @@ import { ROLES, SITE } from '../content'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 const PERKS = [
-  ['Four-day Fridays', 'Every other Friday is for study, models and site visits.'],
-  ['Travel budget', 'One study trip a year to see buildings we admire.'],
-  ['Small teams', 'Three or four people per project, from sketch to site.'],
-  ['Two cities', 'Spend a season in the other studio if you want to.'],
+  ['Thứ sáu làm việc bốn ngày', 'Thứ sáu cách tuần dành cho học, làm mô hình và đi công trình.'],
+  ['Ngân sách đi học', 'Mỗi năm một chuyến đi xem công trình mình ngưỡng mộ.'],
+  ['Nhóm nhỏ', 'Ba bốn người mỗi dự án, từ nét vẽ đầu tới công trình.'],
+  ['Hai thành phố', 'Muốn thì qua một mùa ở văn phòng còn lại.'],
 ] as const
 
 export function Careers() {
   useDocumentTitle('Careers')
-  const [city, setCity] = useState<'all' | 'Tokyo' | 'Lisbon'>('all')
+  const [city, setCity] = useState<'all' | 'TP.HCM' | 'Đà Lạt'>('all')
   const [applying, setApplying] = useState<string | null>(null)
   const roles = ROLES.filter((r) => city === 'all' || r.city === city)
   const role = ROLES.find((r) => r.slug === applying)
@@ -30,14 +30,14 @@ export function Careers() {
     <>
       <PageHeader
         eyebrow="Careers"
-        title={['Build with us', 'in Tokyo and Lisbon']}
+        title={['Làm cùng chúng tôi', 'ở TP.HCM và Đà Lạt']}
         intro="We are 24 architects, designers and model-makers. We hire slowly, train carefully and keep teams small enough that everyone draws."
       />
       <section aria-labelledby="perks" className="container-page grid gap-6 py-14 lg:grid-cols-[1.2fr_1fr]">
         <Photo photo="workshop" grade className="aspect-[4/3] rounded-[var(--radius-lg)] lg:aspect-auto" />
         <div>
           <BracketLabel as="h2">
-            <span id="perks">Working here</span>
+            <span id="perks">Làm việc ở đây</span>
           </BracketLabel>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2">
             {PERKS.map(([t, b]) => (
@@ -52,7 +52,7 @@ export function Careers() {
       <section aria-labelledby="roles" className="container-page py-14">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <h2 id="roles" className="font-display text-[clamp(2.25rem,1.4rem+3vw,4.25rem)]">
-            Open roles
+            Vị trí đang tuyển
           </h2>
           <Segmented
             label="Filter by studio"
@@ -60,8 +60,8 @@ export function Careers() {
             onChange={setCity}
             options={[
               { value: 'all', label: `All (${ROLES.length})` },
-              { value: 'Tokyo', label: 'Tokyo' },
-              { value: 'Lisbon', label: 'Lisbon' },
+              { value: 'TP.HCM', label: 'TP.HCM' },
+              { value: 'Đà Lạt', label: 'Đà Lạt' },
             ]}
           />
         </div>
@@ -75,7 +75,7 @@ export function Careers() {
               title: r.title,
               meta: (
                 <span className="flex items-center gap-2">
-                  <Tag size="sm" tone={r.type === 'Internship' ? 'signal' : 'outline'}>
+                  <Tag size="sm" tone={r.type === 'Thực tập' ? 'signal' : 'outline'}>
                     {r.type}
                   </Tag>
                   {r.city}
@@ -89,7 +89,7 @@ export function Careers() {
                       {r.team} team, {r.city} studio. <span className="sm:hidden">{r.type}.</span>
                     </p>
                     <Button className="mt-6" onClick={() => setApplying(r.slug)}>
-                      Apply for this role
+                      Ứng tuyển vị trí này
                     </Button>
                   </div>
                   <div>
@@ -114,7 +114,7 @@ export function Careers() {
           />
         )}
       </section>
-      <Modal open={!!role} onClose={() => setApplying(null)} title="Apply" description={role ? `${role.title}, ${role.city}` : undefined}>
+      <Modal open={!!role} onĐóng={() => setApplying(null)} title="Apply" description={role ? `${role.title}, ${role.city}` : undefined}>
         {role && <ApplicationForm role={role.slug} onDone={() => setApplying(null)} />}
       </Modal>
     </>

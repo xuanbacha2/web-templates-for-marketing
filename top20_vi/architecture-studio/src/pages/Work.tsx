@@ -14,7 +14,7 @@ import { PROJECTS, TYPOLOGIES, type Typology } from '../content'
 import { useSaved } from '../lib/saved'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
-const SORTS = { newest: 'Newest first', oldest: 'Oldest first', largest: 'Largest first' } as const
+const SORTS = { newest: 'Mới nhất trước', oldest: 'Cũ nhất trước', largest: 'Lớn nhất trước' } as const
 type Sort = keyof typeof SORTS
 
 export function Work() {
@@ -48,14 +48,14 @@ export function Work() {
     <>
       <PageHeader
         eyebrow="Work"
-        title={['Selected work', 'since 2012']}
+        title={['Công trình tiêu biểu', 'since 2012']}
         intro="Houses, pavilions, hotels and workplaces in five countries. Filter by typology, switch to the index, and save the projects you want to come back to."
       />
       <section aria-label="Projects" className="container-page py-10 md:py-14">
         <div className="flex flex-col gap-6 border-b border-line pb-8 lg:flex-row lg:items-end lg:justify-between">
           <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by typology">
             <Chip active={!type && !onlySaved} count={PROJECTS.length} onClick={() => setParams({}, { replace: true, preventScrollReset: true })}>
-              All
+              Tất cả
             </Chip>
             {TYPOLOGIES.map((t) => (
               <Chip key={t} active={type === t} count={count(t)} onClick={() => set('type', type === t ? null : t)}>
@@ -63,7 +63,7 @@ export function Work() {
               </Chip>
             ))}
             <Chip active={onlySaved} count={saved.length} onClick={() => set('saved', onlySaved ? null : '1')}>
-              Saved
+              Đã lưu
             </Chip>
           </div>
           <div className="flex flex-wrap items-end gap-3">
@@ -97,11 +97,11 @@ export function Work() {
         {list.length === 0 ? (
           <EmptyState
             className="mt-8"
-            title={onlySaved ? 'Nothing saved yet' : 'No projects here yet'}
-            body={onlySaved ? 'Use the bookmark on any project to keep it here. Saved projects stay in this browser.' : 'Try another typology.'}
+            title={onlySaved ? 'Chưa lưu gì' : 'Chưa có công trình ở đây'}
+            body={onlySaved ? 'Bấm dấu trang ở công trình bất kỳ để giữ lại đây. Công trình đã lưu nằm trong trình duyệt này.' : 'Thử loại hình khác.'}
             action={
               <Button variant="outline" onClick={() => setParams({}, { replace: true, preventScrollReset: true })}>
-                Show all projects
+                Xem tất cả công trình
               </Button>
             }
           />
@@ -123,7 +123,7 @@ export function Work() {
         {onlySaved && saved.length > 0 && (
           <div className="mt-10">
             <Button variant="ghost" size="sm" onClick={clear}>
-              Clear saved projects
+              Xoá công trình đã lưu
             </Button>
           </div>
         )}

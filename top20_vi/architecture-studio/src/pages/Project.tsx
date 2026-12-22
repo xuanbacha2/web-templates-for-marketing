@@ -22,7 +22,7 @@ export function ProjectPage() {
   const { slug } = useParams()
   const i = PROJECTS.findIndex((p) => p.slug === slug)
   const p = PROJECTS[i]
-  useDocumentTitle(p?.name ?? 'Page not found')
+  useDocumentTitle(p?.name ?? 'Không tìm thấy trang')
   const [shown, setShown] = useState<number | null>(null)
   if (!p) return <NotFound />
   const prev = PROJECTS[(i - 1 + PROJECTS.length) % PROJECTS.length]
@@ -35,7 +35,7 @@ export function ProjectPage() {
             items={[
               { label: 'Project', value: p.name },
               { label: 'Location', value: `${p.city}, ${p.country}` },
-              { label: 'Floor area', value: `${formatNumber(p.area)} m²` },
+              { label: 'Diện tích sàn', value: `${formatNumber(p.area)} m²` },
               { label: 'Year', value: `${p.year}` },
             ]}
           />
@@ -44,7 +44,7 @@ export function ProjectPage() {
           <div>
             <div className="flex items-center gap-3">
               <Link to="/work" className="link-underline inline-flex min-h-10 items-center gap-2 text-sm text-night-muted hover:text-white">
-                <ArrowLeft className="size-4" aria-hidden /> All work
+                <ArrowLeft className="size-4" aria-hidden /> Tất cả công trình
               </Link>
             </div>
             <h1 className="mt-6 font-display text-[clamp(3.5rem,1rem+8vw,10rem)] leading-[0.84] tracking-[-0.06em]">
@@ -89,7 +89,7 @@ export function ProjectPage() {
       <section aria-labelledby="overview" className="container-page grid gap-12 py-20 lg:grid-cols-[1fr_2fr] lg:gap-20">
         <div>
           <BracketLabel as="h2">
-            <span id="overview">Overview</span>
+            <span id="overview">Tổng quan</span>
           </BracketLabel>
           <dl className="mt-10 grid grid-cols-2 gap-6 text-sm lg:grid-cols-1">
             {[
@@ -128,7 +128,7 @@ export function ProjectPage() {
 
       <section aria-labelledby="principles" className="container-page py-20">
         <BracketLabel as="h2">
-          <span id="principles">Principles</span>
+          <span id="principles">Nguyên tắc</span>
         </BracketLabel>
         <ol className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {p.principles.map(([k, v], n) => (
@@ -145,7 +145,7 @@ export function ProjectPage() {
 
       <section aria-labelledby="gallery" className="container-page pb-20">
         <h2 id="gallery" className="sr-only">
-          Gallery
+          Thư viện ảnh
         </h2>
         <ul className="grid gap-4 md:grid-cols-2">
           {p.gallery.map((g, n) => (
@@ -157,8 +157,8 @@ export function ProjectPage() {
           ))}
         </ul>
         <div className="mt-14 flex flex-wrap items-center justify-between gap-6 rounded-[var(--radius-lg)] bg-signal p-8 md:p-10">
-          <p className="font-display text-[clamp(1.75rem,1.2rem+1.6vw,2.75rem)]">Planning something similar?</p>
-          <ButtonLink to={`/contact?typology=${encodeURIComponent(p.typology === 'Residential' ? 'New house' : p.typology === 'Interiors' ? 'Interior' : p.typology === 'Cultural' ? 'Cultural or public' : p.typology)}`} size="lg" iconRight={<ButtonArrow />}>
+          <p className="font-display text-[clamp(1.75rem,1.2rem+1.6vw,2.75rem)]">Bạn cũng đang tính làm tương tự?</p>
+          <ButtonLink to={`/contact?typology=${encodeURIComponent(p.typology === 'Nhà ở' ? 'Nhà mới' : p.typology === 'Nội thất' ? 'Interior' : p.typology === 'Cultural' ? 'Công cộng' : p.typology)}`} size="lg" iconRight={<ButtonArrow />}>
             {HOME.cta.button}
           </ButtonLink>
         </div>
@@ -166,8 +166,8 @@ export function ProjectPage() {
 
       <nav aria-label="More projects" className="grid border-t border-line md:grid-cols-2">
         {[
-          { p: prev, label: 'Previous project', icon: <ArrowLeft className="size-4" aria-hidden /> },
-          { p: next, label: 'Next project', icon: <ArrowRight className="size-4" aria-hidden /> },
+          { p: prev, label: 'Công trình trước', icon: <ArrowLeft className="size-4" aria-hidden /> },
+          { p: next, label: 'Công trình tiếp', icon: <ArrowRight className="size-4" aria-hidden /> },
         ].map(({ p: q, label, icon }, n) => (
           <Link key={label} to={`/work/${q.slug}`} className={`group/n flex items-center gap-6 px-5 py-10 transition-colors hover:bg-mist md:px-10 ${n === 1 ? 'md:flex-row-reverse md:border-l md:border-line md:text-right' : ''}`}>
             <Photo photo={q.cover} alt="" grade className="size-20 shrink-0 rounded-[var(--radius-sm)]" />
@@ -181,9 +181,9 @@ export function ProjectPage() {
         ))}
       </nav>
       <div className="container-page pb-16">
-        <BracketLink to="/work">All projects</BracketLink>
+        <BracketLink to="/work">Tất cả công trình</BracketLink>
       </div>
-      <Lightbox photos={p.gallery} index={shown} onIndex={setShown} onClose={() => setShown(null)} title={p.name} />
+      <Lightbox photos={p.gallery} index={shown} onIndex={setShown} onĐóng={() => setShown(null)} title={p.name} />
     </article>
   )
 }

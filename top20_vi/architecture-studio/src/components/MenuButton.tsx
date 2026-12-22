@@ -15,7 +15,7 @@ export function MenuButton({
   return (
     <button
       type="button"
-      aria-label={open ? 'Close menu' : 'Open menu'}
+      aria-label={open ? 'Đóng menu' : 'Open menu'}
       aria-expanded={open}
       aria-haspopup="dialog"
       data-force={force}

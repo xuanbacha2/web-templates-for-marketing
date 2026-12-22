@@ -9,9 +9,9 @@ import { IconButton } from './Button'
 const FOCUSABLE = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])'
 
 /** Traps Tab inside `ref`, closes on Escape and restores focus on close. */
-export function useFocusTrap(open: boolean, ref: React.RefObject<HTMLElement | null>, onClose: () => void) {
-  const onCloseRef = useRef(onClose)
-  onCloseRef.current = onClose
+export function useFocusTrap(open: boolean, ref: React.RefObject<HTMLElement | null>, onĐóng: () => void) {
+  const onĐóngRef = useRef(onĐóng)
+  onĐóngRef.current = onĐóng
   useEffect(() => {
     if (!open) return
     const previous = document.activeElement as HTMLElement | null
@@ -21,7 +21,7 @@ export function useFocusTrap(open: boolean, ref: React.RefObject<HTMLElement | n
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         e.stopPropagation()
-        onCloseRef.current()
+        onĐóngRef.current()
         return
       }
       if (e.key !== 'Tab' || !el) return
@@ -53,32 +53,32 @@ export function useFocusTrap(open: boolean, ref: React.RefObject<HTMLElement | n
 
 export function Modal({
   open,
-  onClose,
+  onĐóng,
   title,
   description,
   children,
   className,
 }: {
   open: boolean
-  onClose: () => void
+  onĐóng: () => void
   title: string
   description?: string
   children: ReactNode
   className?: string
 }) {
   return createPortal(
-    <AnimatePresence>{open && <ModalPanel {...{ onClose, title, description, className }}>{children}</ModalPanel>}</AnimatePresence>,
+    <AnimatePresence>{open && <ModalPanel {...{ onĐóng, title, description, className }}>{children}</ModalPanel>}</AnimatePresence>,
     document.body,
   )
 }
 
-function ModalPanel({ onClose, title, description, children, className }: Omit<Parameters<typeof Modal>[0], 'open'>) {
+function ModalPanel({ onĐóng, title, description, children, className }: Omit<Parameters<typeof Modal>[0], 'open'>) {
   const ref = useRef<HTMLDivElement>(null)
   const id = useId()
-  useFocusTrap(true, ref, onClose)
+  useFocusTrap(true, ref, onĐóng)
   return (
     <div className="fixed inset-0 z-[80] flex items-end justify-center sm:items-center sm:p-6">
-      <motion.div className="absolute inset-0 bg-night/60 backdrop-blur-[3px]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={onClose} />
+      <motion.div className="absolute inset-0 bg-night/60 backdrop-blur-[3px]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={onĐóng} />
       <motion.div
         ref={ref}
         role="dialog"
@@ -106,7 +106,7 @@ function ModalPanel({ onClose, title, description, children, className }: Omit<P
               </p>
             )}
           </div>
-          <IconButton aria-label="Close" size="sm" onClick={onClose} className="-mt-1 -mr-1">
+          <IconButton aria-label="Đóng" size="sm" onClick={onĐóng} className="-mt-1 -mr-1">
             <X className="size-4" />
           </IconButton>
         </div>

@@ -22,7 +22,7 @@ const EMPTY: BriefInput = { typology: '', stage: '', location: '', area: 200, bu
 type Draft = { values: BriefInput; step: number }
 
 export function Contact() {
-  useDocumentTitle('Start a project')
+  useDocumentTitle('Bắt đầu dự án')
   const [params] = useSearchParams()
   const toast = useToast()
   const [{ values: v, step }, setDraft] = useState<Draft>(() => {
@@ -59,7 +59,7 @@ export function Contact() {
       const found = validateBriefStep(step, v)
       setErrors(found)
       if (Object.keys(found).length) {
-        setFormError('Please check the highlighted fields.')
+        setFormError('Vui lòng kiểm tra các ô được đánh dấu.')
         return
       }
       goTo(step + 1)
@@ -96,7 +96,7 @@ export function Contact() {
     <>
       <PageHeader
         eyebrow="Start a project"
-        title={['Tell us about', 'your site']}
+        title={['Kể về', 'your site']}
         intro="Four short steps. We read every brief and reply within three working days. Your answers are kept in this browser until you send them, so you can come back later."
       />
       <section className="container-page grid gap-12 py-14 lg:grid-cols-[1.6fr_1fr] lg:gap-20">
@@ -106,16 +106,16 @@ export function Contact() {
               <span className="round inline-flex size-14 items-center justify-center rounded-full bg-ink text-signal">
                 <Check className="size-6" aria-hidden />
               </span>
-              <h2 className="font-display text-[clamp(2.25rem,1.6rem+2vw,3.5rem)]">Brief received</h2>
+              <h2 className="font-display text-[clamp(2.25rem,1.6rem+2vw,3.5rem)]">Đã nhận đề bài</h2>
               <p className="max-w-lg text-[17px] leading-relaxed">
                 Thank you, {v.name.split(' ')[0]}. Your reference is <strong className="font-semibold">{reference}</strong>. A partner will read your brief and reply to {v.email} within three working days.
               </p>
               <div className="flex flex-wrap gap-3">
                 <ButtonLink to="/work" iconRight={<ButtonArrow />}>
-                  Look through the work
+                  Xem công trình
                 </ButtonLink>
                 <Button variant="outline" onClick={reset}>
-                  Start another brief
+                  Gửi đề bài khác
                 </Button>
               </div>
             </div>
@@ -123,7 +123,7 @@ export function Contact() {
             <form onSubmit={next} noValidate className="flex flex-col gap-8">
               <Stepper steps={BRIEF.steps} current={step} onSelect={goTo} />
               <h2 ref={headingRef} tabIndex={-1} className="font-display text-[clamp(2rem,1.5rem+1.5vw,3rem)] focus:outline-none">
-                {['The project', 'Scope and budget', 'About you', 'Check and send'][step]}
+                {['Dự án', 'Phạm vi và ngân sách', 'Về bạn', 'Kiểm tra và gửi'][step]}
               </h2>
               {formError && <FormMessage tone="error">{formError}</FormMessage>}
 
@@ -132,7 +132,7 @@ export function Contact() {
                   <ChoiceGroup name="typology" label="What are you planning?" options={BRIEF.typologies} value={v.typology} onChange={(x) => set('typology', x)} error={errors.typology} />
                   <ChoiceGroup name="stage" label="Where are you with the site?" options={BRIEF.stages} value={v.stage} onChange={(x) => set('stage', x)} error={errors.stage} />
                   <Field label="Location" hint="City or region is enough" error={errors.location}>
-                    {(a) => <Input {...a} value={v.location} onChange={(e) => set('location', e.target.value)} placeholder="Kamakura, Japan" autoComplete="address-level2" />}
+                    {(a) => <Input {...a} value={v.location} onChange={(e) => set('location', e.target.value)} placeholder="Thảo Điền, TP.HCM" autoComplete="address-level2" />}
                   </Field>
                 </>
               )}
@@ -158,7 +158,7 @@ export function Contact() {
                     <Field label="Budget for the build" error={errors.budget}>
                       {(a) => (
                         <Select {...a} value={v.budget} onChange={(e) => set('budget', e.target.value)}>
-                          <option value="">Choose a range</option>
+                          <option value="">Chọn khoảng</option>
                           {BRIEF.budgets.map((b) => (
                             <option key={b}>{b}</option>
                           ))}
@@ -168,7 +168,7 @@ export function Contact() {
                     <Field label="When would you like to start?" error={errors.timeline}>
                       {(a) => (
                         <Select {...a} value={v.timeline} onChange={(e) => set('timeline', e.target.value)}>
-                          <option value="">Choose a timeline</option>
+                          <option value="">Chọn thời gian</option>
                           {BRIEF.timelines.map((b) => (
                             <option key={b}>{b}</option>
                           ))}
@@ -201,7 +201,7 @@ export function Contact() {
                   <Field label="How did you hear about us?" optional error={errors.source}>
                     {(a) => (
                       <Select {...a} value={v.source} onChange={(e) => set('source', e.target.value)}>
-                        <option value="">Choose one</option>
+                        <option value="">Chọn một</option>
                         {BRIEF.sources.map((b) => (
                           <option key={b}>{b}</option>
                         ))}
@@ -218,7 +218,7 @@ export function Contact() {
                       ['Project', v.typology],
                       ['Site', v.stage],
                       ['Location', v.location],
-                      ['Floor area', `${formatNumber(v.area)} m²`],
+                      ['Diện tích sàn', `${formatNumber(v.area)} m²`],
                       ['Budget', v.budget],
                       ['Timeline', v.timeline],
                       ['Name', v.name],
@@ -231,7 +231,7 @@ export function Contact() {
                     </div>
                   ))}
                   <div className="bg-paper p-4 sm:col-span-2">
-                    <dt className="text-[13px] text-muted">About the project</dt>
+                    <dt className="text-[13px] text-muted">Về dự án</dt>
                     <dd className="mt-1 whitespace-pre-line">{v.description}</dd>
                   </div>
                 </dl>
@@ -240,11 +240,11 @@ export function Contact() {
               <div className="flex flex-wrap items-center gap-3 border-t border-line pt-6">
                 {step > 0 && (
                   <Button variant="ghost" icon={<ArrowLeft className="size-4" aria-hidden />} onClick={() => goTo(step - 1)}>
-                    Back
+                    Quay lại
                   </Button>
                 )}
                 <Button type="submit" size="lg" loading={loading} iconRight={<ButtonArrow />} className="ml-auto">
-                  {step < 3 ? 'Continue' : 'Send brief'}
+                  {step < 3 ? 'Continue' : 'Gửi đề bài'}
                 </Button>
               </div>
               {dirty && (
@@ -255,10 +255,10 @@ export function Contact() {
                     className="inline-flex min-h-10 items-center font-medium text-ink underline underline-offset-2"
                     onClick={() => {
                       reset()
-                      toast('Draft cleared')
+                      toast('Đã xoá bản nháp')
                     }}
                   >
-                    Clear draft
+                    Xoá bản nháp
                   </button>
                 </p>
               )}
@@ -267,7 +267,7 @@ export function Contact() {
         </div>
         <aside className="flex flex-col gap-10">
           <div className="rounded-[var(--radius-lg)] bg-night p-8 text-white on-dark">
-            <BracketLabel tone="light">Or write to us</BracketLabel>
+            <BracketLabel tone="light">Hoặc viết cho chúng tôi</BracketLabel>
             <a href={`mailto:${SITE.email}`} className="link-underline mt-6 inline-flex min-h-10 items-center font-display text-[clamp(1.4rem,1.1rem+0.8vw,1.9rem)] normal-case">
               {SITE.email}
             </a>

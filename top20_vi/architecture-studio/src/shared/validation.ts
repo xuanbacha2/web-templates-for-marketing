@@ -15,10 +15,10 @@ function person(input: Record<string, unknown>, errors: FieldErrors) {
   const name = str(input.name)
   const email = str(input.email)
   const phone = str(input.phone)
-  if (name.length < 2) errors.name = 'Enter your full name.'
-  else if (name.length > 120) errors.name = 'Keep your name under 120 characters.'
-  if (!EMAIL.test(email)) errors.email = 'Enter a valid email address.'
-  if (phone && !PHONE.test(phone)) errors.phone = 'Enter a valid phone number.'
+  if (name.length < 2) errors.name = 'Nhập họ tên đầy đủ.'
+  else if (name.length > 120) errors.name = 'Họ tên tối đa 120 ký tự.'
+  if (!EMAIL.test(email)) errors.email = 'Nhập email hợp lệ.'
+  if (phone && !PHONE.test(phone)) errors.phone = 'Nhập số điện thoại hợp lệ.'
 }
 
 export type BriefInput = {
@@ -39,25 +39,25 @@ export type BriefInput = {
 export function validateBriefStep(step: number, input: Record<string, unknown>): FieldErrors {
   const errors: FieldErrors = {}
   if (step === 0) {
-    if (!oneOf(input.typology, BRIEF.typologies)) errors.typology = 'Choose the kind of project.'
-    if (!oneOf(input.stage, BRIEF.stages)) errors.stage = 'Choose where you are with the site.'
+    if (!oneOf(input.typology, BRIEF.typologies)) errors.typology = 'Chọn loại dự án.'
+    if (!oneOf(input.stage, BRIEF.stages)) errors.stage = 'Chọn tình trạng đất đai.'
     const location = str(input.location)
-    if (location.length < 2) errors.location = 'Enter a city or region.'
-    else if (location.length > 120) errors.location = 'Keep the location under 120 characters.'
+    if (location.length < 2) errors.location = 'Nhập thành phố hoặc khu vực.'
+    else if (location.length > 120) errors.location = 'Địa điểm tối đa 120 ký tự.'
   }
   if (step === 1) {
     const area = Number(input.area)
-    if (!Number.isFinite(area) || area < 20 || area > 20000) errors.area = 'Enter a floor area between 20 and 20,000 m².'
-    if (!oneOf(input.budget, BRIEF.budgets)) errors.budget = 'Choose a budget range.'
-    if (!oneOf(input.timeline, BRIEF.timelines)) errors.timeline = 'Choose a timeline.'
+    if (!Number.isFinite(area) || area < 20 || area > 20000) errors.area = 'Nhập diện tích từ 20 tới 20.000 m².'
+    if (!oneOf(input.budget, BRIEF.budgets)) errors.budget = 'Chọn khoảng ngân sách.'
+    if (!oneOf(input.timeline, BRIEF.timelines)) errors.timeline = 'Chọn thời gian.'
     const description = str(input.description)
-    if (description.length < 20) errors.description = 'Tell us a little more (at least 20 characters).'
-    else if (description.length > 3000) errors.description = 'Keep the description under 3,000 characters.'
+    if (description.length < 20) errors.description = 'Kể thêm một chút (ít nhất 20 ký tự).'
+    else if (description.length > 3000) errors.description = 'Mô tả tối đa 3.000 ký tự.'
   }
   if (step === 2) {
     person(input, errors)
-    if (str(input.company).length > 120) errors.company = 'Keep this under 120 characters.'
-    if (str(input.source) && !oneOf(input.source, BRIEF.sources)) errors.source = 'Choose one of the options.'
+    if (str(input.company).length > 120) errors.company = 'Tối đa 120 ký tự.'
+    if (str(input.source) && !oneOf(input.source, BRIEF.sources)) errors.source = 'Chọn một of the options.'
   }
   return errors
 }
@@ -70,15 +70,15 @@ export type ApplicationInput = { role: string; name: string; email: string; phon
 
 export function validateApplication(input: Record<string, unknown>): FieldErrors {
   const errors: FieldErrors = {}
-  if (!ROLES.some((r) => r.slug === str(input.role))) errors.role = 'Choose a role.'
+  if (!ROLES.some((r) => r.slug === str(input.role))) errors.role = 'Chọn vị trí.'
   person(input, errors)
-  if (!URL_RE.test(str(input.portfolio))) errors.portfolio = 'Enter a link to your portfolio, starting with https://.'
+  if (!URL_RE.test(str(input.portfolio))) errors.portfolio = 'Nhập link hồ sơ bắt đầu bằng https://.'
   const note = str(input.note)
-  if (note.length < 20) errors.note = 'Write a short note (at least 20 characters).'
-  else if (note.length > 2000) errors.note = 'Keep the note under 2,000 characters.'
+  if (note.length < 20) errors.note = 'Viết vài dòng (ít nhất 20 ký tự).'
+  else if (note.length > 2000) errors.note = 'Ghi chú tối đa 2.000 ký tự.'
   return errors
 }
 
 export function validateSubscribe(input: Record<string, unknown>): FieldErrors {
-  return EMAIL.test(str(input.email)) ? {} : { email: 'Enter a valid email address.' }
+  return EMAIL.test(str(input.email)) ? {} : { email: 'Nhập email hợp lệ.' }
 }

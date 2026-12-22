@@ -29,7 +29,7 @@ export function Stepper({ steps, current, onSelect, className }: { steps: string
         return (
           <li key={label} aria-current={active ? 'step' : undefined} className="flex flex-1 items-center gap-2 last:flex-none">
             {clickable ? (
-              <button type="button" onClick={() => onSelect(i)} className="inline-flex min-h-10 min-w-10 items-center justify-center gap-2 rounded-full hover:opacity-80" aria-label={`Back to step ${i + 1}: ${label}`}>
+              <button type="button" onClick={() => onSelect(i)} className="inline-flex min-h-10 min-w-10 items-center justify-center gap-2 rounded-full hover:opacity-80" aria-label={`Quay lại to step ${i + 1}: ${label}`}>
                 {inner}
               </button>
             ) : (

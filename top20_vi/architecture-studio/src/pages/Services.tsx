@@ -18,7 +18,7 @@ export function Services() {
     <>
       <PageHeader
         eyebrow="Services"
-        title={['From first sketch', 'to the last key']}
+        title={['Từ nét phác đầu tiên', 'to the last key']}
         intro="One team from feasibility to handover. We work in clear stages, each with a fixed fee agreed before it starts, so you always know what comes next and what it costs."
         aside={
           <ButtonLink to="/contact" iconRight={<ButtonArrow />} className="self-start">
@@ -28,7 +28,7 @@ export function Services() {
       />
       <section aria-labelledby="disciplines" className="container-page py-16">
         <h2 id="disciplines" className="sr-only">
-          Disciplines
+          Lĩnh vực
         </h2>
         <ul className="grid gap-4 md:grid-cols-2">
           {SERVICES.map((s, i) => (
@@ -54,7 +54,7 @@ export function Services() {
         <div className="container-page grid gap-12 py-20 lg:grid-cols-[1fr_1.6fr]">
           <div>
             <SectionHeading id="process" eyebrow="Process" title="Six stages" />
-            <p className="mt-6 max-w-sm text-[15px] text-muted">Choose a stage to see what happens in it and how long it usually takes.</p>
+            <p className="mt-6 max-w-sm text-[15px] text-muted">Chọn một giai đoạn để xem việc gì diễn ra và thường mất bao lâu.</p>
           </div>
           <div className="grid gap-8 md:grid-cols-[14rem_1fr]">
             <ol role="tablist" aria-label="Stages" aria-orientation="vertical" className="flex gap-1 overflow-x-auto md:flex-col">

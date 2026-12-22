@@ -13,14 +13,14 @@ import { Spark } from './Spark'
 import { Wordmark } from './Wordmark'
 
 /** Full-screen black menu, opened by the three-line button. */
-export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => void }) {
-  return createPortal(<AnimatePresence>{open && <Panel onClose={onClose} />}</AnimatePresence>, document.body)
+export function MenuOverlay({ open, onĐóng }: { open: boolean; onĐóng: () => void }) {
+  return createPortal(<AnimatePresence>{open && <Panel onĐóng={onĐóng} />}</AnimatePresence>, document.body)
 }
 
-function Panel({ onClose }: { onClose: () => void }) {
+function Panel({ onĐóng }: { onĐóng: () => void }) {
   const ref = useRef<HTMLDivElement>(null)
   const { saved } = useSaved()
-  useFocusTrap(true, ref, onClose)
+  useFocusTrap(true, ref, onĐóng)
   return (
     <motion.div
       ref={ref}
@@ -35,7 +35,7 @@ function Panel({ onClose }: { onClose: () => void }) {
     >
       <div className="container-page flex h-20 shrink-0 items-center justify-between">
         <Wordmark tone="light" />
-        <IconButton tone="glass" aria-label="Close menu" onClick={onClose}>
+        <IconButton tone="glass" aria-label="Đóng menu" onClick={onĐóng}>
           <X className="size-5" />
         </IconButton>
       </div>
@@ -53,7 +53,7 @@ function Panel({ onClose }: { onClose: () => void }) {
                 <NavLink
                   to={n.to}
                   end={n.to === '/'}
-                  onClick={onClose}
+                  onClick={onĐóng}
                   className={({ isActive }) =>
                     cx(
                       'group/mi flex items-baseline gap-5 py-3 font-display text-[clamp(2.5rem,1.5rem+4vw,5.25rem)] transition-colors hover:text-signal',
@@ -69,7 +69,7 @@ function Panel({ onClose }: { onClose: () => void }) {
           </ul>
         </nav>
         <div className="flex flex-col justify-end gap-10">
-          <ButtonLink to="/work?saved=1" variant="outline-light" onClick={onClose} className="self-start">
+          <ButtonLink to="/work?saved=1" variant="outline-light" onClick={onĐóng} className="self-start">
             Saved projects ({saved.length})
           </ButtonLink>
           {SITE.offices.map((o) => (
@@ -90,9 +90,6 @@ function Panel({ onClose }: { onClose: () => void }) {
             <a href={`mailto:${SITE.email}`} className="link-underline inline-flex min-h-10 items-center">
               {SITE.email}
             </a>
-            <Link to="/styleguide" onClick={onClose} className="link-underline inline-flex min-h-10 items-center text-night-muted hover:text-white">
-              Style guide
-            </Link>
           </div>
         </div>
       </div>
