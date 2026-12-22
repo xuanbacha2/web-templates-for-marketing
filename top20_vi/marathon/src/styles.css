@@ -1,0 +1,180 @@
+@import 'tailwindcss';
+
+/*
+  Design tokens cho Giải Chạy Quốc Tế TP.HCM Techcombank (Concept Demo).
+  Mọi màu sắc, font chữ, bo góc, bóng đổ và tốc độ chuyển động được khai báo tại đây
+  và hiển thị trực tiếp tại /styleguide.
+*/
+@theme {
+  --font-sans: 'Be Vietnam Pro', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --color-page: #ccd6fb;
+  --color-sheet: #ffffff;
+  --color-iris: #5a53b4;
+  --color-iris-deep: #463f9c;
+  --color-iris-ink: #4a43a3;
+  --color-iris-soft: #8c86d6;
+  --color-tint: #eceefc;
+  --color-tint-2: #f5f6fe;
+  --color-line: #dcdff3;
+  --color-ink: #1c1c2b;
+  --color-muted: #5c5d72;
+  --color-on-iris: #ffffff;
+  --color-on-iris-muted: #e4e2fa;
+  --color-track: #c8513d;
+  --color-mint: #2f9e74;
+  --color-mint-ink: #1d7352;
+  --color-amber: #e8a33a;
+  --color-amber-ink: #8a5a0b;
+  --color-danger: #c42a3c;
+  --color-success: #1d7352;
+  --color-water: #b9c8f6;
+  --color-park: #d5ecd9;
+
+  --text-2xs: 0.6875rem;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgb(40 40 90 / 0.06), 0 8px 24px -12px rgb(40 40 90 / 0.18);
+  --shadow-raise: 0 2px 6px rgb(40 40 90 / 0.08), 0 24px 48px -20px rgb(40 40 90 / 0.35);
+  --shadow-float: 0 2px 8px rgb(20 20 60 / 0.12), 0 40px 80px -30px rgb(20 20 60 / 0.5);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 160ms;
+  --duration-base: 320ms;
+  --duration-slow: 700ms;
+  --duration-slide: 6000ms;
+
+  --animate-fade-up: fade-up var(--duration-slow) var(--ease-out-soft) both;
+  --animate-tick: tick 400ms var(--ease-spring) both;
+  --animate-pulse-ring: pulse-ring 1.8s var(--ease-out-soft) infinite;
+  --animate-shimmer: shimmer 1.4s linear infinite;
+  --animate-progress: progress var(--duration-slide) linear both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes tick {
+    from {
+      opacity: 0.2;
+      transform: translateY(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes pulse-ring {
+    0% {
+      transform: scale(0.6);
+      opacity: 0.7;
+    }
+    100% {
+      transform: scale(2.4);
+      opacity: 0;
+    }
+  }
+  @keyframes shimmer {
+    from {
+      background-position: -200% 0;
+    }
+    to {
+      background-position: 200% 0;
+    }
+  }
+  @keyframes progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-iris);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-iris-deep);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  .on-iris :focus-visible,
+  .on-iris:focus-visible,
+  .on-photo :focus-visible {
+    outline-color: #fff;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+  img {
+    max-width: 100%;
+  }
+  input[type='number']::-webkit-inner-spin-button {
+    opacity: 1;
+  }
+}
+
+@layer components {
+  .sheet {
+    background: var(--color-sheet);
+    border-radius: var(--radius-xl);
+  }
+  .photo-shade {
+    background: linear-gradient(180deg, rgb(10 10 30 / 0) 25%, rgb(10 10 30 / 0.78) 100%);
+  }
+  .skeleton {
+    background: linear-gradient(90deg, var(--color-tint) 0%, #fff 50%, var(--color-tint) 100%) 0 0 / 200% 100%;
+    animation: var(--animate-shimmer);
+  }
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}

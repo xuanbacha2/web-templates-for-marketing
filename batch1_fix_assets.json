@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "luxury-hotel",
+    "file": "bath.webp",
+    "prompt": "Serene luxury travertine stone soaking tub steaming with warm herbal water beside a tall floor-to-ceiling window overlooking misty lush green tropical pine trees and emerald hills of Dak Som Central Highlands Vietnam in soft morning light, NO snow, warm timber and natural stone interior."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "dining.webp",
+    "refs": ["D:\\Claude data\\work\\2026-12_freebuff-demo-showcase\\asset_refs\\tadung_chudong_ref.jpg"],
+    "prompt": "Warm candlelit boutique wooden restaurant interior (Bep Chu Dong) with crisp linen tables, warm brass pendant lamps and panoramic glass windows looking out at dusk twilight over the emerald waters and 40 green islands of Ta Dung Lake Dak Nong Vietnam, lush tropical hills, NO snow."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "dish.webp",
+    "prompt": "Editorial food photography from slight overhead angle of authentic Vietnamese Central Highlands specialty on a handmade grey ceramic plate: golden charcoal-grilled free-range hill chicken slices, sticky rice cooked in bamboo tube (com lam), fresh forest herbs and green chili salt dip, natural daylight."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "residence.webp",
+    "refs": ["D:\\Claude data\\work\\2026-12_freebuff-demo-showcase\\asset_refs\\tadung_chudong_ref.jpg"],
+    "prompt": "Spacious luxury warm oak timber and linen living room of a hilltop villa with large panoramic windows looking directly out onto the lush green hills and emerald island-dotted Ta Dung Lake in Dak Nong Vietnam under soft morning mist, NO snow, architectural interior photography."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "room-deluxe.webp",
+    "refs": ["D:\\Claude data\\work\\2026-12_freebuff-demo-showcase\\asset_refs\\tadung_chudong_ref.jpg"],
+    "prompt": "Cozy luxury boutique hotel bedroom with soft linen bedding and open wooden balcony doors looking directly out onto the misty lush green forest hills and emerald waters dotted with green islets of Ta Dung Lake Vietnam at sunrise, tropical highland atmosphere, NO snow."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "sauna.webp",
+    "prompt": "Minimalist warm cedar-wood herbal sauna interior with wooden bucket and ladle beside a clean picture window looking out onto misty deep-green pine trees and lush tropical highland hills of Dak Nong Vietnam, NO snow, calm warm spa photography."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "spa.webp",
+    "refs": ["D:\\Claude data\\work\\2026-12_freebuff-demo-showcase\\asset_refs\\tadung_chudong_ref.jpg"],
+    "prompt": "Tranquil stone-lined indoor heated spa pool with teak loungers and dramatic floor-to-ceiling glass wall opening onto misty emerald green mountains and island-dotted Ta Dung Lake in Central Highlands Vietnam, lush tropical foliage, NO snow."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "suite-chalet.webp",
+    "prompt": "Warm timber-beam highland bungalow suite interior with soft linen sofa, cozy glowing stone hearth and large windows opening onto dense lush green pine forest and misty green valleys of Central Highlands Vietnam in cool evening light, NO snow."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "suite-panorama.webp",
+    "refs": ["D:\\Claude data\\work\\2026-12_freebuff-demo-showcase\\asset_refs\\tadung_chudong_ref.jpg"],
+    "prompt": "Minimalist luxury panorama bedroom suite with light oak platform bed, soft cream textiles and wrap-around floor-to-ceiling glass walls overlooking the breathtaking 40 green emerald islands of Ta Dung Lake in Dak Nong Vietnam at misty golden morning, NO snow."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "styles-beach.webp",
+    "prompt": "Editorial wide romantic photograph of a joyful young Vietnamese bride in modern lace wedding gown and Vietnamese groom in black tuxedo sitting together on golden sand clinking champagne flutes beneath a lush white floral arch at Phu Quoc Vietnam beach sunset, warm golden hour light."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "w-hall.webp",
+    "prompt": "Vertical fine-art wedding photograph seen from behind of a graceful Vietnamese bride with dark hair in a sleek low chignon wearing an ivory silk lace wedding gown standing inside a sunlit heritage Indochine wooden villa hall in Saigon with warm sunlight streaming across tile floors."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "v-garden.webp",
+    "prompt": "Lush outdoor garden wedding ceremony aisle in Da Lat Vietnam lined with white hydrangeas and garden roses, wooden guest chairs, a delicate floral arch framed by tall green Da Lat pine trees and a warm cream French-Indochine villa in soft sunlight."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "v-vineyard.webp",
+    "prompt": "Intimate outdoor twilight wedding long-table dinner set on a green highland hillside terrace in Da Lat Vietnam with white linen, glowing pillar candles, eucalyptus and white roses overlooking misty pine valleys at golden sunset."
+  },
+  {
+    "slug": "yacht-rental",
+    "file": "yacht-explorer.webp",
+    "prompt": "Luxury dark slate-grey explorer superyacht anchored in calm glassy jade-green tropical waters surrounded by dramatic lush green tropical limestone karst islands of Ha Long Bay and Con Dao Vietnam under soft misty skies, tropical emerald vegetation, NO snow."
+  },
+  {
+    "slug": "marathon",
+    "file": "news-3.webp",
+    "prompt": "Vertical sports editorial photograph of a triumphant smiling Vietnamese female marathon champion wearing a sleek blue athletic singlet raising both arms in celebration as she crosses the finish line along a tree-lined Ho Chi Minh City boulevard with cheering spectators."
+  },
+  {
+    "slug": "marathon",
+    "file": "program.webp",
+    "prompt": "Vertical dynamic action photograph of Vietnamese distance runners jogging in stride along a lush shaded riverside park trail in Ho Chi Minh City at golden sunrise, authentic Vietnamese athletic training photography."
+  },
+  {
+    "slug": "marathon",
+    "file": "social.webp",
+    "prompt": "Warm candid horizontal photograph of two joyful young Vietnamese female marathon runners wearing running singlets and race bibs hugging and laughing together holding water bottles in a sunlit green Saigon park after finishing a race."
+  },
+  {
+    "slug": "marathon",
+    "file": "tile-track.webp",
+    "prompt": "Dynamic horizontal sports photograph of a Vietnamese male runner and a Vietnamese female runner sprinting side-by-side on a red tartan athletics running track at golden hour sunset in Ho Chi Minh City, warm sunlit lens flare."
+  },
+  {
+    "slug": "marathon",
+    "file": "training.webp",
+    "prompt": "Wide scenic morning sports photograph of a young Vietnamese female runner jogging along the spacious stone riverfront promenade of Bach Dang Wharf in Ho Chi Minh City at pastel pink-gold sunrise with modern Thu Thiem and Saigon skyline across the calm river."
+  }
+]

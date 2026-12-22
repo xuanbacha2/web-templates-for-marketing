@@ -1,0 +1,1430 @@
+{
+  "categories": [
+    {
+      "id": "hospitality",
+      "vi": "Khách sạn, Du lịch & Nghỉ dưỡng",
+      "en": "Hospitality & Travel"
+    },
+    {
+      "id": "realestate",
+      "vi": "Bất động sản, Kiến trúc & Nội thất",
+      "en": "Real Estate & Architecture"
+    },
+    {
+      "id": "fnb",
+      "vi": "Ẩm thực, Nhà hàng & F&B",
+      "en": "Food & Beverage"
+    },
+    {
+      "id": "ecommerce",
+      "vi": "Thương mại điện tử & Cửa hàng",
+      "en": "E-Commerce & Retail"
+    },
+    {
+      "id": "events",
+      "vi": "Sự kiện, Nghệ thuật & Giải trí",
+      "en": "Events & Entertainment"
+    },
+    {
+      "id": "agency",
+      "vi": "Agency, Studio & Portfolio",
+      "en": "Agency & Portfolio"
+    },
+    {
+      "id": "business",
+      "vi": "Tài chính, Doanh nghiệp & Công nghệ",
+      "en": "Business, Fintech & Tech"
+    },
+    {
+      "id": "education",
+      "vi": "Giáo dục, Khóa học & Cộng đồng",
+      "en": "Education & Community"
+    },
+    {
+      "id": "webapps",
+      "vi": "Ứng dụng Web, SaaS & Tương tác",
+      "en": "Web Apps, SaaS & Games"
+    }
+  ],
+  "total": 94,
+  "top_suggested_count": 20,
+  "templates": [
+    {
+      "id": "boutique-hotel",
+      "cat": "hospitality",
+      "en_brand": "The Larkspur",
+      "vi_brand": "An Nhiên Boutique Hotel",
+      "en_title": "Boutique hotel",
+      "en_desc": "The Larkspur: a small city boutique hotel with an editorial photo-and-serif home, rooms compared side by side, direct booking with perks, a hand-drawn neighbourhood map, a bar and café with a live events calendar, packages, gift stays and a guest journal.",
+      "vi_desc": "Khách sạn boutique phong cách tạp chí, so sánh phòng, bản đồ khu vực & đặt phòng trực tiếp.",
+      "mood": "mixed",
+      "fonts": [
+        "Caveat",
+        "Inter Tight",
+        "Source Serif 4"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "luxury-hotel",
+      "cat": "hospitality",
+      "en_brand": "Aurelle Heights",
+      "vi_brand": "Tà Đùng Topview Homestay",
+      "en_title": "Luxury hotel",
+      "en_desc": "Aurelle Heights: alpine luxury hotel site with a framed glass hero and booking bar, rooms and suites with galleries, a three-step booking flow with live prices and offer codes, dining and spa reservations, experiences, offers and My stays.",
+      "vi_desc": "Homestay săn mây & hồ bơi vô cực nhìn ra 40 đảo xanh hồ Tà Đùng (Đắk Nông), đặt phòng 3 bước & tour chèo SUP/trekking.",
+      "mood": "mixed",
+      "fonts": [
+        "Newsreader",
+        "Outfit"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "tour-operator",
+      "cat": "hospitality",
+      "en_brand": "Sandline Journeys",
+      "vi_brand": "Chân Trời Trekking Việt Nam",
+      "en_title": "Tour operator",
+      "en_desc": "Sandline Journeys: Egypt tour operator site where the pyramids rise through the hero headline, with a tour finder, tour pages with live departures, a 3-step booking request, destinations with a season chart, reviews and My trips.",
+      "vi_desc": "Hành trình trekking & khám phá thiên nhiên Việt Nam: Sống Lưng Khủng Long Tà Xùa, Măng Đen, Đà Lạt, Thác Liêng Ài, Hạ Long & Hà Giang.",
+      "mood": "mixed",
+      "fonts": [
+        "Bricolage Grotesque",
+        "Poppins"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "wedding-planner",
+      "cat": "hospitality",
+      "en_brand": "Ever & Aye",
+      "vi_brand": "Mùa Yêu Wedding & Events",
+      "en_title": "Wedding planner",
+      "en_desc": "Ever & Aye: a framed editorial wedding planner site with a tilted hero print, services and packages with a fee estimate, real-wedding stories with a lightbox, venue finder with shortlist, budget planner, guest list with RSVPs, checklist and consultation booking.",
+      "vi_desc": "Dịch vụ tổ chức tiệc cưới trọn gói TP.HCM · Đà Lạt · Phú Quốc, bảng dự trù ngân sách VNĐ, RSVP khách mời & album cưới cặp đôi Việt.",
+      "mood": "mixed",
+      "fonts": [
+        "Instrument Sans",
+        "Instrument Serif"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "travel-landing",
+      "cat": "hospitality",
+      "en_brand": "Wayfare",
+      "vi_brand": "Lữ Hành Việt",
+      "en_title": "Travel planner",
+      "en_desc": "Wayfare: dark night-teal travel site with a trip catalogue and filter pills, trip pages with live departures and booking requests, a destination explorer with season bars, trip builder, travel journal, deals with countdowns and a trip quiz.",
+      "vi_desc": "Website du lịch nền tối sang trọng, danh mục hành trình & lịch khởi hành trực tuyến.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "wellness-retreat",
+      "cat": "hospitality",
+      "en_brand": "Summit Stillness",
+      "vi_brand": "Tĩnh Tâm Spa & Retreat",
+      "en_title": "Wellness retreat",
+      "en_desc": "Summit Stillness: mountain wellness retreat site with a snowy hero, season-switching activities, chalet amenities, retreat pages with live arrival dates, a three-step booking with running total, gallery, journal and saved bookings.",
+      "vi_desc": "Khu nghỉ dưỡng chăm sóc sức khỏe, lịch hoạt động theo mùa & đặt gói trị liệu.",
+      "mood": "mixed",
+      "fonts": [
+        "EB Garamond",
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "yacht-club",
+      "cat": "hospitality",
+      "en_brand": "Harbourline Club",
+      "vi_brand": "Vịnh Xanh Yacht Club",
+      "en_title": "Yacht club",
+      "en_desc": "Harbourline Club: luxury yacht club site with an open-water hero, race calendar and entries, membership application, events with booking, news, marina berth requests and a members portal.",
+      "vi_desc": "Câu lạc bộ du thuyền sang trọng, lịch sự kiện, đăng ký hội viên & thư viện ảnh.",
+      "mood": "mixed",
+      "fonts": [
+        "Cormorant Garamond",
+        "Inter Tight",
+        "Pinyon Script"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "yacht-rental",
+      "cat": "hospitality",
+      "en_brand": "Bluewake Charters",
+      "vi_brand": "Sóng Xanh Du Thuyền",
+      "en_title": "Yacht rental",
+      "en_desc": "Bluewake Charters: luxury yacht rental marketplace with a framed hero and search bar, a fleet browser with filters, yacht pages with specs, crew and an availability calendar, a four-step charter booking with extras, destinations and My trips.",
+      "vi_desc": "Cho thuê du thuyền riêng tại 6 vịnh biển Việt Nam (Hạ Long, Lan Hạ, Nha Trang, Phú Quốc, Vĩnh Hy, Côn Đảo) với bộ lọc tàu & báo giá VNĐ.",
+      "mood": "mixed",
+      "fonts": [
+        "Libre Caslon Display",
+        "Geist"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "architecture-studio",
+      "cat": "realestate",
+      "en_brand": "Plinth Studio",
+      "vi_brand": "Kiến Trúc Mộc Lan",
+      "en_title": "Architecture studio",
+      "en_desc": "Plinth Studio: architecture studio site with a bold split hero, stacked project cards over concrete photography, filterable work, project pages with lightbox, studio, services, journal, careers applications and a four-step project brief.",
+      "vi_desc": "Văn phòng kiến trúc nhiệt đới Việt Nam: nhà phố thông gió, biệt thự vườn, công trình văn hóa & quy trình thiết kế 4 bước.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter",
+        "Inter Tight"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "interior-showroom",
+      "cat": "realestate",
+      "en_brand": "Halde Haus",
+      "vi_brand": "Nhà Xinh — Showroom Nội Thất (Concept Demo)",
+      "en_title": "Interior showroom",
+      "en_desc": "Halde Haus: an interior design studio and furniture showroom with a dark editorial hero, process carousel, filterable collection, product pages, quote list, projects with lightbox, journal and a three-step visit booking.",
+      "vi_desc": "Bản nâng cấp showroom nội thất cao cấp phong cách editorial nền tối, lọc bộ sưu tập, danh sách báo giá & đặt lịch tham quan showroom.",
+      "mood": "mixed",
+      "fonts": [
+        "Bodoni Moda",
+        "Figtree",
+        "Pinyon Script"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "luxury-real-estate",
+      "cat": "realestate",
+      "en_brand": "Crestmoor Estates",
+      "vi_brand": "Masterise Homes — BĐS Hạng Sang (Concept Demo)",
+      "en_title": "Luxury real estate",
+      "en_desc": "Crestmoor Estates: a bold red-and-monochrome property agency with a cut-out tower hero and black search bar, listings with a map and saved searches, property pages with viewings, new developments, agent directory, valuation tool and market insights.",
+      "vi_desc": "Sàn BĐS hạng sang TP.HCM & Hà Nội (Thủ Thiêm, Thảo Điền, Tây Hồ), tìm kiếm bản đồ, định giá & đặt lịch xem nhà cùng chuyên viên Việt.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "architecture-portfolio",
+      "cat": "realestate",
+      "en_brand": "Atelier Norr",
+      "vi_brand": "Xưởng Kiến Trúc Bắc Nam",
+      "en_title": "Architecture portfolio",
+      "en_desc": "Atelier Norr: quiet greyscale architecture practice portfolio with a construction-line photo hero and filmstrip project selector, a sortable project index with pins, project pages with lightbox and plans, essays, exhibitions, awards and studio.",
+      "vi_desc": "Hồ sơ năng lực kiến trúc tối giản, dải phim chọn công trình, bản vẽ mặt bằng & giải thưởng.",
+      "mood": "mixed",
+      "fonts": [
+        "Geist",
+        "Geist Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "estate-agent",
+      "cat": "realestate",
+      "en_brand": "Independent Estate Agent",
+      "vi_brand": "An Cư Realty",
+      "en_title": "Estate agent",
+      "en_desc": "An independent estate agent's site: slow cinematic hero, filterable listings with a map, property pages with gallery, floor plan and mortgage calculator, and a valuation flow.",
+      "vi_desc": "Website môi giới BĐS, bản đồ dự án, mặt bằng căn hộ & máy tính trả góp ngân hàng.",
+      "mood": "mixed",
+      "fonts": [
+        "Cormorant Garamond",
+        "DM Sans"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "interior-studio",
+      "cat": "realestate",
+      "en_brand": "Linen & Oak",
+      "vi_brand": "Gỗ & Lụa Interior",
+      "en_title": "Interior studio",
+      "en_desc": "Linen & Oak: a service-led interior design studio with a huge wordmark over a full-bleed room, fixed-fee packages with a fee estimator, a room-by-room portfolio with an ideas board, before and after, a style quiz and a four-step consultation booking.",
+      "vi_desc": "Studio thiết kế thi công nội thất trọn gói, bảng giá cố định theo m² VNĐ, ảnh Trước/Sau & bài trắc nghiệm phong cách nội thất.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "bar-lounge",
+      "cat": "fnb",
+      "en_brand": "Velvet Hour",
+      "vi_brand": "Phố Đêm Cocktail & Lounge",
+      "en_title": "Bar & lounge",
+      "en_desc": "Velvet Hour: a cocktail bar and lounge site with an events lineup and ticket booking, table reservations with live time slots, private event spaces and enquiries, a menu with dietary filters, a gallery and a visit page.",
+      "vi_desc": "Rooftop cocktail bar & jazz lounge Quận 1, lịch sự kiện âm nhạc cuối tuần, thực đơn cocktail nguyên liệu Việt & đặt bàn khung giờ.",
+      "mood": "mixed",
+      "fonts": [
+        "Crimson Pro",
+        "Playfair Display"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "burger-delivery",
+      "cat": "fnb",
+      "en_brand": "Stackd",
+      "vi_brand": "Bánh Mì & Bếp Nướng Sài Gòn (Concept Demo)",
+      "en_title": "Burger delivery",
+      "en_desc": "Stackd: a loud single-brand burger site with a line-art storefront hero, menu with combos, an illustrated build-your-burger, store locator with map, loyalty rewards with a wallet, catering quotes, demo checkout and live order tracking.",
+      "vi_desc": "Giao diện đặt món F&B thương hiệu Việt cá tính mạnh, tự phối lớp nhân tương tác, ví tích điểm & theo dõi đơn giao trực tiếp.",
+      "mood": "mixed",
+      "fonts": [
+        "Bricolage Grotesque"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "restaurant",
+      "cat": "fnb",
+      "en_brand": "Saffron Table",
+      "vi_brand": "Bếp Nhà Mộc — Ẩm Thực Việt Đương Đại",
+      "en_title": "Restaurant",
+      "en_desc": "Saffron Table: a chef-driven restaurant in cream and rust with a full-width wordmark hero, a menu list that opens into dish photos, tasting menus with a pairing calculator, chef's table seats, a wine list, takeaway ordering and reservations.",
+      "vi_desc": "Nhà hàng fine-casual ẩm thực Việt đương đại, thực đơn tương tác mở ảnh món, câu chuyện bếp trưởng & đặt bàn Chef's Table.",
+      "mood": "mixed",
+      "fonts": [
+        "Manrope"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "restaurant-chain",
+      "cat": "fnb",
+      "en_brand": "Ember & Salt",
+      "vi_brand": "Lửa & Muối — Chuỗi Nhà Hàng Việt",
+      "en_title": "Restaurant group",
+      "en_desc": "Ember & Salt: a multi-location restaurant site with an editorial wordmark hero, filterable menu, six rooms with a map and live hours, three-step table booking, events with seat booking, private dining, gift cards and careers.",
+      "vi_desc": "Website chuỗi nhà hàng nhiều chi nhánh TP.HCM · Hà Nội · Đà Nẵng, lọc thực đơn, bản đồ chi nhánh, giờ mở cửa live & đặt bàn 3 bước.",
+      "mood": "mixed",
+      "fonts": [
+        "EB Garamond",
+        "Hanken Grotesk"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "farm-produce",
+      "cat": "fnb",
+      "en_brand": "Cedrina Farm",
+      "vi_brand": "Nông Trại Xanh Đà Lạt",
+      "en_title": "Cedrina Farm",
+      "en_desc": "A Mediterranean family-farm shop in cream and maroon: tilted jars float over a hillside with curved serif type, plus a filterable larder, product pages with live stock, farm story, recipes, and a bag with promo codes and demo checkout.",
+      "vi_desc": "Cửa hàng nông sản sạch đặc sản, danh mục lọc theo mùa, công thức nấu ăn & giỏ hàng ưu đãi.",
+      "mood": "mixed",
+      "fonts": [
+        "DM Sans",
+        "Playfair Display"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "food-ordering",
+      "cat": "fnb",
+      "en_brand": "Forkfast",
+      "vi_brand": "Cơm Tấm Phúc Lộc Thọ (Concept Demo)",
+      "en_title": "Food ordering",
+      "en_desc": "Forkfast: a bold fast-food ordering site with promo cards, top picks, categories and live flash deals, plus a menu with filters, dish builder, cart, demo checkout with promo codes, live order tracking and reviews.",
+      "vi_desc": "Bản nâng cấp đặt món trực tuyến Cơm Tấm Phúc Lộc Thọ: Flash Deal giờ trưa, chọn món thêm/topping, mã giảm giá & theo dõi đơn live.",
+      "mood": "mixed",
+      "fonts": [
+        "Outfit"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "skincare-shop",
+      "cat": "ecommerce",
+      "en_brand": "Dewlab",
+      "vi_brand": "Cocoon Vietnam — Mỹ Phẩm Thuần Chay (Concept Demo)",
+      "en_title": "Skincare shop",
+      "en_desc": "Dewlab: skincare storefront with a photo hero and floating product cards, catalogue filters by concern and skin type, product pages with reviews, a skin quiz that builds a routine, wishlist, bag drawer, demo checkout and order history.",
+      "vi_desc": "Bản nâng cấp cửa hàng mỹ phẩm thuần chay Cocoon (Bí đao, Cà phê Đắk Lắk, Nghệ Hưng Yên), lọc theo loại da & quiz xây chu trình dưỡng da.",
+      "mood": "mixed",
+      "fonts": [
+        "Outfit"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "car-auction",
+      "cat": "ecommerce",
+      "en_brand": "Gridline Auctions",
+      "vi_brand": "Sàn Đấu Giá Xe Minh Bạch",
+      "en_title": "Gridline Auctions",
+      "en_desc": "A weekly online car auction with a framed coastal-road hero, text-me signup and a run-order lot strip, plus lot pages with a live bid ladder and soft close, an upcoming-shows calendar with reminders, a searchable results archive, how it works and a sell-your-car form.",
+      "vi_desc": "Sàn đấu giá ô tô trực tuyến, lịch phiên đấu giá, thang giá live & đăng ký ký gửi xe.",
+      "mood": "mixed",
+      "fonts": [
+        "Archivo",
+        "DM Serif Display",
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "hardware-product",
+      "cat": "ecommerce",
+      "en_brand": "Tally Bar",
+      "vi_brand": "Lumi SmartHome — Thanh LED Thông Minh (Concept Demo)",
+      "en_title": "Tally Bar",
+      "en_desc": "A pale studio site for a desk LED status display: a hero where the device's controls actually work, a configurator with a live LED message preview, specs, an app library with installs and a developer API, cart and demo checkout, and a support FAQ with a contact form.",
+      "vi_desc": "Trang bán thiết bị phần cứng công nghệ Việt với trình mô phỏng điều khiển LED trực tiếp ngay trên ảnh bìa, thông số & API tích hợp.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "illustration-store",
+      "cat": "ecommerce",
+      "en_brand": "Puffwork",
+      "vi_brand": "Kho Đồ Họa 3D Sắc Màu",
+      "en_title": "Puffwork",
+      "en_desc": "A store for inflatable abstract 3D illustrations: a white hero with floating knit, foil, velvet and glass objects around a huge headline, a filterable asset library, asset pages with a licence picker, bundles, a cart with demo checkout and downloads, and a licence page.",
+      "vi_desc": "Cửa hàng tài nguyên 3D & minh họa tương tác với hiệu ứng vật thể nổi ấn tượng.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight",
+        "Instrument Serif"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "kitchenware-shop",
+      "cat": "ecommerce",
+      "en_brand": "Copperleaf Kitchen",
+      "vi_brand": "Đồ Bếp Đồng Xanh",
+      "en_title": "Kitchenware shop",
+      "en_desc": "Copperleaf Kitchen: warm kitchenware storefront in cream, teal and mustard with a collage homepage, shop with filters, product pages, bag drawer, demo checkout with discount codes, orders, wishlist and cooking-class booking.",
+      "vi_desc": "Cửa hàng đồ gia dụng nhà bếp tông ấm, trang chủ collage nổi bật & giỏ hàng mượt.",
+      "mood": "mixed",
+      "fonts": [
+        "Young Serif",
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "maker-shop",
+      "cat": "ecommerce",
+      "en_brand": "Stitch & Tan",
+      "vi_brand": "Xưởng Da Thủ Công Nam Việt",
+      "en_title": "Stitch & Tan",
+      "en_desc": "A one-person handmade leather shop with a handwritten hero and draggable cut-out pieces, a chat thread that leads to custom orders, product grid with filters, product pages with leather and initials, a cart drawer, a custom-order request form and the maker's story.",
+      "vi_desc": "Cửa hàng đồ da thủ công cá nhân hóa, kéo thả chi tiết & luồng chat đặt làm theo yêu cầu.",
+      "mood": "mixed",
+      "fonts": [
+        "Caveat",
+        "Gochi Hand",
+        "Hanken Grotesk"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "motorcycle-shop",
+      "cat": "ecommerce",
+      "en_brand": "Ironvale Moto",
+      "vi_brand": "Honda Việt Nam — Moto & BigBike (Concept Demo)",
+      "en_title": "Motorcycle shop",
+      "en_desc": "Ironvale Moto: motorcycle maker store with a model carousel, spec bento and colour picker, configurator with packs and finance, gear shop, cart drawer, demo checkout, garage, and test ride, service and event booking.",
+      "vi_desc": "Showroom xe máy & mô tô phân khối lớn Honda Việt Nam: xoay chọn màu xe, cấu hình phụ kiện, tính trả góp ngân hàng & đặt lịch lái thử.",
+      "mood": "mixed",
+      "fonts": [
+        "Outfit"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "music-library",
+      "cat": "ecommerce",
+      "en_brand": "Hushtrack",
+      "vi_brand": "Kho Nhạc Bản Quyền Thanh Âm",
+      "en_title": "Hushtrack",
+      "en_desc": "A royalty-free music library with a big serif hero and photo case-study rail, a track browser with filters and a working player, track pages with mutable stems and WAV preview downloads, playlists, pricing with contact sales and a licensing FAQ with a coverage checker.",
+      "vi_desc": "Thư viện nhạc bản quyền cho nhà sáng tạo, bộ lọc thể loại/nhịp & trình phát nhạc trực tiếp.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter",
+        "Literata"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "shopify-storefront",
+      "cat": "ecommerce",
+      "en_brand": "Brutalist Storefront",
+      "vi_brand": "Cửa Hàng Số Việt",
+      "en_title": "Shopify storefront",
+      "en_desc": "Brutalist editorial storefront with a Shopify connect wizard: masonry catalogue, collections, product pages, wishlist and a slide-in bag. Demo products until you connect.",
+      "vi_desc": "Giao diện bán lẻ hiện đại dạng lưới masonry, bộ sưu tập, danh sách yêu thích & giỏ hàng trượt.",
+      "mood": "mixed",
+      "fonts": [
+        "IBM Plex Mono",
+        "Archivo",
+        "Inter Tight"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "store",
+      "cat": "ecommerce",
+      "en_brand": "Editorial Store",
+      "vi_brand": "Thời Trang Tối Giản Mây",
+      "en_title": "Store",
+      "en_desc": "An editorial storefront with a catalogue, filters, product pages, a bag and a demo checkout.",
+      "vi_desc": "Cửa hàng thời trang phong cách editorial, bộ lọc danh mục, trang chi tiết sản phẩm & thanh toán.",
+      "mood": "mixed",
+      "fonts": [],
+      "top_suggested": false
+    },
+    {
+      "id": "conference",
+      "cat": "events",
+      "en_brand": "Assembly",
+      "vi_brand": "Vietnam Tech & AI Summit 2026",
+      "en_title": "Conference",
+      "en_desc": "Assembly: a bold conference site with a filterable two-day agenda, saved sessions with clash warnings and calendar export, speaker profiles, a three-step demo ticket checkout with promo codes, a recordings library, venue, sponsor and FAQ pages.",
+      "vi_desc": "Hội nghị công nghệ & AI 2 ngày tại GEM Center TP.HCM: lịch trình cảnh báo trùng giờ, hồ sơ diễn giả Việt & đặt vé trực tuyến VNĐ.",
+      "mood": "mixed",
+      "fonts": [
+        "Anton",
+        "Archivo",
+        "Inter"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "events-studio",
+      "cat": "events",
+      "en_brand": "Fretwork Events",
+      "vi_brand": "Tổ Chức Sự Kiện Ánh Dương",
+      "en_title": "Events studio",
+      "en_desc": "Fretwork Events: a dark event production agency site with a lime-highlight photo hero, hover-swapping city list and sliding project cards, filterable case studies with a shortlist, services, a five-step brief builder with live budget estimate and venue partners.",
+      "vi_desc": "Agency tổ chức sự kiện nền tối nổi bật, bộ lọc dự án & form lên brief 5 bước báo giá tự động.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "exhibition",
+      "cat": "events",
+      "en_brand": "Vantage Hall",
+      "vi_brand": "Phòng Triển Lãm Giao Điểm",
+      "en_title": "Exhibition",
+      "en_desc": "Vantage Hall: a gallery and museum site on a hairline column grid with a serif exhibition hero, exhibition pages with an audio guide, timed-entry booking with a demo checkout, collection search, an interactive floor plan, events and membership.",
+      "vi_desc": "Website bảo tàng & triển lãm nghệ thuật, bản đồ mặt bằng tương tác & đặt vé theo khung giờ.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter",
+        "Playfair Display"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "film-studio",
+      "cat": "events",
+      "en_brand": "Lantern Pictures",
+      "vi_brand": "Hãng Phim Đèn Lồng",
+      "en_title": "Lantern Pictures",
+      "en_desc": "An independent film studio site with a disc-reel hero: films as spinning discs on pale paper with ruled credits and press quotes, a filterable film index, film pages with formats to buy, a shop for physical media and merch, a cart drawer with demo checkout, and a newsletter.",
+      "vi_desc": "Hãng phim độc lập với hiệu ứng đĩa phim xoay, danh mục tác phẩm & cửa hàng ấn phẩm.",
+      "mood": "mixed",
+      "fonts": [
+        "Archivo",
+        "Bodoni Moda",
+        "Inter Tight"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "marathon",
+      "cat": "events",
+      "en_brand": "Harbour City Marathon",
+      "vi_brand": "Giải Chạy Quốc Tế TP.HCM Techcombank (Concept Demo)",
+      "en_title": "City marathon",
+      "en_desc": "Harbour City Marathon: a periwinkle city-marathon site with a live countdown and hero carousel, race entry with a demo checkout, an interactive SVG course map with elevation and aid stations, training plans and pace calculator, results search and runner tracking.",
+      "vi_desc": "Website giải chạy marathon TP.HCM: đếm ngược giờ xuất phát, bản đồ SVG cung đường qua Cầu Ba Son – Thủ Thiêm, tính Pace & đăng ký BIB.",
+      "mood": "mixed",
+      "fonts": [
+        "Poppins",
+        "JetBrains Mono"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "music-venue",
+      "cat": "events",
+      "en_brand": "Low Frequency",
+      "vi_brand": "Sân Khấu Đêm Sài Gòn",
+      "en_title": "Music venue",
+      "en_desc": "Low Frequency: a dark nightlife and live music venue site with event listings and filters, event pages with demo ticketing and checkout, My tickets with transfer and refund, a month calendar, VIP table enquiries, a merch bag and visit info.",
+      "vi_desc": "Website tụ điểm âm nhạc/liveshow nền tối, lịch biểu diễn & quy trình đặt vé demo.",
+      "mood": "mixed",
+      "fonts": [
+        "Archivo",
+        "Inter Tight"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "theatre",
+      "cat": "events",
+      "en_brand": "The Lantern Theatre",
+      "vi_brand": "Nhà Hát Đèn Lồng",
+      "en_title": "Theatre",
+      "en_desc": "The Lantern Theatre: an editorial theatre site with a collage hero, season listings with filters, show pages with cast and creative team, an interactive seat-map booking with price bands and demo checkout, My tickets, membership, donations, learning and access pages.",
+      "vi_desc": "Website nhà hát nghệ thuật, lịch diễn theo mùa, hồ sơ diễn viên & đặt chỗ.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight",
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "creative-agency",
+      "cat": "agency",
+      "en_brand": "Creative Agency",
+      "vi_brand": "Dentsu Creative Vietnam (Concept Demo)",
+      "en_title": "Creative agency",
+      "en_desc": "A bold studio site with iridescent 3D objects, huge uppercase type and white, violet and black panels: services, work with case studies, studio, careers with applications and a three-step project brief.",
+      "vi_desc": "Agency sáng tạo phong cách thiết kế nổi bật với vật thể 3D ánh kim, tuyển tập chiến dịch Việt Nam & form gửi brief dự án 3 bước.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "blog",
+      "cat": "agency",
+      "en_brand": "Editorial Blog",
+      "vi_brand": "Tạp Chí Kinh Doanh & Sáng Tạo",
+      "en_title": "Blog",
+      "en_desc": "Editorial blog and media site: featured story, topics, articles with contents and reading progress, podcasts, resources, dark mode, RSS and sitemap.",
+      "vi_desc": "Trang tin tức & blog chuyên sâu, mục lục tự động, thanh tiến độ đọc, podcast & chế độ tối.",
+      "mood": "light",
+      "fonts": [
+        "Plus Jakarta Sans",
+        "JetBrains Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "creator-course",
+      "cat": "agency",
+      "en_brand": "Wild Margins",
+      "vi_brand": "Lớp Học Sáng Tạo Thực Chiến",
+      "en_title": "Wild Margins",
+      "en_desc": "A loud personal site for a design teacher selling a video course: torn-paper portrait hero with scribbled notes and low-poly jungle animals, curriculum with progress, locked lessons and demo enrolment, a lesson player, articles with margin notes, about and newsletter signup.",
+      "vi_desc": "Trang bán khóa học cá nhân phong cách nghệ thuật nổi bật, lộ trình học & trình xem bài giảng.",
+      "mood": "mixed",
+      "fonts": [
+        "Chewy",
+        "Gochi Hand",
+        "Nunito"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "designer-portfolio",
+      "cat": "agency",
+      "en_brand": "Industrial Designer",
+      "vi_brand": "Thiết Kế Sản Phẩm Việt",
+      "en_title": "Designer portfolio",
+      "en_desc": "Industrial designer's portfolio: full-screen product render carousel with a huge name, works grid and list with filters, case studies with a gallery viewer, services, about, journal, contact form with a saved draft, and a live style guide.",
+      "vi_desc": "Portfolio nhà thiết kế sản phẩm với carousel toàn màn hình, lưới/danh sách & style guide.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "portfolio",
+      "cat": "agency",
+      "en_brand": "Creative Portfolio",
+      "vi_brand": "Hồ Sơ Sáng Tạo Cá Nhân",
+      "en_title": "Portfolio",
+      "en_desc": "A creative personal site with case studies, parallax work grid, services and a demo contact form.",
+      "vi_desc": "Portfolio cá nhân hiệu ứng parallax, danh sách dự án nổi bật, dịch vụ & liên hệ.",
+      "mood": "mixed",
+      "fonts": [],
+      "top_suggested": false
+    },
+    {
+      "id": "talent-agency",
+      "cat": "agency",
+      "en_brand": "Bravura Talent",
+      "vi_brand": "Quản Lý Nghệ Sĩ Sao Việt",
+      "en_title": "Talent agency",
+      "en_desc": "Bravura Talent: cinematic talent agency site with a full-bleed logotype hero and camera HUD, filterable roster, artist profiles with reel and booking, work, journal, a three-step representation form and a saved shortlist.",
+      "vi_desc": "Công ty quản lý nghệ sĩ/KOL điện ảnh, danh sách talent có bộ lọc & hồ sơ chi tiết.",
+      "mood": "mixed",
+      "fonts": [
+        "Archivo",
+        "JetBrains Mono",
+        "Permanent Marker"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "fintech-landing",
+      "cat": "business",
+      "en_brand": "Fintech Landing",
+      "vi_brand": "MoMo — Siêu Ứng Dụng Tài Chính (Concept Demo)",
+      "en_title": "Fintech landing",
+      "en_desc": "Pure-black fintech marketing site: glossy card over a spinning coin, feature deep dives, pricing with a fee calculator, company, blog and contact pages.",
+      "vi_desc": "Website Fintech nền đen sang trọng, thẻ 3D tương tác, máy tính biểu phí & hoàn tiền VNĐ, tích hợp VietQR / NAPAS 247.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter",
+        "Inter Tight"
+      ],
+      "top_suggested": true
+    },
+    {
+      "id": "energy-api",
+      "cat": "business",
+      "en_brand": "Gridwise",
+      "vi_brand": "Lưới Điện Thông Minh API",
+      "en_title": "Gridwise",
+      "en_desc": "A pale-mint site for an API connecting EVs, heat pumps and batteries to the grid, with dot-matrix hero columns, a live smart-charging scheduler, a quickstart that runs against a sandbox API, a searchable device directory, use cases, pricing and a contact sales form.",
+      "vi_desc": "Website công nghệ API năng lượng xanh, bộ lập lịch sạc thông minh & tài liệu sandbox.",
+      "mood": "mixed",
+      "fonts": [
+        "Geist",
+        "Geist Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "fractional-hr",
+      "cat": "business",
+      "en_brand": "Peoplefirst Partners",
+      "vi_brand": "Tư Vấn Nhân Sự Con Người",
+      "en_title": "Fractional HR",
+      "en_desc": "Peoplefirst Partners: a warm fractional Head of People site with a glowing pill-button hero and outcome marquee, services with plan pricing, an interactive 90-day plan with saved ticks, filterable case studies, and a three-step free HR audit booking with live time slots.",
+      "vi_desc": "Dịch vụ tư vấn HR chuyên nghiệp, kế hoạch 90 ngày tương tác & đặt lịch kiểm toán HR.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight",
+        "Caveat"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "fusion-energy",
+      "cat": "business",
+      "en_brand": "Tidewell Fusion",
+      "vi_brand": "Năng Lượng Sạch Biển Đông",
+      "en_title": "Fusion energy",
+      "en_desc": "Tidewell Fusion: dark deep-tech site for a maritime fusion company. SVG reactor and ships, technology explorer, voyage calculator, careers with applications, news and a multi-step early-access form.",
+      "vi_desc": "Website công nghệ năng lượng sạch nền tối, bản đồ công nghệ & máy tính hành trình.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "insurance-landing",
+      "cat": "business",
+      "en_brand": "Covewise",
+      "vi_brand": "Bảo Hiểm Xe Thông Minh",
+      "en_title": "Insurance landing",
+      "en_desc": "Covewise: airy car-insurance site with a live policy dashboard in a blue-sky hero, four-step quote flow with priced result, plans and comparison, claim filing and tracking, a policyholder account, reviews and a help centre.",
+      "vi_desc": "Website bảo hiểm tông xanh sáng, luồng báo giá 4 bước trả phí tức thì & so sánh gói.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "mac-utility",
+      "cat": "business",
+      "en_brand": "Voltbar",
+      "vi_brand": "Tiện Ích Máy Tính Tối Giản",
+      "en_title": "Voltbar",
+      "en_desc": "Dark green-glow site for a Mac menu bar app: serif hero with a working demo desktop and live battery menu, features, an interactive alert settings demo, changelog with filters and email signup, pricing with demo checkout, and a download thank-you page.",
+      "vi_desc": "Trang giới thiệu phần mềm desktop với màn hình mô phỏng tương tác trực tiếp.",
+      "mood": "mixed",
+      "fonts": [
+        "DM Sans",
+        "Newsreader",
+        "JetBrains Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "messaging-saas",
+      "cat": "business",
+      "en_brand": "Relaytext",
+      "vi_brand": "Tổng Đài Tin Nhắn Tự Động",
+      "en_title": "Messaging SaaS",
+      "en_desc": "Relaytext: midnight-navy site for a two-way SMS product with a 3D-render hero and URL-to-AI-demo field, live phone, inbox, campaign and flow mocks, pricing with bill estimator, customers, blog, FAQ and sign-up flows.",
+      "vi_desc": "Nền tảng nhắn tin CSKH 2 chiều nền xanh đêm, mô phỏng điện thoại live & quản lý chiến dịch.",
+      "mood": "mixed",
+      "fonts": [
+        "Instrument Serif",
+        "Red Hat Display",
+        "Red Hat Text"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "payments-landing",
+      "cat": "business",
+      "en_brand": "Ledgerly",
+      "vi_brand": "Cổng Thanh Toán Nhanh",
+      "en_title": "Payments landing",
+      "en_desc": "Ledgerly: light teal payments site with a live invoice widget in the hero, a send-money calculator with a live FX quote and rate lock, a merchant checkout demo with test cards, developer API docs with a working console, and a pricing calculator.",
+      "vi_desc": "Giải pháp thanh toán doanh nghiệp, widget hóa đơn live & máy tính chuyển tiền quy đổi tỷ giá.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight",
+        "JetBrains Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "product-analytics",
+      "cat": "business",
+      "en_brand": "Pulseboard",
+      "vi_brand": "Phân Tích Dữ Liệu Thời Gian Thực",
+      "en_title": "Product analytics",
+      "en_desc": "Pulseboard: a product-analytics SaaS site with a painted meadow hero and a live product mock in the grass, plus features with working funnel, retention and alert demos, pricing calculator, docs, changelog, status page, sign up and log in.",
+      "vi_desc": "Nền tảng phân tích sản phẩm với biểu đồ tương tác trực tiếp ngay trên trang giới thiệu.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter",
+        "Plus Jakarta Sans",
+        "JetBrains Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "retirement-advisor",
+      "cat": "business",
+      "en_brand": "Northbound Wealth",
+      "vi_brand": "Cố Vấn Tài Chính Thịnh Vượng",
+      "en_title": "Northbound Wealth",
+      "en_desc": "A pen-and-ink retirement planning firm site: centred serif hero over a lake landscape with drifting clouds and a balloon, an illustrative retirement calculator, services and fees, advisor team with bios, articles with filters, and a schedule-a-meeting form with live time slots.",
+      "vi_desc": "Tư vấn hoạch định tài chính & đầu tư hưu trí phong cách minh họa nét mực tinh tế.",
+      "mood": "mixed",
+      "fonts": [
+        "Instrument Serif",
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "retro-terminal",
+      "cat": "business",
+      "en_brand": "Retro Terminal",
+      "vi_brand": "Trợ Lý Lập Trình Dòng Lệnh",
+      "en_title": "Retro terminal",
+      "en_desc": "Orange CRT product site for a coding agent: a working terminal home with arrow-key selling points, ASCII art and a command prompt (help, pricing, docs, about), plus docs, pricing with sign-up, changelog, shortcut overlay, three phosphor colours and an effects switch.",
+      "vi_desc": "Trang sản phẩm lập trình phong cách màn hình CRT retro cam, chạy lệnh ngay trên trang chủ.",
+      "mood": "mixed",
+      "fonts": [
+        "VT323"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "saas-landing",
+      "cat": "business",
+      "en_brand": "SaaS Landing",
+      "vi_brand": "Giải Pháp Phần Mềm Doanh Nghiệp",
+      "en_title": "Landing page",
+      "en_desc": "A warm, animated marketing page with a live product mock, feature bento, pricing, FAQ and a demo email form.",
+      "vi_desc": "Landing page phần mềm B2B mượt mà, giao diện mẫu tương tác, bảng giá & câu hỏi thường gặp.",
+      "mood": "mixed",
+      "fonts": [
+        "Google Sans"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "team-platform",
+      "cat": "business",
+      "en_brand": "Branchwork",
+      "vi_brand": "Cổng Kết Nối Nhân Sự Nội Bộ",
+      "en_title": "Team platform",
+      "en_desc": "Branchwork: an employee-app SaaS site with a live isometric line-art hero, a product page with a working org chart, team directory, news feed, chat, checklists and pulse survey, an ROI calculator, customer stories, integrations, pricing and demo booking.",
+      "vi_desc": "Ứng dụng nội bộ doanh nghiệp, sơ đồ tổ chức tương tác & danh bạ nhân sự.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight",
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "voice-dictation",
+      "cat": "business",
+      "en_brand": "Murmur",
+      "vi_brand": "Chuyển Giọng Nói Thành Văn Bản",
+      "en_title": "Murmur",
+      "en_desc": "A cream voice-to-text app site with a serif hero where rambling speech loops into a waveform and comes out as clean text. Includes a live dictation demo with tones and history, platform showcase, use cases, pricing with trial modal, download and changelog.",
+      "vi_desc": "Website ứng dụng chuyển giọng nói AI, hiệu ứng sóng âm trực quan thành chữ sạch.",
+      "mood": "mixed",
+      "fonts": [
+        "EB Garamond",
+        "Figtree",
+        "JetBrains Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "waitlist",
+      "cat": "business",
+      "en_brand": "Waitlist",
+      "vi_brand": "Trang Đăng Ký Ra Mắt Sản Phẩm",
+      "en_title": "Waitlist",
+      "en_desc": "Coming-soon page with a working waitlist: email capture into D1, queue position, referral boosts, a status page and an owner admin view.",
+      "vi_desc": "Trang pre-launch thu thập danh sách chờ, xếp hạng thứ tự & cơ chế giới thiệu bạn bè.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "ai-study-assistant",
+      "cat": "education",
+      "en_brand": "Cramly",
+      "vi_brand": "Trợ Lý Ôn Thi AI",
+      "en_title": "AI study assistant",
+      "en_desc": "Cramly: neon-green AI study assistant with a glass file-stack hero landing page, plus a working demo app: upload library, a scripted tutor that cites page numbers, spaced-repetition flashcards and practice quizzes. No model calls.",
+      "vi_desc": "Công cụ hỗ trợ học tập bằng AI tông xanh neon hiện đại kèm giao diện app demo.",
+      "mood": "mixed",
+      "fonts": [
+        "Albert Sans",
+        "JetBrains Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "charity-impact",
+      "cat": "education",
+      "en_brand": "Brightwater Fund",
+      "vi_brand": "Quỹ Cộng Đồng Nước Trong",
+      "en_title": "Charity impact",
+      "en_desc": "Brightwater Fund: a bold nonprofit site with a split photo-and-orange campaign hero, impact stats, campaigns with live progress, a three-step demo donate flow (one-time or monthly, no payment), donor history, impact report, stories and volunteer forms.",
+      "vi_desc": "Website quỹ thiện nguyện, chỉ số tác động minh bạch, chiến dịch live & luồng quyên góp 3 bước.",
+      "mood": "mixed",
+      "fonts": [
+        "Poppins"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "climate-story",
+      "cat": "education",
+      "en_brand": "Thawline",
+      "vi_brand": "Dữ Liệu Khí Hậu Trực Quan",
+      "en_title": "Climate data story",
+      "en_desc": "Thawline: a scroll-driven environmental data story with a framed charcoal-portrait hero, four chapters of scrollytelling SVG charts, a methodology page, a data explorer with CSV download, a field-notes journal and a take-action page.",
+      "vi_desc": "Trang kể chuyện dữ liệu cuộn trang (scrollytelling) với biểu đồ SVG & xuất CSV.",
+      "mood": "mixed",
+      "fonts": [
+        "Instrument Sans",
+        "Instrument Serif"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "conservation",
+      "cat": "education",
+      "en_brand": "Canopy Trust",
+      "vi_brand": "Quỹ Bảo Tồn Rừng Xanh",
+      "en_title": "Conservation",
+      "en_desc": "Canopy Trust: a forest and wildlife conservation charity site with a photo carousel hero, expanding impact panels, a project map of protected areas, species profiles, a certified-products finder, a demo adopt-an-acre flow, membership and research reports.",
+      "vi_desc": "Tổ chức bảo tồn thiên nhiên, bản đồ khu bảo tồn, hồ sơ loài & báo cáo nghiên cứu.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight",
+        "Inter",
+        "Caveat Brush"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "course-platform",
+      "cat": "education",
+      "en_brand": "Coursekit",
+      "vi_brand": "Nền Tảng Đào Tạo Doanh Nghiệp",
+      "en_title": "Course platform",
+      "en_desc": "Coursekit: a B2B course platform site with a live hero product mock, a working drag-to-reorder course builder with live quiz codes and publish, creator analytics, a storefront designer with demo checkout, pricing with a fee calculator and integrations.",
+      "vi_desc": "Nền tảng xây dựng khóa học B2B, kéo thả cấu trúc bài giảng, quiz & tính phí.",
+      "mood": "mixed",
+      "fonts": [
+        "Figtree",
+        "Outfit",
+        "JetBrains Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "e-learning",
+      "cat": "education",
+      "en_brand": "Brightpath Academy",
+      "vi_brand": "Học Viện Trực Tuyến Sáng Tạo",
+      "en_title": "Online school",
+      "en_desc": "Brightpath Academy: a playful dark online-school site with glossy 3D shapes over a blackboard hero, a programme finder, programme pages with curriculum, intakes and a fees calculator, admissions, a five-step application, and a student hub with timetable and grades.",
+      "vi_desc": "Trường học trực tuyến với khối 3D sống động, tìm chương trình học, tính học phí & đăng ký 5 bước.",
+      "mood": "mixed",
+      "fonts": [
+        "Poppins",
+        "Caveat"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "fundraising",
+      "cat": "education",
+      "en_brand": "Raiseright",
+      "vi_brand": "Nền Tảng Gây Quỹ Minh Bạch",
+      "en_title": "Fundraising platform",
+      "en_desc": "Raiseright: a peer-to-peer fundraising platform with a photo hero, browse with search and cause filters, a start-a-fundraiser wizard, fundraiser pages with goal progress, updates and donor wall, a demo donate flow (no payment), teams, leaderboard and dashboard.",
+      "vi_desc": "Nền tảng gây quỹ cộng đồng, lọc chiến dịch, bảng xếp hạng & tạo chiến dịch mới.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter",
+        "Urbanist"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "language-school",
+      "cat": "education",
+      "en_brand": "Lingotree",
+      "vi_brand": "Trung Tâm Ngoại Ngữ Cây Xanh",
+      "en_title": "Language school",
+      "en_desc": "Lingotree: a playful lilac language-school site with a giant sticker wordmark, draggable hero tags, course catalogue and pages, teachers, pricing, a scored placement test, three-step free-trial booking and a My lessons page.",
+      "vi_desc": "Website trung tâm ngoại ngữ sinh động, thẻ tag kéo thả, danh mục khóa học & đội ngũ giáo viên.",
+      "mood": "mixed",
+      "fonts": [
+        "Space Grotesk"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "nonprofit",
+      "cat": "education",
+      "en_brand": "Common Ground",
+      "vi_brand": "Mái Nhà Chung Cộng Đồng",
+      "en_title": "Community non-profit",
+      "en_desc": "Common Ground: a minimal, community-led non-profit on near-black with a teal glow: programmes, a local chapters map, volunteer shifts and events with sign-up, start-a-chapter applications, an annual report, resources library and newsletter archive.",
+      "vi_desc": "Tổ chức phi lợi nhuận tối giản nền tối ánh cyan, bản đồ chi nhánh & đăng ký tình nguyện.",
+      "mood": "mixed",
+      "fonts": [
+        "Lato"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "online-courses",
+      "cat": "education",
+      "en_brand": "Skillharbor",
+      "vi_brand": "Bến Đỗ Kỹ Năng Số",
+      "en_title": "Online courses",
+      "en_desc": "Skillharbor: a self-paced course marketplace with a photo hero, filterable catalogue, course pages with curriculum previews and reviews, cart and demo checkout, My learning with progress, a lesson player with notes and quizzes, and certificates.",
+      "vi_desc": "Chợ khóa học trực tuyến, bộ lọc chủ đề, xem trước giáo trình & đánh giá học viên.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter",
+        "Inter Tight"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "recycling-campaign",
+      "cat": "education",
+      "en_brand": "Loopwise",
+      "vi_brand": "Chiến Dịch Tái Chế Xanh",
+      "en_title": "Recycling campaign",
+      "en_desc": "Loopwise: a playful recycling campaign site with a speckled serif hero over an open bin, a drag-and-drop sorting game, what-goes-where search, collection days by postcode with calendar export, a drop-off map, a household pledge and school resources.",
+      "vi_desc": "Trang chiến dịch môi trường có mini-game kéo thả phân loại rác cực vui mắt.",
+      "mood": "mixed",
+      "fonts": [
+        "Archivo",
+        "Fraunces"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "study",
+      "cat": "education",
+      "en_brand": "Study App",
+      "vi_brand": "Thẻ Ghi Nhớ Học Nhanh",
+      "en_title": "Study app",
+      "en_desc": "Decks and flashcards with learn and match modes, mastery tracking, streaks and progress, per user.",
+      "vi_desc": "Ứng dụng học bằng flashcard có chế độ ghép thẻ, theo dõi tiến độ & chuỗi ngày học.",
+      "mood": "mixed",
+      "fonts": [],
+      "top_suggested": false
+    },
+    {
+      "id": "study-planner",
+      "cat": "education",
+      "en_brand": "Study Planner",
+      "vi_brand": "Lịch Ôn Thi Thông Minh",
+      "en_title": "Study planner",
+      "en_desc": "Plan for a test and spread study sessions across the days before it: drag between days, focus timer, week and month views, progress stats, saved in this browser.",
+      "vi_desc": "Ứng dụng lập lịch ôn thi, kéo thả buổi học theo ngày/tuần & đồng hồ tập trung Pomodoro.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "ai-chat",
+      "cat": "webapps",
+      "en_brand": "AI Chat",
+      "vi_brand": "Trợ Lý Hỏi Đáp AI",
+      "en_title": "AI chat",
+      "en_desc": "A chat assistant on the Freebuff API: conversations, streamed Markdown replies, a model picker and a daily limit, per user. Bring your own API key.",
+      "vi_desc": "Giao diện chatbot AI hiển thị Markdown mượt mà, chọn mô hình & quản lý hội thoại.",
+      "mood": "mixed",
+      "fonts": [],
+      "top_suggested": false
+    },
+    {
+      "id": "baby-tracker",
+      "cat": "webapps",
+      "en_brand": "Nestling",
+      "vi_brand": "Nhật Ký Chăm Bé Yêu",
+      "en_title": "Nestling",
+      "en_desc": "A free baby tracker for newborns: a cream-and-plum landing page with a live phone demo, sign-in-free onboarding, feed, sleep, diaper and pumping logs with live timers, a 24-hour timeline history with CSV import and export, pricing and a searchable FAQ.",
+      "vi_desc": "Ứng dụng theo dõi giấc ngủ, cữ ăn của trẻ sơ sinh kèm mô phỏng giao diện điện thoại.",
+      "mood": "mixed",
+      "fonts": [
+        "Figtree"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "bedwars-lite",
+      "cat": "webapps",
+      "en_brand": "Voxel Bed Wars",
+      "vi_brand": "Game Chiến Thuật Đảo Bay 3D",
+      "en_title": "Voxel bed wars (simple)",
+      "en_desc": "A small voxel bed-wars game against bots, all in the page: team islands over the void, beds to protect, building, melee with crits and sprint knockback, an iron shop and three bot levels.",
+      "vi_desc": "Mini-game 3D voxel chạy trực tiếp trên trình duyệt với bot thông minh.",
+      "mood": "mixed",
+      "fonts": [],
+      "top_suggested": false
+    },
+    {
+      "id": "blank-website",
+      "cat": "webapps",
+      "en_brand": "Blank Website",
+      "vi_brand": "Khung Website Tối Giản",
+      "en_title": "Blank website",
+      "en_desc": "A clean page for your next website. Add your content, preview it live and publish with Freebuff.",
+      "vi_desc": "Khung nền sạch tối giản sẵn sàng tùy biến theo yêu cầu riêng.",
+      "mood": "mixed",
+      "fonts": [],
+      "top_suggested": false
+    },
+    {
+      "id": "bookmark-library",
+      "cat": "webapps",
+      "en_brand": "Keepsake",
+      "vi_brand": "Kho Lưu Trữ Liên Kết",
+      "en_title": "Keepsake",
+      "en_desc": "Off-white bookmark library with a lime-highlight hero and a live search demo, plus a working app: save links with a line of why, tags, collections, item pages and plain-sentence search that turns dates, tags and collections into chips. Pricing and waitlist included.",
+      "vi_desc": "Ứng dụng lưu trữ bookmark kèm ghi chú lý do lưu & tìm kiếm siêu nhanh.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Tight"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "bug-tracker",
+      "cat": "webapps",
+      "en_brand": "Triage",
+      "vi_brand": "Quản Lý Lỗi & Sprint Triage",
+      "en_title": "Bug tracker",
+      "en_desc": "Triage: a dark bug tracker with a landing page and a working app: grouped issue list, board, command palette, inbox and insights. Saves in this browser.",
+      "vi_desc": "Ứng dụng quản lý lỗi phần mềm nền tối, danh sách nhóm, bảng Kanban & command palette.",
+      "mood": "mixed",
+      "fonts": [
+        "Geist",
+        "Geist Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "chess",
+      "cat": "webapps",
+      "en_brand": "Chess Room",
+      "vi_brand": "Cờ Vua Trực Tuyến",
+      "en_title": "Chess",
+      "en_desc": "A quiet multiplayer chess room with guest games, private invitations, clocks, a practice opponent and Freebuff account stats.",
+      "vi_desc": "Phòng chơi cờ vua trực tuyến giao diện tĩnh lặng, đồng hồ đếm giờ & đấu với máy.",
+      "mood": "light",
+      "fonts": [
+        "DM Sans Variable",
+        "Lora Variable"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "coding-assessment",
+      "cat": "webapps",
+      "en_brand": "Codetrial",
+      "vi_brand": "Đánh Giá Năng Lực Lập Trình",
+      "en_title": "Coding assessment",
+      "en_desc": "Codetrial: dark teal technical-hiring SaaS with a working product: a timed challenge with an in-browser editor, tests run in a Web Worker and a scripted pair assistant, candidate reports with code playback, a question library and assessment builder.",
+      "vi_desc": "Nền tảng thi thử lập trình trực tuyến có trình soạn thảo code & chấm bài ngay trên trình duyệt.",
+      "mood": "mixed",
+      "fonts": [
+        "Jost",
+        "Caveat",
+        "JetBrains Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "coil",
+      "cat": "webapps",
+      "en_brand": "Coil",
+      "vi_brand": "Rắn Săn Mồi Đa Người Chơi",
+      "en_title": "Coil",
+      "en_desc": "A polished multiplayer snake arena with guest play, six colors and smooth mouse, keyboard and touch controls. Runs on its own Cloudflare Durable Object game server.",
+      "vi_desc": "Mini-game rắn săn mồi điều khiển mượt bằng chuột, bàn phím & cảm ứng.",
+      "mood": "mixed",
+      "fonts": [
+        "DM Sans Variable",
+        "Space Grotesk Variable"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "crm",
+      "cat": "webapps",
+      "en_brand": "CRM App",
+      "vi_brand": "Quản Lý Khách Hàng & Deal CRM",
+      "en_title": "CRM",
+      "en_desc": "Contacts, companies, a drag-and-drop deal board, tasks, notes and files, scoped to the signed-in user.",
+      "vi_desc": "Ứng dụng CRM kéo thả bảng Kanban deal, quản lý công ty, liên hệ, ghi chú & công việc.",
+      "mood": "mixed",
+      "fonts": [],
+      "top_suggested": false
+    },
+    {
+      "id": "crosscut",
+      "cat": "webapps",
+      "en_brand": "Crosscut",
+      "vi_brand": "Game 3D Voxel Bắn Súng",
+      "en_title": "Crosscut",
+      "en_desc": "A solo voxel shooter with five bots, rifle spray, fast knife movement and bunny hopping. Runs on Freebuff Sites with browser-local records.",
+      "vi_desc": "Trải nghiệm WebGL 3D mượt mà ngay trên trình duyệt không cần cài đặt.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter Variable",
+        "Space Grotesk Variable"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "customer-health",
+      "cat": "webapps",
+      "en_brand": "Customer Health",
+      "vi_brand": "Theo Dõi Sức Khỏe Khách Hàng",
+      "en_title": "Customer health",
+      "en_desc": "Customer-success dashboard: ARR-at-risk KPIs, a beeswarm of accounts by health with a draggable risk line, watchlist, renewals, playbooks and live score weights. Uses sample accounts and browser-local data.",
+      "vi_desc": "Dashboard CSKH trực quan hóa KPI ARR rủi ro, biểu đồ điểm sức khỏe & danh sách gia hạn.",
+      "mood": "dark",
+      "fonts": [
+        "Newsreader",
+        "IBM Plex Mono",
+        "Inter"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "desk-booking",
+      "cat": "webapps",
+      "en_brand": "Desk Booking",
+      "vi_brand": "Đặt Bàn & Phòng Họp Văn Phòng",
+      "en_title": "Desk booking",
+      "en_desc": "Hybrid-office landing page plus an app to book desks on a floor map, meeting rooms, parking and lockers, check in and plan your week. Demo bookings stay in this browser.",
+      "vi_desc": "Hệ thống đặt chỗ ngồi văn phòng lai trên sơ đồ mặt bằng, đặt phòng họp & check-in.",
+      "mood": "mixed",
+      "fonts": [
+        "Plus Jakarta Sans"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "flappy-bird",
+      "cat": "webapps",
+      "en_brand": "Flappy Bird",
+      "vi_brand": "Game Bay Vượt Chướng Ngại",
+      "en_title": "Flappy Bird",
+      "en_desc": "An illustrated arcade game with responsive flight physics, anonymous play, and a verified leaderboard with optional Freebuff sign-in.",
+      "vi_desc": "Mini-game đồ họa minh họa mượt mà kèm bảng xếp hạng điểm số.",
+      "mood": "mixed",
+      "fonts": [
+        "DM Sans Variable",
+        "Fraunces Variable"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "indie-game",
+      "cat": "webapps",
+      "en_brand": "Look Out Below",
+      "vi_brand": "Trang Giới Thiệu Game Độc Lập",
+      "en_title": "Look Out Below",
+      "en_desc": "A hand-drawn, monochrome indie game site with a doodle-crowd title screen and an eyeball wordmark, a playable canvas mini-game with keyboard and touch controls and saved scores, a tutorial, an unlockable character gallery, a press kit with key requests, and a devlog.",
+      "vi_desc": "Website giới thiệu game nét vẽ tay độc đáo tích hợp mini-game chơi thử ngay trên trang.",
+      "mood": "mixed",
+      "fonts": [
+        "Londrina Solid",
+        "Nunito"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "json-api",
+      "cat": "webapps",
+      "en_brand": "API Service",
+      "vi_brand": "Cổng Kiểm Thử API Trực Quan",
+      "en_title": "API service",
+      "en_desc": "A backend for your app, with JSON endpoints, input validation, health checks and an interactive explorer. Ready to publish with Freebuff.",
+      "vi_desc": "Trang tài liệu & kiểm thử trực quan các điểm cuối JSON API.",
+      "mood": "mixed",
+      "fonts": [],
+      "top_suggested": false
+    },
+    {
+      "id": "moodboard",
+      "cat": "webapps",
+      "en_brand": "Moodboard",
+      "vi_brand": "Bảng Ý Tưởng Thiết Kế Vô Hạn",
+      "en_title": "Moodboard",
+      "en_desc": "Infinite-canvas moodboard: drop or paste images, notes, text and extracted palettes; snap, resize, rotate, present and export. Saves in the browser.",
+      "vi_desc": "Canvas vô hạn kéo thả ảnh, ghi chú, tự trích xuất bảng màu & trình chiếu ý tưởng.",
+      "mood": "mixed",
+      "fonts": [
+        "Google Sans"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "newsletter-platform",
+      "cat": "webapps",
+      "en_brand": "Inkwell",
+      "vi_brand": "Nền Tảng Bản Tin Email",
+      "en_title": "Inkwell",
+      "en_desc": "Dark newsletter platform site with an all-caps pink hero and a layered product collage, plus a working block editor, a templates gallery that loads into the editor, an analytics dashboard on a Worker API, monetization with payouts and offers, and pricing with a subscriber slider.",
+      "vi_desc": "Công cụ tạo & gửi bản tin email kèm trình soạn thảo khối và kho mẫu có sẵn.",
+      "mood": "mixed",
+      "fonts": [
+        "Archivo",
+        "DM Sans",
+        "Fraunces"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "orbit",
+      "cat": "webapps",
+      "en_brand": "Orbit",
+      "vi_brand": "Đấu Trường Tế Bào Tương Tác",
+      "en_title": "Orbit",
+      "en_desc": "A pastel multiplayer cell arena with guest rooms, skins and optional Freebuff sign-in. Runs on its own Cloudflare game server.",
+      "vi_desc": "Mini-game đấu trường màu pastel tương tác mượt trên trình duyệt.",
+      "mood": "light",
+      "fonts": [
+        "DM Sans Variable"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "screen-recorder",
+      "cat": "webapps",
+      "en_brand": "Clipwise",
+      "vi_brand": "Ghi Hình Màn Hình Chia Sẻ Nhanh",
+      "en_title": "Clipwise",
+      "en_desc": "Clipwise: a warm near-black screen-recording site and app. A recording library with playlists and a simulated recorder, share pages with a player, transcript and timestamped comments, an agent terminal, integrations, pricing and download.",
+      "vi_desc": "Thư viện video hướng dẫn & mô phỏng quay màn hình chia sẻ nhanh cho đội nhóm.",
+      "mood": "mixed",
+      "fonts": [
+        "Inter",
+        "Inter Tight",
+        "JetBrains Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "tasks",
+      "cat": "webapps",
+      "en_brand": "Tasky",
+      "vi_brand": "Quản Lý Công Việc Cá Nhân",
+      "en_title": "Tasky",
+      "en_desc": "A calm to-do app over a landscape: smart lists, due dates, subtasks, repeats, tags, drag to reorder and a command palette, saved in the browser.",
+      "vi_desc": "Ứng dụng quản lý việc cần làm nhẹ nhàng, danh sách thông minh, việc con & kéo thả sắp xếp.",
+      "mood": "mixed",
+      "fonts": [
+        "Nunito Sans"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "usage-billing",
+      "cat": "webapps",
+      "en_brand": "Meterly",
+      "vi_brand": "Tính Cước Sử Dụng AI & SaaS",
+      "en_title": "Meterly",
+      "en_desc": "Near-black monochrome site for usage-based billing for AI companies, with a live product card in a satin photo hero, plus a working dashboard (revenue, usage meters, customers), pricing with a bill estimator, a docs quickstart with an API console, and a changelog.",
+      "vi_desc": "Website & dashboard tính phí theo lưu lượng cho doanh nghiệp công nghệ.",
+      "mood": "mixed",
+      "fonts": [
+        "Geist",
+        "Geist Mono"
+      ],
+      "top_suggested": false
+    },
+    {
+      "id": "web-app",
+      "cat": "webapps",
+      "en_brand": "Web App Starter",
+      "vi_brand": "Ứng Dụng Ghi Chú Cá Nhân",
+      "en_title": "Web app",
+      "en_desc": "A small app with accounts and saved data. Start with a personal notes workspace, then build your own product. Publishes with Freebuff.",
+      "vi_desc": "Không gian ghi chú cá nhân gọn nhẹ, lưu dữ liệu & phân loại nhanh.",
+      "mood": "mixed",
+      "fonts": [],
+      "top_suggested": false
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+@import 'tailwindcss';
+
+/*
+  Design tokens for Assembly. Every colour, font, radius, shadow and motion
+  value the site uses is declared here and documented live at /styleguide.
+  The palette is poster-loud: forest green, candy pink, tangerine, lime and
+  cobalt on white and midnight. Text-bearing variants (-ink) are darkened so
+  body copy passes WCAG AA; the bright values are for fills and display type.
+*/
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Anton', 'Impact', 'Arial Narrow', ui-sans-serif, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --font-logo: 'Archivo', 'Arial Black', ui-sans-serif, sans-serif;
+
+  --color-forest: #0f4d32;
+  --color-forest-2: #0b3d27;
+  --color-forest-line: #1f6545;
+  --color-pink: #f7a8ec;
+  --color-pink-soft: #fcd9f6;
+  --color-pink-ink: #a3238f;
+  --color-tangerine: #ff7a45;
+  --color-tangerine-ink: #b23f0d;
+  --color-lime: #c6f135;
+  --color-lime-ink: #4a6b00;
+  --color-cobalt: #1f2fd8;
+  --color-cobalt-2: #1622a8;
+  --color-midnight: #060818;
+  --color-midnight-2: #12152b;
+  --color-midnight-line: rgb(255 255 255 / 0.14);
+  --color-paper: #ffffff;
+  --color-cloud: #f3f1ec;
+  --color-line: #e2dfd8;
+  --color-ink: #0a0a14;
+  --color-muted: #55566a;
+  --color-on-dark-muted: #b9bccb;
+  --color-danger: #c4122f;
+  --color-success: #12784a;
+
+  --text-2xs: 0.6875rem;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 0 rgb(10 10 20 / 0.06), 0 18px 40px -24px rgb(10 10 20 / 0.45);
+  --shadow-pop: 6px 6px 0 0 var(--color-ink);
+  --shadow-pop-sm: 3px 3px 0 0 var(--color-ink);
+  --shadow-float: 0 2px 8px rgb(0 0 0 / 0.12), 0 40px 80px -30px rgb(0 0 0 / 0.55);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 160ms;
+  --duration-base: 320ms;
+  --duration-slow: 700ms;
+  --duration-marquee: 38s;
+
+  --animate-marquee: marquee var(--duration-marquee) linear infinite;
+  --animate-spin-slow: spin 24s linear infinite;
+  --animate-fade-up: fade-up var(--duration-slow) var(--ease-out-soft) both;
+  --animate-pop-in: pop-in 520ms var(--ease-spring) both;
+  --animate-wiggle: wiggle 2.8s ease-in-out infinite;
+  --animate-shimmer: shimmer 1.4s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes pop-in {
+    from {
+      opacity: 0;
+      transform: scale(0.6) rotate(-14deg);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) rotate(var(--rot, 0deg));
+    }
+  }
+  @keyframes wiggle {
+    0%,
+    100% {
+      transform: rotate(var(--rot, 0deg));
+    }
+    50% {
+      transform: rotate(calc(var(--rot, 0deg) + 4deg));
+    }
+  }
+  @keyframes shimmer {
+    from {
+      background-position: -200% 0;
+    }
+    to {
+      background-position: 200% 0;
+    }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-lime);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-cobalt);
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible,
+  .on-dark:focus-visible {
+    outline-color: var(--color-lime);
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+  img {
+    max-width: 100%;
+  }
+}
+
+@layer components {
+  /* Graph-paper texture used on every forest panel. */
+  .grid-paper {
+    background-color: var(--color-forest);
+    background-image: linear-gradient(var(--color-forest-line) 1px, transparent 1px), linear-gradient(90deg, var(--color-forest-line) 1px, transparent 1px);
+    background-size: 22px 22px;
+    background-position: -1px -1px;
+  }
+  .grid-paper-orange {
+    background-color: var(--color-tangerine);
+    background-image: linear-gradient(rgb(255 255 255 / 0.18) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.18) 1px, transparent 1px);
+    background-size: 14px 14px;
+  }
+  /* Film grain over display type and panels. */
+  .grain {
+    position: relative;
+    isolation: isolate;
+  }
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.14;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    z-index: 1;
+  }
+  .display {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    line-height: 0.86;
+    letter-spacing: -0.005em;
+    font-weight: 400;
+  }
+  /* Postage-stamp perforated edge (radial dots cut out of the border). */
+  .stamp {
+    --r: 6px;
+    -webkit-mask:
+      radial-gradient(var(--r), #0000 98%, #000) round calc(-1.5 * var(--r)) calc(-1.5 * var(--r)) / calc(3 * var(--r)) calc(3 * var(--r)),
+      linear-gradient(#000 0 0) no-repeat 50% / calc(100% - 3 * var(--r)) calc(100% - 3 * var(--r));
+    mask:
+      radial-gradient(var(--r), #0000 98%, #000) round calc(-1.5 * var(--r)) calc(-1.5 * var(--r)) / calc(3 * var(--r)) calc(3 * var(--r)),
+      linear-gradient(#000 0 0) no-repeat 50% / calc(100% - 3 * var(--r)) calc(100% - 3 * var(--r));
+  }
+  /* Ticket with two semicircle notches on the perforation line. */
+  .ticket {
+    --notch: 15px;
+    --cut: 72%;
+    -webkit-mask:
+      radial-gradient(circle var(--notch) at var(--cut) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+      radial-gradient(circle var(--notch) at var(--cut) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+    mask:
+      radial-gradient(circle var(--notch) at var(--cut) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+      radial-gradient(circle var(--notch) at var(--cut) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+  }
+  @media (max-width: 767px) {
+    .ticket {
+      -webkit-mask: none;
+      mask: none;
+    }
+  }
+  .skeleton {
+    background: linear-gradient(90deg, var(--color-cloud) 0%, #fff 50%, var(--color-cloud) 100%) 0 0 / 200% 100%;
+    animation: var(--animate-shimmer);
+  }
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}

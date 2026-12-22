@@ -1,0 +1,226 @@
+[
+  {
+    "slug": "luxury-hotel",
+    "file": "hero.webp",
+    "refs": ["D:\\Claude data\\work\\2026-12_freebuff-demo-showcase\\asset_refs\\tadung_chudong_ref.jpg"],
+    "prompt": "Luxury serene architectural editorial photograph inspired by the Ta Dung Lake view in the reference image: a young Vietnamese woman with dark hair in a neat bun wearing a white waffle robe, seen purely from behind relaxing waist-deep in a tranquil heated infinity pool, gazing out across the breathtaking Ta Dung Lake in Dak Nong Vietnam dotted with dozens of lush green emerald islets and soft morning highland mist at golden sunrise, calm ripples, ultra-luxury boutique resort aesthetic."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "exterior.webp",
+    "refs": ["D:\\Claude data\\work\\2026-12_freebuff-demo-showcase\\asset_refs\\tadung_chudong_ref.jpg"],
+    "prompt": "Architectural photograph of minimalist warm timber and glass hilltop bungalows of Ta Dung Topview Homestay perched on a lush green slope in Dak Nong Vietnam overlooking Ta Dung Lake with dozens of small green islands below in golden afternoon sunlight, tropical highland gardens and stone pathway."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "pool-terrace.webp",
+    "refs": ["D:\\Claude data\\work\\2026-12_freebuff-demo-showcase\\asset_refs\\tadung_chudong_ref.jpg"],
+    "prompt": "Wide architectural shot of an empty infinity swimming pool deck with teak sun loungers and natural stone border overlooking the vast emerald waters and 40 green islets of Ta Dung Lake in Dak Nong Vietnam at golden hour, warm highland clouds reflecting on calm turquoise pool water."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "terrace.webp",
+    "prompt": "Private wooden balcony terrace of a highland homestay bungalow overlooking Ta Dung Lake Vietnam at sunrise, two rattan armchairs, a small wooden table with traditional Vietnamese phin drip coffee and fresh fruit, misty green mountain islands in the distance."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "hike.webp",
+    "prompt": "Two Vietnamese travelers hiking along a scenic misty pine forest ridge trail in Mang Den Central Highlands Vietnam at early morning sunrise, golden sunbeams piercing through tall pine trees and low highland fog, natural outdoor editorial photography."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "meadow.webp",
+    "prompt": "Expansive lush green highland hills and wildflower meadow overlooking terraced coffee plantations and misty valleys in Dak Nong and Da Lat Central Highlands Vietnam during soft morning golden light."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "ski.webp",
+    "prompt": "Two Vietnamese friends gliding peacefully on stand-up paddleboards and a wooden kayak across glassy emerald waters between lush green tree-covered islets on Ta Dung Lake Dak Nong Vietnam at sunrise, soft mist rising from the water."
+  },
+  {
+    "slug": "luxury-hotel",
+    "file": "snowshoe.webp",
+    "prompt": "Small group of Vietnamese nature explorers trekking along a wooden footbridge beside the majestic Lieng Ai waterfall cascading over mossy volcanic rocks inside a lush green tropical rainforest in Central Highlands Vietnam."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "hero.webp",
+    "sky_cutout_target": "hero-front.webp",
+    "prompt": "Iconic dramatic landscape photograph of Ta Xua Dinosaur Spine (Song Lung Khung Long) in northern Vietnam: a sharp, sculptural emerald-green mountain ridge and dramatic mountain peaks rising prominently in the center-lower two-thirds against a completely clean, clear, cloudless pale golden-blue sunrise sky in the upper third, thin white cloud wisps tucked low in the deep valleys only, crisp high-contrast mountain ridgeline silhouette against clean sky."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "abu-simbel.webp",
+    "prompt": "Majestic wide shot of Lieng Ai Waterfall in Central Highlands Vietnam plunging powerfully down stepped basalt cliffs surrounded by vibrant green rainforest mist and golden sunlight."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "balloons.webp",
+    "prompt": "Breathtaking sunrise over a vast white sea of clouds blanketing rolling green pine valleys of Da Lat and Cau Dat highlands in Vietnam, warm amber morning rays illuminating distant hilltops."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "cairo.webp",
+    "prompt": "Atmospheric twilight photograph of Hoi An Ancient Town Vietnam with ochre heritage shophouses, wooden tiled roofs, warm glowing silk lanterns reflected in the tranquil Thu Bon river."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "camel.webp",
+    "prompt": "Vertical editorial adventure photo of three Vietnamese trekkers with technical hiking backpacks walking single-file along a mossy pine forest ridge trail in Mang Den Vietnam with mist swirling around tall trees."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "dahabiya.webp",
+    "prompt": "Boutique dark-wood Indochine sailing boat cruising calmly through emerald waters surrounded by towering limestone karsts in Lan Ha Bay and Ha Long Bay Vietnam at soft golden afternoon."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "dunes.webp",
+    "prompt": "Sweeping wind-rippled golden and terracotta sand dunes of Mui Ne Vietnam at late afternoon golden hour with dramatic long shadows and clear coastal sky."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "felucca.webp",
+    "prompt": "Traditional wooden sampan boats gliding along the glassy emerald Ngo Dong river framed by dramatic lush green limestone cliffs in Trang An Ninh Binh Vietnam in serene morning light."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "philae.webp",
+    "prompt": "Sweeping dramatic view of Ma Pi Leng mountain pass in Ha Giang Vietnam with towering jagged limestone canyons dropping steeply down to the vibrant emerald Nho Que River."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "red-sea.webp",
+    "prompt": "High-angle editorial photograph of crystal-clear turquoise waters, vibrant coral shallows, white sand beach and leaning coconut palms at Hon Mong Tay island in Phu Quoc Vietnam."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "temple.webp",
+    "prompt": "Vertical breathtaking photograph looking up inside a colossal limestone cavern in Phong Nha Son Doong Vietnam where a dramatic shaft of golden sunlight pours through a sinkhole onto lush underground jungle."
+  },
+  {
+    "slug": "tour-operator",
+    "file": "white-desert.webp",
+    "prompt": "Golden autumn terraced rice fields curving gracefully down steep misty mountainsides in Mu Cang Chai northwest Vietnam at soft sunrise light."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "hero-bride.webp",
+    "prompt": "Fine-art editorial vertical portrait of a graceful young Vietnamese bride in a flowing ivory silk wedding gown holding a delicate bouquet of white phalaenopsis orchids in a sunlit Da Lat pine garden villa, soft film grain aesthetic."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "planner-portrait.webp",
+    "prompt": "Warm natural-light editorial portrait of a poised 30-year-old Vietnamese female wedding planner wearing an oatmeal linen blazer, smiling softly while arranging floral moodboard swatches on a sunlit wooden studio table in Saigon."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "w-dance.webp",
+    "prompt": "Romantic candid wide photograph of a joyful Vietnamese bride and groom sharing their first dance under warm fairy string lights at an intimate outdoor garden wedding reception in Da Lat Vietnam at dusk."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "w-embrace.webp",
+    "prompt": "Intimate fine-art square portrait of a young Vietnamese wedding couple embracing tenderly in a sunlit tropical courtyard, bride in sleek modern satin gown and groom in tailored dark charcoal suit, warm golden hour glow."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "w-friends.webp",
+    "prompt": "Joyful candid wide photograph of a Vietnamese bride and groom laughing surrounded by stylish Vietnamese bridesmaids in champagne silk dresses and groomsmen raising glasses during an outdoor twilight celebration in Vietnam."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "w-kiss.webp",
+    "prompt": "Elegant vertical editorial photograph of a Vietnamese bride and groom wearing refined modern crimson and ivory silk Ao Dai sharing a tender forehead touch beside a sunlit heritage wooden doorway in Ho Chi Minh City."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "w-vintage.webp",
+    "prompt": "Editorial vertical wedding photo of a stylish Vietnamese bride and groom standing happily beside a classic cream vintage convertible decorated with white garden roses on a leafy tree-lined Saigon boulevard."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "w-window.webp",
+    "prompt": "Serene vertical editorial portrait of a Vietnamese bride in an intricate lace wedding veil gazing softly beside tall antique wooden louvered window shutters bathed in soft morning light."
+  },
+  {
+    "slug": "wedding-planner",
+    "file": "w-buttonhole.webp",
+    "prompt": "Editorial close-up vertical photo of a Vietnamese bride gently pinning a fresh white floral boutonniere onto her Vietnamese groom's crisp cream linen jacket lapel during morning wedding preparations."
+  },
+  {
+    "slug": "yacht-rental",
+    "file": "dest-amalfi.webp",
+    "prompt": "Luxury travel aerial photograph of Ha Long Bay Vietnam with a sleek white motor yacht anchored in tranquil emerald water surrounded by majestic limestone karst islands at golden sunset."
+  },
+  {
+    "slug": "yacht-rental",
+    "file": "dest-caribbean.webp",
+    "prompt": "Editorial marine photograph of Phu Quoc Island southern archipelago Vietnam showing crystal turquoise lagoon water, powdery white sandbar and lush tropical green islets under bright blue sky."
+  },
+  {
+    "slug": "yacht-rental",
+    "file": "dest-croatia.webp",
+    "prompt": "Scenic coastal photograph of Ninh Van Bay in Nha Trang Vietnam featuring deep sapphire sea, smooth granite boulders, verdant mountain slopes and a luxury white catamaran anchored offshore."
+  },
+  {
+    "slug": "yacht-rental",
+    "file": "dest-cyclades.webp",
+    "prompt": "Panoramic sunny coastal shot of Lan Ha Bay near Cat Ba Island Vietnam with calm jade-green sea, secluded sandy coves nestled beneath dramatic green limestone islets."
+  },
+  {
+    "slug": "yacht-rental",
+    "file": "dest-gulf.webp",
+    "prompt": "Breathtaking coastal view of Vinh Hy Bay in Ninh Thuan Vietnam with crystal clear azure water, curved rocky cliffs and tranquil sheltered bay ideal for private yacht cruising."
+  },
+  {
+    "slug": "yacht-rental",
+    "file": "dest-riviera.webp",
+    "prompt": "Serene sunset coastal photograph of Con Dao Islands Vietnam showing pristine emerald bay waters, lush forested mountain ridge and calm ocean horizon."
+  },
+  {
+    "slug": "marathon",
+    "file": "hero-1.webp",
+    "prompt": "Dynamic wide editorial sports photograph of hundreds of energetic Vietnamese marathon runners in sleek red and white athletic singlets striding across the iconic white cable-stayed Ba Son Bridge in Ho Chi Minh City at golden sunrise, modern Saigon riverside skyline glowing in warm morning haze."
+  },
+  {
+    "slug": "marathon",
+    "file": "hero-2.webp",
+    "prompt": "Wide action sports photograph of smiling Vietnamese marathon runners running along a wide tree-lined downtown Ho Chi Minh City boulevard lined with historic French-colonial architecture in crisp early morning sunlight."
+  },
+  {
+    "slug": "marathon",
+    "file": "hero-3.webp",
+    "prompt": "Triumphant wide sports photograph of a joyful Vietnamese female marathon runner raising both arms in celebration as she crosses the finish line along the sunny Thu Thiem Saigon riverfront with cheering runners behind."
+  },
+  {
+    "slug": "marathon",
+    "file": "hero-4.webp",
+    "prompt": "Wide atmospheric pre-dawn photograph of enthusiastic Vietnamese runners of all ages stretching and smiling together at the start corral on a grand Ho Chi Minh City avenue as golden sunrise breaks over skyscrapers."
+  },
+  {
+    "slug": "marathon",
+    "file": "charity.webp",
+    "prompt": "Heartwarming candid photograph of a smiling group of Vietnamese community charity runners in matching bright red athletic shirts celebrating together after a morning run by Saigon River."
+  },
+  {
+    "slug": "marathon",
+    "file": "news-1.webp",
+    "prompt": "Vertical editorial sports portrait of a focused Vietnamese elite male marathon runner in crisp red running singlet mid-stride on a sunlit Ho Chi Minh City urban road with soft bokeh background."
+  },
+  {
+    "slug": "marathon",
+    "file": "news-2.webp",
+    "prompt": "Vertical candid lifestyle sports photo of three young Vietnamese running club friends hydrating and laughing together on a sunlit riverside park path in Ho Chi Minh City."
+  },
+  {
+    "slug": "marathon",
+    "file": "spectators.webp",
+    "prompt": "Joyful wide candid photograph of enthusiastic Vietnamese families and young spectators clapping and cheering loudly along metal barriers beside a sunlit Ho Chi Minh City marathon street."
+  },
+  {
+    "slug": "marathon",
+    "file": "volunteer.webp",
+    "prompt": "Warm documentary sports photograph of friendly smiling Vietnamese university volunteers handing paper water cups to passing marathon runners at an organized refreshment station in sunny Ho Chi Minh City."
+  }
+]

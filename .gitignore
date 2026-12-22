@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.wrangler/
+ultra_raw/
+asset_refs/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2720 @@
+[
+  {
+    "slug": "luxury-hotel",
+    "img_count": 17,
+    "img_total_mb": 3.61,
+    "imgs": [
+      {
+        "rel": "public/images/bath.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 229.0
+      },
+      {
+        "rel": "public/images/dining.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 133.5
+      },
+      {
+        "rel": "public/images/dish.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 170.9
+      },
+      {
+        "rel": "public/images/exterior.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 340.2
+      },
+      {
+        "rel": "public/images/hero.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 84.1
+      },
+      {
+        "rel": "public/images/hike.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 357.1
+      },
+      {
+        "rel": "public/images/meadow.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 175.5
+      },
+      {
+        "rel": "public/images/pool-terrace.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 115.3
+      },
+      {
+        "rel": "public/images/residence.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 245.6
+      },
+      {
+        "rel": "public/images/room-deluxe.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 191.7
+      },
+      {
+        "rel": "public/images/sauna.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 136.2
+      },
+      {
+        "rel": "public/images/ski.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 131.9
+      },
+      {
+        "rel": "public/images/snowshoe.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 325.9
+      },
+      {
+        "rel": "public/images/spa.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 235.4
+      },
+      {
+        "rel": "public/images/suite-chalet.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 322.4
+      },
+      {
+        "rel": "public/images/suite-panorama.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 229.6
+      },
+      {
+        "rel": "public/images/terrace.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 270.5
+      }
+    ],
+    "src_count": 62,
+    "src_total_lines": 5809,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "tour-operator",
+    "img_count": 13,
+    "img_total_mb": 3.21,
+    "imgs": [
+      {
+        "rel": "public/images/abu-simbel.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 246.5
+      },
+      {
+        "rel": "public/images/balloons.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 191.4
+      },
+      {
+        "rel": "public/images/cairo.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 415.5
+      },
+      {
+        "rel": "public/images/camel.webp",
+        "w": 993,
+        "h": 1503,
+        "ratio": 0.66,
+        "kb": 404.5
+      },
+      {
+        "rel": "public/images/dahabiya.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 251.0
+      },
+      {
+        "rel": "public/images/dunes.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 47.3
+      },
+      {
+        "rel": "public/images/felucca.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 207.0
+      },
+      {
+        "rel": "public/images/hero-front.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 232.9
+      },
+      {
+        "rel": "public/images/hero.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 188.0
+      },
+      {
+        "rel": "public/images/philae.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 260.3
+      },
+      {
+        "rel": "public/images/red-sea.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 424.7
+      },
+      {
+        "rel": "public/images/temple.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 287.4
+      },
+      {
+        "rel": "public/images/white-desert.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 129.1
+      }
+    ],
+    "src_count": 50,
+    "src_total_lines": 4223,
+    "data_files": [
+      "src/data.ts"
+    ]
+  },
+  {
+    "slug": "wedding-planner",
+    "img_count": 22,
+    "img_total_mb": 2.35,
+    "imgs": [
+      {
+        "rel": "public/images/bouquet-hand.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 107.5
+      },
+      {
+        "rel": "public/images/butterfly.webp",
+        "w": 520,
+        "h": 520,
+        "ratio": 1.0,
+        "kb": 53.1
+      },
+      {
+        "rel": "public/images/flowers-circle.webp",
+        "w": 860,
+        "h": 860,
+        "ratio": 1.0,
+        "kb": 41.6
+      },
+      {
+        "rel": "public/images/hero-bride.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 81.2
+      },
+      {
+        "rel": "public/images/planner-portrait.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 43.5
+      },
+      {
+        "rel": "public/images/studio-desk.webp",
+        "w": 1400,
+        "h": 933,
+        "ratio": 1.5,
+        "kb": 168.5
+      },
+      {
+        "rel": "public/images/styles-beach.webp",
+        "w": 1400,
+        "h": 933,
+        "ratio": 1.5,
+        "kb": 151.6
+      },
+      {
+        "rel": "public/images/v-barn.webp",
+        "w": 1400,
+        "h": 933,
+        "ratio": 1.5,
+        "kb": 232.7
+      },
+      {
+        "rel": "public/images/v-coast.webp",
+        "w": 1400,
+        "h": 933,
+        "ratio": 1.5,
+        "kb": 188.8
+      },
+      {
+        "rel": "public/images/v-garden.webp",
+        "w": 1400,
+        "h": 933,
+        "ratio": 1.5,
+        "kb": 276.2
+      },
+      {
+        "rel": "public/images/v-loft.webp",
+        "w": 1400,
+        "h": 933,
+        "ratio": 1.5,
+        "kb": 223.3
+      },
+      {
+        "rel": "public/images/v-vineyard.webp",
+        "w": 1400,
+        "h": 933,
+        "ratio": 1.5,
+        "kb": 148.3
+      },
+      {
+        "rel": "public/images/w-buttonhole.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 39.5
+      },
+      {
+        "rel": "public/images/w-dance.webp",
+        "w": 1400,
+        "h": 933,
+        "ratio": 1.5,
+        "kb": 70.4
+      },
+      {
+        "rel": "public/images/w-embrace.webp",
+        "w": 860,
+        "h": 860,
+        "ratio": 1.0,
+        "kb": 51.7
+      },
+      {
+        "rel": "public/images/w-friends.webp",
+        "w": 1400,
+        "h": 933,
+        "ratio": 1.5,
+        "kb": 83.2
+      },
+      {
+        "rel": "public/images/w-hall.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 114.1
+      },
+      {
+        "rel": "public/images/w-kiss.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 53.2
+      },
+      {
+        "rel": "public/images/w-red-bouquet.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 93.3
+      },
+      {
+        "rel": "public/images/w-vintage.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 99.4
+      },
+      {
+        "rel": "public/images/w-window.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 45.0
+      },
+      {
+        "rel": "public/images/yellow-flowers.webp",
+        "w": 520,
+        "h": 520,
+        "ratio": 1.0,
+        "kb": 44.4
+      }
+    ],
+    "src_count": 56,
+    "src_total_lines": 3965,
+    "data_files": [
+      "src/data.ts"
+    ]
+  },
+  {
+    "slug": "yacht-rental",
+    "img_count": 18,
+    "img_total_mb": 1.99,
+    "imgs": [
+      {
+        "rel": "public/images/cabin.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 85.2
+      },
+      {
+        "rel": "public/images/deck.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 111.3
+      },
+      {
+        "rel": "public/images/dest-amalfi.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 179.8
+      },
+      {
+        "rel": "public/images/dest-caribbean.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 128.2
+      },
+      {
+        "rel": "public/images/dest-croatia.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 134.4
+      },
+      {
+        "rel": "public/images/dest-cyclades.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 108.8
+      },
+      {
+        "rel": "public/images/dest-gulf.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 90.1
+      },
+      {
+        "rel": "public/images/dest-riviera.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 154.5
+      },
+      {
+        "rel": "public/images/hero.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 79.5
+      },
+      {
+        "rel": "public/images/salon.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 134.5
+      },
+      {
+        "rel": "public/images/yacht-cat.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 120.0
+      },
+      {
+        "rel": "public/images/yacht-classic.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 124.5
+      },
+      {
+        "rel": "public/images/yacht-explorer.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 82.8
+      },
+      {
+        "rel": "public/images/yacht-flybridge.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 82.9
+      },
+      {
+        "rel": "public/images/yacht-motor.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 153.0
+      },
+      {
+        "rel": "public/images/yacht-sail.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 107.9
+      },
+      {
+        "rel": "public/images/yacht-sport.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 69.4
+      },
+      {
+        "rel": "public/images/yacht-tern.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 92.9
+      }
+    ],
+    "src_count": 62,
+    "src_total_lines": 4911,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "architecture-studio",
+    "img_count": 20,
+    "img_total_mb": 2.07,
+    "imgs": [
+      {
+        "rel": "public/images/cantilever.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 184.2
+      },
+      {
+        "rel": "public/images/client-a.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 29.0
+      },
+      {
+        "rel": "public/images/client-b.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 38.9
+      },
+      {
+        "rel": "public/images/client-c.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 36.7
+      },
+      {
+        "rel": "public/images/courtyard.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 194.6
+      },
+      {
+        "rel": "public/images/gallery.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 52.1
+      },
+      {
+        "rel": "public/images/lobby.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 141.5
+      },
+      {
+        "rel": "public/images/monolith.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 247.9
+      },
+      {
+        "rel": "public/images/pavilion.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 146.8
+      },
+      {
+        "rel": "public/images/person-a.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 20.0
+      },
+      {
+        "rel": "public/images/person-b.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 27.2
+      },
+      {
+        "rel": "public/images/person-c.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 20.0
+      },
+      {
+        "rel": "public/images/person-d.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 38.7
+      },
+      {
+        "rel": "public/images/person-e.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 37.3
+      },
+      {
+        "rel": "public/images/person-f.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 21.1
+      },
+      {
+        "rel": "public/images/stack.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 218.6
+      },
+      {
+        "rel": "public/images/stair.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 97.0
+      },
+      {
+        "rel": "public/images/studio.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 165.1
+      },
+      {
+        "rel": "public/images/timber.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 277.1
+      },
+      {
+        "rel": "public/images/workshop.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 129.5
+      }
+    ],
+    "src_count": 57,
+    "src_total_lines": 4867,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "interior-showroom",
+    "img_count": 18,
+    "img_total_mb": 1.91,
+    "imgs": [
+      {
+        "rel": "public/images/bedroom.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 211.6
+      },
+      {
+        "rel": "public/images/curtain.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 159.2
+      },
+      {
+        "rel": "public/images/dining.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 156.6
+      },
+      {
+        "rel": "public/images/fireside.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 101.3
+      },
+      {
+        "rel": "public/images/hero.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 91.3
+      },
+      {
+        "rel": "public/images/kitchen.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 140.6
+      },
+      {
+        "rel": "public/images/linen.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 169.1
+      },
+      {
+        "rel": "public/images/mirror.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 169.0
+      },
+      {
+        "rel": "public/images/p-bed.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 64.2
+      },
+      {
+        "rel": "public/images/p-chair.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 70.5
+      },
+      {
+        "rel": "public/images/p-dining.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 34.5
+      },
+      {
+        "rel": "public/images/p-lamp.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 23.0
+      },
+      {
+        "rel": "public/images/p-sofa.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 78.1
+      },
+      {
+        "rel": "public/images/p-stool.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 45.4
+      },
+      {
+        "rel": "public/images/p-table.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 43.8
+      },
+      {
+        "rel": "public/images/p-vessel.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 60.0
+      },
+      {
+        "rel": "public/images/shadow.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 54.3
+      },
+      {
+        "rel": "public/images/showroom.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 283.7
+      }
+    ],
+    "src_count": 49,
+    "src_total_lines": 4086,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "luxury-real-estate",
+    "img_count": 25,
+    "img_total_mb": 2.61,
+    "imgs": [
+      {
+        "rel": "public/images/about-facade.webp",
+        "w": 1000,
+        "h": 1000,
+        "ratio": 1.0,
+        "kb": 72.1
+      },
+      {
+        "rel": "public/images/agent-1.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 14.2
+      },
+      {
+        "rel": "public/images/agent-2.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 20.4
+      },
+      {
+        "rel": "public/images/agent-3.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 21.2
+      },
+      {
+        "rel": "public/images/agent-4.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 34.0
+      },
+      {
+        "rel": "public/images/agent-5.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 19.9
+      },
+      {
+        "rel": "public/images/agent-6.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 43.2
+      },
+      {
+        "rel": "public/images/agent-7.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 13.4
+      },
+      {
+        "rel": "public/images/agent-8.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 23.5
+      },
+      {
+        "rel": "public/images/dev-1.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 101.7
+      },
+      {
+        "rel": "public/images/dev-2.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 178.5
+      },
+      {
+        "rel": "public/images/dev-3.webp",
+        "w": 860,
+        "h": 1290,
+        "ratio": 0.67,
+        "kb": 145.7
+      },
+      {
+        "rel": "public/images/hero-towers.webp",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 1.5,
+        "kb": 112.2
+      },
+      {
+        "rel": "public/images/home-1.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 188.2
+      },
+      {
+        "rel": "public/images/home-2.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 91.8
+      },
+      {
+        "rel": "public/images/home-3.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 276.1
+      },
+      {
+        "rel": "public/images/home-4.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 62.8
+      },
+      {
+        "rel": "public/images/home-5.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 195.9
+      },
+      {
+        "rel": "public/images/home-6.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 177.9
+      },
+      {
+        "rel": "public/images/home-7.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 173.1
+      },
+      {
+        "rel": "public/images/home-8.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 143.7
+      },
+      {
+        "rel": "public/images/int-bath.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 176.2
+      },
+      {
+        "rel": "public/images/int-bedroom.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 130.1
+      },
+      {
+        "rel": "public/images/int-kitchen.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 77.4
+      },
+      {
+        "rel": "public/images/int-living.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 180.2
+      }
+    ],
+    "src_count": 41,
+    "src_total_lines": 5056,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "interior-studio",
+    "img_count": 16,
+    "img_total_mb": 2.4,
+    "imgs": [
+      {
+        "rel": "public/images/after.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 180.7
+      },
+      {
+        "rel": "public/images/bath.webp",
+        "w": 1000,
+        "h": 1000,
+        "ratio": 1.0,
+        "kb": 91.8
+      },
+      {
+        "rel": "public/images/bedroom.webp",
+        "w": 1000,
+        "h": 1500,
+        "ratio": 0.67,
+        "kb": 163.1
+      },
+      {
+        "rel": "public/images/before.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 217.8
+      },
+      {
+        "rel": "public/images/ceramics.webp",
+        "w": 1000,
+        "h": 1500,
+        "ratio": 0.67,
+        "kb": 123.3
+      },
+      {
+        "rel": "public/images/dining.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 194.2
+      },
+      {
+        "rel": "public/images/hall.webp",
+        "w": 1000,
+        "h": 1500,
+        "ratio": 0.67,
+        "kb": 308.8
+      },
+      {
+        "rel": "public/images/hero.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 175.7
+      },
+      {
+        "rel": "public/images/house.webp",
+        "w": 1000,
+        "h": 1000,
+        "ratio": 1.0,
+        "kb": 122.5
+      },
+      {
+        "rel": "public/images/kitchen.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 129.8
+      },
+      {
+        "rel": "public/images/p1.webp",
+        "w": 1000,
+        "h": 1500,
+        "ratio": 0.67,
+        "kb": 71.5
+      },
+      {
+        "rel": "public/images/p2.webp",
+        "w": 1000,
+        "h": 1500,
+        "ratio": 0.67,
+        "kb": 71.5
+      },
+      {
+        "rel": "public/images/p3.webp",
+        "w": 1000,
+        "h": 1500,
+        "ratio": 0.67,
+        "kb": 59.0
+      },
+      {
+        "rel": "public/images/samples.webp",
+        "w": 1000,
+        "h": 1500,
+        "ratio": 0.67,
+        "kb": 246.2
+      },
+      {
+        "rel": "public/images/stair.webp",
+        "w": 1000,
+        "h": 1500,
+        "ratio": 0.67,
+        "kb": 165.7
+      },
+      {
+        "rel": "public/images/study.webp",
+        "w": 1000,
+        "h": 1000,
+        "ratio": 1.0,
+        "kb": 136.3
+      }
+    ],
+    "src_count": 44,
+    "src_total_lines": 4325,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "bar-lounge",
+    "img_count": 15,
+    "img_total_mb": 1.72,
+    "imgs": [
+      {
+        "rel": "public/images/backbar.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 167.9
+      },
+      {
+        "rel": "public/images/ballroom.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 166.5
+      },
+      {
+        "rel": "public/images/candles.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 88.9
+      },
+      {
+        "rel": "public/images/champagne.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 189.7
+      },
+      {
+        "rel": "public/images/coupe.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 70.4
+      },
+      {
+        "rel": "public/images/disco.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 65.2
+      },
+      {
+        "rel": "public/images/garden.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 266.2
+      },
+      {
+        "rel": "public/images/hero.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 85.2
+      },
+      {
+        "rel": "public/images/hidden-nights.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 105.2
+      },
+      {
+        "rel": "public/images/jazz.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 64.9
+      },
+      {
+        "rel": "public/images/negroni.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 91.7
+      },
+      {
+        "rel": "public/images/shining-sparkle.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 101.2
+      },
+      {
+        "rel": "public/images/velvet-room.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 114.3
+      },
+      {
+        "rel": "public/images/vinyl.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 78.0
+      },
+      {
+        "rel": "public/images/whisky.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 105.1
+      }
+    ],
+    "src_count": 52,
+    "src_total_lines": 4466,
+    "data_files": [
+      "src/data.ts"
+    ]
+  },
+  {
+    "slug": "burger-delivery",
+    "img_count": 16,
+    "img_total_mb": 1.93,
+    "imgs": [
+      {
+        "rel": "public/images/burger-chicken.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 163.2
+      },
+      {
+        "rel": "public/images/burger-classic.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 178.7
+      },
+      {
+        "rel": "public/images/burger-double.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 195.5
+      },
+      {
+        "rel": "public/images/burger-veggie.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 177.9
+      },
+      {
+        "rel": "public/images/catering.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 230.3
+      },
+      {
+        "rel": "public/images/fries.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 67.2
+      },
+      {
+        "rel": "public/images/hand-burger.webp",
+        "w": 640,
+        "h": 960,
+        "ratio": 0.67,
+        "kb": 155.7
+      },
+      {
+        "rel": "public/images/hand-chicken.webp",
+        "w": 640,
+        "h": 960,
+        "ratio": 0.67,
+        "kb": 123.7
+      },
+      {
+        "rel": "public/images/lemonade.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 77.7
+      },
+      {
+        "rel": "public/images/photo-bite.webp",
+        "w": 800,
+        "h": 800,
+        "ratio": 1.0,
+        "kb": 70.1
+      },
+      {
+        "rel": "public/images/photo-fries.webp",
+        "w": 800,
+        "h": 800,
+        "ratio": 1.0,
+        "kb": 60.6
+      },
+      {
+        "rel": "public/images/photo-shake.webp",
+        "w": 800,
+        "h": 800,
+        "ratio": 1.0,
+        "kb": 63.3
+      },
+      {
+        "rel": "public/images/rings.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 142.4
+      },
+      {
+        "rel": "public/images/shake.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 37.4
+      },
+      {
+        "rel": "public/images/storefront.webp",
+        "w": 1400,
+        "h": 933,
+        "ratio": 1.5,
+        "kb": 127.1
+      },
+      {
+        "rel": "public/images/tenders.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 102.7
+      }
+    ],
+    "src_count": 27,
+    "src_total_lines": 4617,
+    "data_files": [
+      "src/data.ts"
+    ]
+  },
+  {
+    "slug": "restaurant",
+    "img_count": 25,
+    "img_total_mb": 2.53,
+    "imgs": [
+      {
+        "rel": "public/images/chef.webp",
+        "w": 420,
+        "h": 420,
+        "ratio": 1.0,
+        "kb": 17.0
+      },
+      {
+        "rel": "public/images/chefs-table.webp",
+        "w": 1800,
+        "h": 1200,
+        "ratio": 1.5,
+        "kb": 142.3
+      },
+      {
+        "rel": "public/images/event-class.webp",
+        "w": 960,
+        "h": 1440,
+        "ratio": 0.67,
+        "kb": 147.7
+      },
+      {
+        "rel": "public/images/event-fish.webp",
+        "w": 960,
+        "h": 1440,
+        "ratio": 0.67,
+        "kb": 205.7
+      },
+      {
+        "rel": "public/images/event-supper.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 93.4
+      },
+      {
+        "rel": "public/images/hero-room.webp",
+        "w": 1800,
+        "h": 1200,
+        "ratio": 1.5,
+        "kb": 241.9
+      },
+      {
+        "rel": "public/images/prawns.webp",
+        "w": 960,
+        "h": 1440,
+        "ratio": 0.67,
+        "kb": 212.3
+      },
+      {
+        "rel": "public/images/room-corner.webp",
+        "w": 960,
+        "h": 1440,
+        "ratio": 0.67,
+        "kb": 174.3
+      },
+      {
+        "rel": "public/images/room-evening.webp",
+        "w": 1800,
+        "h": 1200,
+        "ratio": 1.5,
+        "kb": 187.8
+      },
+      {
+        "rel": "public/images/salad.webp",
+        "w": 960,
+        "h": 960,
+        "ratio": 1.0,
+        "kb": 150.7
+      },
+      {
+        "rel": "public/images/t-grill-1.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 45.8
+      },
+      {
+        "rel": "public/images/t-grill-2.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 42.5
+      },
+      {
+        "rel": "public/images/t-rice-1.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 40.6
+      },
+      {
+        "rel": "public/images/t-rice-2.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 52.7
+      },
+      {
+        "rel": "public/images/t-salad-1.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 55.8
+      },
+      {
+        "rel": "public/images/t-salad-2.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 50.4
+      },
+      {
+        "rel": "public/images/t-sea-1.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 36.0
+      },
+      {
+        "rel": "public/images/t-sea-2.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 55.3
+      },
+      {
+        "rel": "public/images/t-small-1.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 56.9
+      },
+      {
+        "rel": "public/images/t-small-2.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 40.1
+      },
+      {
+        "rel": "public/images/t-sweet-1.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 31.5
+      },
+      {
+        "rel": "public/images/t-sweet-2.webp",
+        "w": 480,
+        "h": 480,
+        "ratio": 1.0,
+        "kb": 31.8
+      },
+      {
+        "rel": "public/images/takeaway.webp",
+        "w": 1800,
+        "h": 1200,
+        "ratio": 1.5,
+        "kb": 246.1
+      },
+      {
+        "rel": "public/images/tasting.webp",
+        "w": 1800,
+        "h": 1200,
+        "ratio": 1.5,
+        "kb": 105.9
+      },
+      {
+        "rel": "public/images/wine.webp",
+        "w": 1800,
+        "h": 1200,
+        "ratio": 1.5,
+        "kb": 123.0
+      }
+    ],
+    "src_count": 31,
+    "src_total_lines": 4564,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "restaurant-chain",
+    "img_count": 13,
+    "img_total_mb": 2.5,
+    "imgs": [
+      {
+        "rel": "public/images/cheesecake.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 92.4
+      },
+      {
+        "rel": "public/images/chef.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 138.4
+      },
+      {
+        "rel": "public/images/flatbread.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 268.7
+      },
+      {
+        "rel": "public/images/hero.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 179.7
+      },
+      {
+        "rel": "public/images/leeks.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 208.9
+      },
+      {
+        "rel": "public/images/loc-capitol-hill.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 176.6
+      },
+      {
+        "rel": "public/images/loc-east-austin.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 265.5
+      },
+      {
+        "rel": "public/images/loc-east-village.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 155.5
+      },
+      {
+        "rel": "public/images/loc-silver-lake.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 169.3
+      },
+      {
+        "rel": "public/images/loc-west-loop.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 257.1
+      },
+      {
+        "rel": "public/images/loc-williamsburg.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 251.0
+      },
+      {
+        "rel": "public/images/private-room.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 189.8
+      },
+      {
+        "rel": "public/images/skewers.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 210.9
+      }
+    ],
+    "src_count": 35,
+    "src_total_lines": 4860,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "food-ordering",
+    "img_count": 18,
+    "img_total_mb": 2.21,
+    "imgs": [
+      {
+        "rel": "public/images/photos/burger-stack.webp",
+        "w": 600,
+        "h": 900,
+        "ratio": 0.67,
+        "kb": 170.8
+      },
+      {
+        "rel": "public/images/photos/burger.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 121.5
+      },
+      {
+        "rel": "public/images/photos/cake.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 103.0
+      },
+      {
+        "rel": "public/images/photos/chicken-bowl.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 113.9
+      },
+      {
+        "rel": "public/images/photos/chicken-burger.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 129.6
+      },
+      {
+        "rel": "public/images/photos/fries.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 83.9
+      },
+      {
+        "rel": "public/images/photos/hotdog.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 64.6
+      },
+      {
+        "rel": "public/images/photos/pasta.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 122.2
+      },
+      {
+        "rel": "public/images/photos/pizza-board.webp",
+        "w": 900,
+        "h": 900,
+        "ratio": 1.0,
+        "kb": 284.7
+      },
+      {
+        "rel": "public/images/photos/pizza-margherita.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 163.0
+      },
+      {
+        "rel": "public/images/photos/pizza-pepperoni.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 167.0
+      },
+      {
+        "rel": "public/images/photos/salad.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 102.9
+      },
+      {
+        "rel": "public/images/photos/shake.webp",
+        "w": 480,
+        "h": 720,
+        "ratio": 0.67,
+        "kb": 49.6
+      },
+      {
+        "rel": "public/images/photos/soup.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 108.3
+      },
+      {
+        "rel": "public/images/photos/tacos.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 97.8
+      },
+      {
+        "rel": "public/images/photos/veggie-burger.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 132.4
+      },
+      {
+        "rel": "public/images/photos/wings.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 131.3
+      },
+      {
+        "rel": "public/images/photos/wrap.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 111.9
+      }
+    ],
+    "src_count": 24,
+    "src_total_lines": 5141,
+    "data_files": [
+      "src/data.ts"
+    ]
+  },
+  {
+    "slug": "skincare-shop",
+    "img_count": 18,
+    "img_total_mb": 0.55,
+    "imgs": [
+      {
+        "rel": "public/images/about.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 105.4
+      },
+      {
+        "rel": "public/images/avatar-1.webp",
+        "w": 192,
+        "h": 192,
+        "ratio": 1.0,
+        "kb": 6.2
+      },
+      {
+        "rel": "public/images/avatar-2.webp",
+        "w": 192,
+        "h": 192,
+        "ratio": 1.0,
+        "kb": 4.7
+      },
+      {
+        "rel": "public/images/avatar-3.webp",
+        "w": 192,
+        "h": 192,
+        "ratio": 1.0,
+        "kb": 3.9
+      },
+      {
+        "rel": "public/images/avatar-4.webp",
+        "w": 192,
+        "h": 192,
+        "ratio": 1.0,
+        "kb": 3.8
+      },
+      {
+        "rel": "public/images/barrier-recovery-gel.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 27.5
+      },
+      {
+        "rel": "public/images/blemish-clearing-serum.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 29.9
+      },
+      {
+        "rel": "public/images/calming-toner-pads.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 44.3
+      },
+      {
+        "rel": "public/images/centella-ampoule-foam.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 32.3
+      },
+      {
+        "rel": "public/images/centella-facial-serum.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 33.1
+      },
+      {
+        "rel": "public/images/cica-sleeping-mask.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 38.4
+      },
+      {
+        "rel": "public/images/daily-sheer-spf.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 22.0
+      },
+      {
+        "rel": "public/images/dew-milk-toner.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 19.2
+      },
+      {
+        "rel": "public/images/hero.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 76.6
+      },
+      {
+        "rel": "public/images/peptide-eye-balm.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 28.5
+      },
+      {
+        "rel": "public/images/rice-milk-cleansing-balm.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 31.6
+      },
+      {
+        "rel": "public/images/rose-water-mist.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 27.6
+      },
+      {
+        "rel": "public/images/vitamin-c-glow-drops.webp",
+        "w": 720,
+        "h": 720,
+        "ratio": 1.0,
+        "kb": 30.7
+      }
+    ],
+    "src_count": 31,
+    "src_total_lines": 4269,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "hardware-product",
+    "img_count": 7,
+    "img_total_mb": 0.23,
+    "imgs": [
+      {
+        "rel": "public/images/back.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 23.6
+      },
+      {
+        "rel": "public/images/desk.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 75.1
+      },
+      {
+        "rel": "public/images/dial.webp",
+        "w": 1024,
+        "h": 1024,
+        "ratio": 1.0,
+        "kb": 54.4
+      },
+      {
+        "rel": "public/images/front-graphite.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 30.1
+      },
+      {
+        "rel": "public/images/front-sage.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 16.2
+      },
+      {
+        "rel": "public/images/front-white.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 14.6
+      },
+      {
+        "rel": "public/images/hero.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 24.9
+      }
+    ],
+    "src_count": 34,
+    "src_total_lines": 3815,
+    "data_files": [
+      "src/data.ts"
+    ]
+  },
+  {
+    "slug": "motorcycle-shop",
+    "img_count": 43,
+    "img_total_mb": 6.68,
+    "imgs": [
+      {
+        "rel": "public/images/bike-brava-660-nero.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 196.0
+      },
+      {
+        "rel": "public/images/bike-brava-660-rosso.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 194.7
+      },
+      {
+        "rel": "public/images/bike-brava-660-verde.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 188.0
+      },
+      {
+        "rel": "public/images/bike-corsa-800-argento.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 261.1
+      },
+      {
+        "rel": "public/images/bike-corsa-800-nero.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 267.4
+      },
+      {
+        "rel": "public/images/bike-corsa-800-verde.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 262.5
+      },
+      {
+        "rel": "public/images/bike-kestrel-900-argento.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 196.7
+      },
+      {
+        "rel": "public/images/bike-kestrel-900-giallo.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 226.1
+      },
+      {
+        "rel": "public/images/bike-kestrel-900-nero.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 203.2
+      },
+      {
+        "rel": "public/images/bike-kestrel-900-rosso.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 204.8
+      },
+      {
+        "rel": "public/images/bike-strega-1100-argento.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 190.7
+      },
+      {
+        "rel": "public/images/bike-strega-1100-nero.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 195.2
+      },
+      {
+        "rel": "public/images/bike-strega-1100-rosso.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 191.9
+      },
+      {
+        "rel": "public/images/bike-talus-1200-argento.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 214.1
+      },
+      {
+        "rel": "public/images/bike-talus-1200-nero.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 201.5
+      },
+      {
+        "rel": "public/images/bike-talus-1200-sabbia.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 210.0
+      },
+      {
+        "rel": "public/images/bike-vanta-nero-argento.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 166.5
+      },
+      {
+        "rel": "public/images/bike-vanta-nero-nero.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 176.1
+      },
+      {
+        "rel": "public/images/bike-vanta-v4-argento.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 183.2
+      },
+      {
+        "rel": "public/images/bike-vanta-v4-blu.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 207.5
+      },
+      {
+        "rel": "public/images/bike-vanta-v4-giallo.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 191.9
+      },
+      {
+        "rel": "public/images/bike-vanta-v4-nero.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 186.8
+      },
+      {
+        "rel": "public/images/bike-vanta-v4-rosso.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 217.5
+      },
+      {
+        "rel": "public/images/bike-vanta-v4-s-blu.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 191.9
+      },
+      {
+        "rel": "public/images/bike-vanta-v4-s-nero.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 200.4
+      },
+      {
+        "rel": "public/images/bike-vanta-v4-s-rosso.webp",
+        "w": 1500,
+        "h": 900,
+        "ratio": 1.67,
+        "kb": 201.8
+      },
+      {
+        "rel": "public/images/front-argento.webp",
+        "w": 600,
+        "h": 900,
+        "ratio": 0.67,
+        "kb": 78.9
+      },
+      {
+        "rel": "public/images/front-blu.webp",
+        "w": 600,
+        "h": 900,
+        "ratio": 0.67,
+        "kb": 80.9
+      },
+      {
+        "rel": "public/images/front-giallo.webp",
+        "w": 600,
+        "h": 900,
+        "ratio": 0.67,
+        "kb": 85.3
+      },
+      {
+        "rel": "public/images/front-nero.webp",
+        "w": 600,
+        "h": 900,
+        "ratio": 0.67,
+        "kb": 84.4
+      },
+      {
+        "rel": "public/images/front-rosso.webp",
+        "w": 600,
+        "h": 900,
+        "ratio": 0.67,
+        "kb": 78.9
+      },
+      {
+        "rel": "public/images/front-sabbia.webp",
+        "w": 600,
+        "h": 900,
+        "ratio": 0.67,
+        "kb": 66.4
+      },
+      {
+        "rel": "public/images/front-verde.webp",
+        "w": 600,
+        "h": 900,
+        "ratio": 0.67,
+        "kb": 66.2
+      },
+      {
+        "rel": "public/images/gear-apex-carbon-helmet.webp",
+        "w": 900,
+        "h": 900,
+        "ratio": 1.0,
+        "kb": 62.6
+      },
+      {
+        "rel": "public/images/gear-apex-helmet-solar.webp",
+        "w": 900,
+        "h": 900,
+        "ratio": 1.0,
+        "kb": 58.9
+      },
+      {
+        "rel": "public/images/gear-apex-helmet-stealth.webp",
+        "w": 900,
+        "h": 900,
+        "ratio": 1.0,
+        "kb": 39.3
+      },
+      {
+        "rel": "public/images/gear-grip-gauntlet-gloves.webp",
+        "w": 900,
+        "h": 900,
+        "ratio": 1.0,
+        "kb": 142.8
+      },
+      {
+        "rel": "public/images/gear-ridge-leather-jacket.webp",
+        "w": 900,
+        "h": 900,
+        "ratio": 1.0,
+        "kb": 92.7
+      },
+      {
+        "rel": "public/images/gear-tail-bag-18.webp",
+        "w": 900,
+        "h": 900,
+        "ratio": 1.0,
+        "kb": 61.5
+      },
+      {
+        "rel": "public/images/gear-tarmac-riding-boots.webp",
+        "w": 900,
+        "h": 900,
+        "ratio": 1.0,
+        "kb": 72.6
+      },
+      {
+        "rel": "public/images/gear-titanium-slip-on.webp",
+        "w": 900,
+        "h": 900,
+        "ratio": 1.0,
+        "kb": 42.2
+      },
+      {
+        "rel": "public/images/scene-experience.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 246.4
+      },
+      {
+        "rel": "public/images/scene-test-ride.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 155.2
+      }
+    ],
+    "src_count": 43,
+    "src_total_lines": 5420,
+    "data_files": [
+      "src/data.ts"
+    ]
+  },
+  {
+    "slug": "conference",
+    "img_count": 20,
+    "img_total_mb": 0.99,
+    "imgs": [
+      {
+        "rel": "public/images/networking.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 126.1
+      },
+      {
+        "rel": "public/images/past-1.webp",
+        "w": 900,
+        "h": 1350,
+        "ratio": 0.67,
+        "kb": 85.0
+      },
+      {
+        "rel": "public/images/past-2.webp",
+        "w": 900,
+        "h": 1350,
+        "ratio": 0.67,
+        "kb": 54.9
+      },
+      {
+        "rel": "public/images/past-3.webp",
+        "w": 900,
+        "h": 1350,
+        "ratio": 0.67,
+        "kb": 22.0
+      },
+      {
+        "rel": "public/images/quote.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 14.2
+      },
+      {
+        "rel": "public/images/sp-01.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 43.7
+      },
+      {
+        "rel": "public/images/sp-02.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 18.7
+      },
+      {
+        "rel": "public/images/sp-03.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 21.7
+      },
+      {
+        "rel": "public/images/sp-04.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 21.5
+      },
+      {
+        "rel": "public/images/sp-05.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 25.5
+      },
+      {
+        "rel": "public/images/sp-06.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 17.4
+      },
+      {
+        "rel": "public/images/sp-07.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 22.7
+      },
+      {
+        "rel": "public/images/sp-08.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 40.5
+      },
+      {
+        "rel": "public/images/sp-09.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 15.4
+      },
+      {
+        "rel": "public/images/sp-10.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 34.4
+      },
+      {
+        "rel": "public/images/sp-11.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 12.7
+      },
+      {
+        "rel": "public/images/sp-12.webp",
+        "w": 640,
+        "h": 640,
+        "ratio": 1.0,
+        "kb": 18.6
+      },
+      {
+        "rel": "public/images/summit.webp",
+        "w": 900,
+        "h": 1350,
+        "ratio": 0.67,
+        "kb": 51.3
+      },
+      {
+        "rel": "public/images/venue.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 228.4
+      },
+      {
+        "rel": "public/images/workshop.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 138.2
+      }
+    ],
+    "src_count": 55,
+    "src_total_lines": 5526,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "marathon",
+    "img_count": 14,
+    "img_total_mb": 1.26,
+    "imgs": [
+      {
+        "rel": "public/images/charity.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 101.7
+      },
+      {
+        "rel": "public/images/hero-1.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 78.7
+      },
+      {
+        "rel": "public/images/hero-2.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 131.1
+      },
+      {
+        "rel": "public/images/hero-3.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 164.2
+      },
+      {
+        "rel": "public/images/hero-4.webp",
+        "w": 1600,
+        "h": 1067,
+        "ratio": 1.5,
+        "kb": 113.8
+      },
+      {
+        "rel": "public/images/news-1.webp",
+        "w": 760,
+        "h": 1140,
+        "ratio": 0.67,
+        "kb": 75.2
+      },
+      {
+        "rel": "public/images/news-2.webp",
+        "w": 760,
+        "h": 1140,
+        "ratio": 0.67,
+        "kb": 50.1
+      },
+      {
+        "rel": "public/images/news-3.webp",
+        "w": 760,
+        "h": 1140,
+        "ratio": 0.67,
+        "kb": 51.5
+      },
+      {
+        "rel": "public/images/program.webp",
+        "w": 760,
+        "h": 1140,
+        "ratio": 0.67,
+        "kb": 83.7
+      },
+      {
+        "rel": "public/images/social.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 92.1
+      },
+      {
+        "rel": "public/images/spectators.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 95.9
+      },
+      {
+        "rel": "public/images/tile-track.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 63.1
+      },
+      {
+        "rel": "public/images/training.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 90.2
+      },
+      {
+        "rel": "public/images/volunteer.webp",
+        "w": 1280,
+        "h": 853,
+        "ratio": 1.5,
+        "kb": 100.0
+      }
+    ],
+    "src_count": 51,
+    "src_total_lines": 5451,
+    "data_files": [
+      "src/content.ts"
+    ]
+  },
+  {
+    "slug": "creative-agency",
+    "img_count": 16,
+    "img_total_mb": 1.88,
+    "imgs": [
+      {
+        "rel": "public/images/aurora.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 34.1
+      },
+      {
+        "rel": "public/images/fold.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 228.4
+      },
+      {
+        "rel": "public/images/glass.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 44.8
+      },
+      {
+        "rel": "public/images/halcyon.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 168.6
+      },
+      {
+        "rel": "public/images/holo/cloud.webp",
+        "w": 880,
+        "h": 880,
+        "ratio": 1.0,
+        "kb": 94.7
+      },
+      {
+        "rel": "public/images/holo/knot.webp",
+        "w": 880,
+        "h": 880,
+        "ratio": 1.0,
+        "kb": 142.3
+      },
+      {
+        "rel": "public/images/holo/prism.webp",
+        "w": 880,
+        "h": 880,
+        "ratio": 1.0,
+        "kb": 81.7
+      },
+      {
+        "rel": "public/images/holo/scissors.webp",
+        "w": 880,
+        "h": 880,
+        "ratio": 1.0,
+        "kb": 91.3
+      },
+      {
+        "rel": "public/images/holo/sphere.webp",
+        "w": 880,
+        "h": 880,
+        "ratio": 1.0,
+        "kb": 114.8
+      },
+      {
+        "rel": "public/images/holo/star.webp",
+        "w": 880,
+        "h": 880,
+        "ratio": 1.0,
+        "kb": 63.9
+      },
+      {
+        "rel": "public/images/kite.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 174.8
+      },
+      {
+        "rel": "public/images/lookbook.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 153.3
+      },
+      {
+        "rel": "public/images/meridian.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 53.9
+      },
+      {
+        "rel": "public/images/nocturne.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 165.5
+      },
+      {
+        "rel": "public/images/ostra.webp",
+        "w": 1536,
+        "h": 1024,
+        "ratio": 1.5,
+        "kb": 129.4
+      },
+      {
+        "rel": "public/images/portrait.webp",
+        "w": 1024,
+        "h": 1536,
+        "ratio": 0.67,
+        "kb": 185.5
+      }
+    ],
+    "src_count": 32,
+    "src_total_lines": 4129,
+    "data_files": [
+      "src/components/Content.tsx",
+      "src/data.ts"
+    ]
+  },
+  {
+    "slug": "fintech-landing",
+    "img_count": 0,
+    "img_total_mb": 0.0,
+    "imgs": [],
+    "src_count": 64,
+    "src_total_lines": 6868,
+    "data_files": [
+      "src/content.ts"
+    ]
+  }
+]

@@ -1,0 +1,204 @@
+@import 'tailwindcss';
+
+/* Design tokens. Every colour, font, radius, shadow and motion value the site
+   uses is declared here and documented live at /styleguide. */
+@theme {
+  --font-sans: 'Be Vietnam Pro', 'Outfit', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Newsreader', 'Iowan Old Style', Georgia, serif;
+
+  --color-snow: #f4f5f3;
+  --color-surface: #fbfbfa;
+  --color-frost: #e6eaec;
+  --color-line: #d8dde0;
+  --color-line-strong: #b4bdc3;
+  --color-ink: #1d252c;
+  --color-ink-2: #2e3943;
+  --color-muted: #55616b;
+  --color-faint: #8a949c;
+  --color-glacier: #8fa6b5;
+  --color-glacier-deep: #3d5b70;
+  --color-glacier-soft: #e2eaef;
+  --color-dusk: #1f272e;
+  --color-mist: #c3ccd2;
+  --color-success: #3c6a50;
+  --color-danger: #a33f2e;
+  --color-scrim: #10161b;
+
+  --text-2xs: 0.6875rem;
+  --text-hero: clamp(2.6rem, 0.9rem + 6.2vw, 6.4rem);
+  --text-hero--line-height: 1.04;
+  --text-display: clamp(2.4rem, 1.2rem + 3.6vw, 4.5rem);
+  --text-display--line-height: 1.06;
+  --text-title: clamp(1.75rem, 1.2rem + 1.4vw, 2.6rem);
+  --text-title--line-height: 1.12;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  --shadow-card: 0 1px 2px rgb(29 37 44 / 0.05), 0 22px 44px -28px rgb(29 37 44 / 0.35);
+  --shadow-float: 0 2px 8px rgb(16 22 27 / 0.1), 0 32px 70px -28px rgb(16 22 27 / 0.5);
+  --shadow-frame: 0 40px 90px -40px rgb(16 22 27 / 0.55);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out-soft: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 160ms;
+  --duration-base: 280ms;
+  --duration-slow: 700ms;
+  --duration-hero: 1400ms;
+  --duration-drift: 24s;
+
+  --animate-rise: rise var(--duration-hero) var(--ease-out-soft) backwards;
+  --animate-fade-up: fade-up var(--duration-slow) var(--ease-out-soft) backwards;
+  --animate-drift: drift var(--duration-drift) var(--ease-in-out-soft) infinite alternate;
+  --animate-shimmer: shimmer 1.4s linear infinite;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(28px); filter: blur(6px); }
+    to { opacity: 1; transform: none; filter: none; }
+  }
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes drift {
+    from { transform: scale(1.06) translate3d(0, 0, 0); }
+    to { transform: scale(1.12) translate3d(-1%, -0.6%, 0); }
+  }
+  @keyframes shimmer {
+    from { background-position: -200% 0; }
+    to { background-position: 200% 0; }
+  }
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    border-color: var(--color-line);
+  }
+  html {
+    background: var(--color-snow);
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-snow);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+  button:not(:disabled),
+  [role='button'],
+  [role='option'] {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-glacier-deep);
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible,
+  .on-dark:focus-visible {
+    outline-color: #fff;
+  }
+  ::selection {
+    background: var(--color-glacier-soft);
+    color: var(--color-ink);
+  }
+  img {
+    user-select: none;
+  }
+  strong,
+  b {
+    font-weight: 500;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Serif display face: Newsreader at its display optical size. */
+  .font-display {
+    font-family: var(--font-serif);
+    font-optical-sizing: auto;
+    font-variation-settings: 'opsz' 72;
+    letter-spacing: -0.012em;
+  }
+  .font-display-italic {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 600;
+    font-variation-settings: 'opsz' 72;
+    letter-spacing: -0.018em;
+  }
+  /* Small uppercase label: nav items, field labels, eyebrows. */
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.2;
+  }
+  .caps {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    line-height: 1.2;
+  }
+  /* Smoked glass: the booking bar, the menu and popovers over photos. */
+  .glass {
+    background: rgb(62 66 74 / 0.58);
+    -webkit-backdrop-filter: blur(18px) saturate(1.1);
+    backdrop-filter: blur(18px) saturate(1.1);
+  }
+  .glass-light {
+    background: rgb(255 255 255 / 0.16);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
+  .skeleton {
+    background: linear-gradient(90deg, var(--color-frost) 0%, #f1f3f4 50%, var(--color-frost) 100%);
+    background-size: 200% 100%;
+    animation: var(--animate-shimmer);
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* The style guide pins states on real components with data-force. */
+@layer base {
+  [data-force='focus'] {
+    outline: 2px solid var(--color-glacier-deep);
+    outline-offset: 3px;
+  }
+  .on-dark[data-force='focus'],
+  .on-dark [data-force='focus'] {
+    outline-color: #fff;
+  }
+}
