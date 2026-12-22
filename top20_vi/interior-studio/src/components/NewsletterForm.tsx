@@ -38,7 +38,7 @@ export function NewsletterForm({ className }: { className?: string }) {
   if (status === 'done')
     return (
       <p role="status" className={cx('text-[15px] text-snow', className)}>
-        Thank you. The next notes arrive at the turn of the season.
+        Cảm ơn bạn. Thư tới sẽ đến vào đầu quý sau.
       </p>
     )
 
@@ -52,7 +52,7 @@ export function NewsletterForm({ className }: { className?: string }) {
           id={inputId}
           type="email"
           autoComplete="email"
-          placeholder="Email address"
+          placeholder="Email của bạn"
           value={email}
           onChange={(e) => {
             setEmail(e.target.value)

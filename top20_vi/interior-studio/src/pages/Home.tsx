@@ -13,8 +13,8 @@ const ease = [0.22, 1, 0.36, 1] as const
 
 function Hero() {
   return (
-    <section aria-label="Introduction" className="relative h-[max(34rem,min(58vw,100svh))] overflow-hidden bg-night">
-      <Photo name="hero" alt="A calm living room with an ochre and olive painting, oak shelving and a cream sofa" eager className="absolute inset-0 bg-night" imgClassName="animate-drift" />
+    <section aria-label="Giới thiệu" className="relative h-[max(34rem,min(58vw,100svh))] overflow-hidden bg-night">
+      <Photo name="hero" alt="Phòng khách yên tĩnh với bức tranh vàng đất và ô liu, kệ sồi và sofa màu kem" eager className="absolute inset-0 bg-night" imgClassName="animate-drift" />
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgb(0_0_0/0.34)_0%,rgb(0_0_0/0)_22%,rgb(0_0_0/0)_48%,rgb(0_0_0/0.38)_100%)]" />
 
       <div className="on-dark absolute inset-x-0 bottom-[calc(18.6vw+2.25rem)] text-snow md:bottom-[calc(18.6vw+1.75rem)]">
@@ -58,10 +58,10 @@ function Intro() {
       {/* Desktop: the collage from the reference, images bleeding under the statement. */}
       <div className="container-page relative hidden min-h-[66vw] md:block xl:min-h-[60rem]">
         <Reveal className="absolute top-[9%] left-[63%] w-[23.5%]">
-          <Photo name="house" alt="A dark timber house at dusk with glowing windows" className="aspect-square" />
+          <Photo name="house" alt="Biệt thự gỗ sẫm màu lúc chiều muộn, cửa sổ sáng đèn" className="aspect-square" />
         </Reveal>
         <Reveal delay={0.1} className="absolute top-[47%] left-[14%] w-[23%]">
-          <Photo name="hall" alt="A double-height concrete hall with an olive tree" className="aspect-[3/4]" />
+          <Photo name="hall" alt="Sảnh bê tông thông tầng với cây bàng lá nhỏ" className="aspect-[3/4]" />
         </Reveal>
         <Reveal delay={0.2} className="absolute top-[88%] left-[49%] w-[23%]">
           <Photo name="kitchen" alt="" className="aspect-[4/3]" />
@@ -83,8 +83,8 @@ function Intro() {
         <p className="label-sm mb-4 text-ink">{HOME.introLabel}</p>
         <p className="font-statement text-[2.4rem] text-balance">{HOME.intro}</p>
         <div className="mt-10 grid grid-cols-2 gap-3">
-          <Photo name="hall" alt="A double-height concrete hall with an olive tree" className="aspect-[3/4]" />
-          <Photo name="house" alt="A dark timber house at dusk with glowing windows" className="mt-12 aspect-square" />
+          <Photo name="hall" alt="Sảnh bê tông thông tầng với cây bàng lá nhỏ" className="aspect-[3/4]" />
+          <Photo name="house" alt="Biệt thự gỗ sẫm màu lúc chiều muộn, cửa sổ sáng đèn" className="mt-12 aspect-square" />
         </div>
       </div>
     </section>
@@ -113,7 +113,7 @@ function Services() {
         ))}
       </div>
       <ArrowLink to="/services" className="mt-6">
-        Compare packages and estimate your fee
+        So sánh gói và tính phí dự kiến
       </ArrowLink>
     </section>
   )
@@ -131,7 +131,7 @@ function Rooms() {
           <h2 id="rooms-title" className="font-display text-[clamp(2.5rem,5.4vw,5.25rem)]">
             {HOME.roomsTitle}
           </h2>
-          <ArrowLink to="/portfolio">All rooms</ArrowLink>
+          <ArrowLink to="/portfolio">Tất cả phòng</ArrowLink>
         </div>
       </div>
       <div className="mt-12 grid gap-x-4 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
@@ -151,12 +151,12 @@ function Team() {
       <div className="container-page grid gap-14 md:grid-cols-12">
         <div className="md:col-span-4">
           <div className="md:sticky md:top-24">
-            <Label number="03">The people</Label>
+            <Label number="03">Đội ngũ</Label>
             <h2 id="team-title" className="font-display mt-5 text-[clamp(2.5rem,4.6vw,4.5rem)] text-balance">
-              A named lead from first visit to final cushion
+              Một người phụ trách từ buổi xem đầu tới chiếc gối cuối
             </h2>
             <ArrowLink to="/studio" className="mt-6">
-              Meet the studio
+              Gặp xưởng Gỗ & Lụa
             </ArrowLink>
           </div>
         </div>
@@ -182,15 +182,15 @@ function Highlights() {
         </h2>
       </div>
       <div className="mt-16 grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-12">
-        <Photo name="ceramics" alt="Stoneware bowls on an oak shelf" className="col-span-1 aspect-[3/4] md:col-span-2 md:mt-0" />
+        <Photo name="ceramics" alt="Bát gốm đá trên kệ gỗ sồi" className="col-span-1 aspect-[3/4] md:col-span-2 md:mt-0" />
         <p className="col-span-1 max-w-[17rem] text-[13px] leading-snug text-ink-2 md:col-span-3 md:pt-1">{HOME.highlightsBody}</p>
         <figure className="col-span-1 md:col-span-3">
           <figcaption className="label-sm mb-2 tabular-nums text-ink-2">02</figcaption>
-          <Photo name="samples" alt="Material samples: oak, travertine, linen and paint chips" className="aspect-[3/4]" />
+          <Photo name="samples" alt="Mẫu vật liệu: sồi, travertine, lanh và thẻ màu sơn" className="aspect-[3/4]" />
         </figure>
         <figure className="col-span-1 md:col-span-4">
           <figcaption className="label-sm mb-2 tabular-nums text-ink-2">03</figcaption>
-          <Photo name="stair" alt="A floating oak stair against white plaster" className="aspect-[4/5]" />
+          <Photo name="stair" alt="Cầu thang sồi vươn trên tường vôi trắng" className="aspect-[4/5]" />
         </figure>
       </div>
       <dl className="container-page mt-20 grid grid-cols-2 gap-y-10 border-t border-line pt-8 md:grid-cols-4">
@@ -216,7 +216,7 @@ function ProcessStrip() {
           <h2 id="process-title" className="font-display max-w-[16ch] text-[clamp(2.25rem,4.4vw,4.25rem)] text-balance">
             {HOME.processTitle}
           </h2>
-          <ArrowLink to="/process">How a project runs</ArrowLink>
+          <ArrowLink to="/process">Một công trình diễn ra thế nào</ArrowLink>
         </div>
       </div>
       <ol className="mt-12 grid gap-px overflow-hidden rounded-[var(--radius-md)] bg-line sm:grid-cols-2 lg:grid-cols-5">

@@ -30,27 +30,27 @@ const STEP_FIELDS: (keyof BookingInput)[][] = [
 function Summary({ draft }: { draft: BookingInput }) {
   const pkg = PACKAGES.find((p) => p.id === draft.package)
   const rows = [
-    { label: 'Package', value: pkg?.name },
-    { label: 'Where', value: BOOK.formats.find((f) => f.id === draft.format)?.label },
-    { label: 'Rooms', value: draft.rooms?.length ? draft.rooms.join(', ') : undefined },
+    { label: 'Gói', value: pkg?.name },
+    { label: 'Địa điểm', value: BOOK.formats.find((f) => f.id === draft.format)?.label },
+    { label: 'Phòng', value: draft.rooms?.length ? draft.rooms.join(', ') : undefined },
     { label: 'Property', value: [draft.property, draft.postcode?.toUpperCase()].filter(Boolean).join(', ') || undefined },
     { label: 'Budget', value: draft.budget },
-    { label: 'When', value: draft.date ? `${longDate(draft.date)}${draft.time ? ` at ${draft.time}` : ''}` : undefined },
+    { label: 'Thời gian', value: draft.date ? `${longDate(draft.date)}${draft.time ? ` at ${draft.time}` : ''}` : undefined },
   ]
   return (
-    <aside aria-label="Your booking so far" className="rounded-[var(--radius-md)] bg-card p-5 shadow-[var(--shadow-inset)]">
+    <aside aria-label="Lịch hẹn của bạn" className="rounded-[var(--radius-md)] bg-card p-5 shadow-[var(--shadow-inset)]">
       {pkg ? <Photo name={pkg.image} alt="" className="aspect-[16/10] rounded-[var(--radius-sm)]" /> : <div className="aspect-[16/10] rounded-[var(--radius-sm)] bg-paper-2" />}
       <dl className="mt-5 flex flex-col">
         {rows.map((r) => (
           <div key={r.label} className="flex justify-between gap-4 border-b border-line py-2.5 text-[14px] last:border-0">
             <dt className="text-muted">{r.label}</dt>
-            <dd className={cx('text-right font-medium', !r.value && 'font-normal text-muted')}>{r.value ?? 'Not chosen'}</dd>
+            <dd className={cx('text-right font-medium', !r.value && 'font-normal text-muted')}>{r.value ?? 'Chưa chọn'}</dd>
           </div>
         ))}
       </dl>
       {pkg && (
         <p className="mt-4 flex items-baseline justify-between border-t border-ink pt-4">
-          <span className="text-[14px] text-muted">{pkg.from ? 'Fees from' : 'Fee'}</span>
+          <span className="text-[14px] text-muted">{pkg.from ? 'Phí từ' : 'Fee'}</span>
           <span className="text-[28px] font-medium tracking-[-0.045em] tabular-nums">
             {money(pkg.id === 'room' ? pkg.price * Math.max(1, draft.rooms?.length ?? 1) : pkg.price)}
           </span>
@@ -65,7 +65,7 @@ function DayPicker({ value, onChange, error }: { value?: string; onChange: (iso:
   const days = useMemo(() => Array.from({ length: 21 }, (_, i) => addDays(today, i + 1)), [today])
   return (
     <fieldset aria-describedby={error ? 'day-msg' : undefined}>
-      <legend className="mb-3 text-[14px] font-medium text-ink-2">Day</legend>
+      <legend className="mb-3 text-[14px] font-medium text-ink-2">Ngày</legend>
       <div className="grid grid-cols-4 gap-2 sm:grid-cols-7">
         {days.map((iso) => {
           const d = new Date(iso + 'T12:00:00Z')
@@ -113,7 +113,7 @@ function SlotPicker({ date, value, onChange, error }: { date?: string; value?: s
         const json = (await r.json()) as { slots: Slot[] }
         if (alive) setState({ status: 'ready', slots: json.slots })
       })
-      .catch(() => alive && setState({ status: 'error', message: 'We could not load times. Check your connection.' }))
+      .catch(() => alive && setState({ status: 'error', message: 'Không tải được giờ trống. Kiểm tra kết nối.' }))
     return () => {
       alive = false
     }
@@ -121,10 +121,10 @@ function SlotPicker({ date, value, onChange, error }: { date?: string; value?: s
 
   return (
     <fieldset aria-describedby={error ? 'time-msg' : undefined} aria-busy={state.status === 'loading'}>
-      <legend className="mb-3 text-[14px] font-medium text-ink-2">Time</legend>
-      {state.status === 'idle' && <p className="text-[14px] text-muted">Choose a day to see times.</p>}
+      <legend className="mb-3 text-[14px] font-medium text-ink-2">Giờ</legend>
+      {state.status === 'idle' && <p className="text-[14px] text-muted">Chọn ngày để xem giờ trống.</p>}
       {state.status === 'loading' && (
-        <div className="flex flex-wrap gap-2" aria-label="Loading times">
+        <div className="flex flex-wrap gap-2" aria-label="Đang tải giờ trống">
           {[0, 1, 2, 3, 4].map((i) => (
             <span key={i} className="skeleton round h-10 w-20 rounded-full" />
           ))}
@@ -134,7 +134,7 @@ function SlotPicker({ date, value, onChange, error }: { date?: string; value?: s
         <div role="alert" className="flex flex-wrap items-center gap-3 text-[14px] text-danger">
           {state.message}
           <Button size="sm" variant="outline" onClick={() => setRetry((n) => n + 1)}>
-            Try again
+            Thử lại
           </Button>
         </div>
       )}
@@ -179,21 +179,21 @@ function Existing({ booking, onCancel, onNew }: { booking: ConfirmedBooking; onC
         <p className="mt-6 max-w-lg text-[17px] leading-snug text-ink-2">{BOOK.successBody}</p>
         <dl className="mt-8 grid max-w-lg grid-cols-2 gap-4 border-t border-ink pt-5">
           <div>
-            <dt className="label-sm text-muted">When</dt>
+            <dt className="label-sm text-muted">Thời gian</dt>
             <dd className="mt-0.5 font-medium">
               {booking.date && longDate(booking.date)} at {booking.time}
             </dd>
           </div>
           <div>
-            <dt className="label-sm text-muted">Package</dt>
+            <dt className="label-sm text-muted">Gói</dt>
             <dd className="mt-0.5 font-medium">{pkg?.name}</dd>
           </div>
           <div>
-            <dt className="label-sm text-muted">Where</dt>
+            <dt className="label-sm text-muted">Địa điểm</dt>
             <dd className="mt-0.5 font-medium">{BOOK.formats.find((f) => f.id === booking.format)?.label}</dd>
           </div>
           <div>
-            <dt className="label-sm text-muted">Rooms</dt>
+            <dt className="label-sm text-muted">Phòng</dt>
             <dd className="mt-0.5 font-medium">{booking.rooms?.join(', ')}</dd>
           </div>
         </dl>
@@ -202,7 +202,7 @@ function Existing({ booking, onCancel, onNew }: { booking: ConfirmedBooking; onC
             {BOOK.cancel}
           </Button>
           <Button variant="ghost" onClick={onNew}>
-            Book another
+            Đặt lịch khác
           </Button>
         </div>
       </div>
@@ -210,7 +210,7 @@ function Existing({ booking, onCancel, onNew }: { booking: ConfirmedBooking; onC
       <Modal open={confirm} onClose={() => setConfirm(false)} title={BOOK.cancel} description={BOOK.cancelConfirm}>
         <div className="flex flex-wrap justify-end gap-3">
           <Button variant="outline" onClick={() => setConfirm(false)}>
-            Keep it
+            Giữ lịch
           </Button>
           <Button
             onClick={() => {
@@ -218,7 +218,7 @@ function Existing({ booking, onCancel, onNew }: { booking: ConfirmedBooking; onC
               onCancel()
             }}
           >
-            Cancel booking
+            Huỷ lịch hẹn
           </Button>
         </div>
       </Modal>
@@ -269,7 +269,7 @@ export function Book() {
         booking={booking}
         onCancel={() => {
           setBooking(null)
-          toast('Your consultation was cancelled')
+          toast('Đã huỷ buổi tư vấn')
         }}
         onNew={() => setBooking(null)}
       />
@@ -289,10 +289,10 @@ export function Book() {
           <p className="mt-4 max-w-lg text-[16px] text-ink-2">{BOOK.successBody}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <ButtonLink to="/portfolio" icon>
-              Keep browsing rooms
+              Xem tiếp các phòng
             </ButtonLink>
             <Button variant="outline" onClick={() => setJustBooked(false)}>
-              Manage booking
+              Quản lý lịch hẹn
             </Button>
           </div>
         </motion.div>
@@ -335,7 +335,7 @@ export function Book() {
     window.scrollTo({ top: 0 })
   }
 
-  const titles = ['Choose a package', 'Tell us about the rooms', 'Pick a time', 'How do we reach you?']
+  const titles = ['Chọn gói dịch vụ', 'Kể về các phòng', 'Chọn giờ', 'Liên hệ với bạn thế nào?']
 
   return (
     <section className="container-page pt-28 pb-24 md:pt-36">
@@ -370,7 +370,7 @@ export function Book() {
                 {step === 0 && (
                   <>
                     <fieldset aria-describedby={errors.package ? 'pkg-msg' : undefined}>
-                      <legend className="mb-3 text-[14px] font-medium text-ink-2">Package</legend>
+                      <legend className="mb-3 text-[14px] font-medium text-ink-2">Gói</legend>
                       <div className="grid gap-2">
                         {PACKAGES.map((p) => (
                           <label key={p.id} className="relative block cursor-pointer">
@@ -382,7 +382,7 @@ export function Book() {
                                 <span className="block text-[13px] text-muted">{p.duration}</span>
                               </span>
                               <span className="text-right text-[18px] font-medium tracking-[-0.03em] tabular-nums">
-                                {p.from && <span className="mr-1 text-[13px] font-normal text-muted">from</span>}
+                                {p.from && <span className="mr-1 text-[13px] font-normal text-muted">từ</span>}
                                 {money(p.price)}
                               </span>
                               <span className={cx('round grid size-6 shrink-0 place-items-center rounded-full border', draft.package === p.id ? 'border-ink bg-ink text-paper' : 'border-line-strong text-transparent')} aria-hidden>
@@ -399,7 +399,7 @@ export function Book() {
                       )}
                     </fieldset>
                     <ChoiceChips
-                      label="Where shall we meet?"
+                      label="Gặp nhau ở đâu?"
                       name="format"
                       options={BOOK.formats.map((f) => ({ value: f.id, label: f.label }))}
                       value={draft.format ?? ''}
@@ -412,7 +412,7 @@ export function Book() {
                 {step === 1 && (
                   <>
                     <ChoiceChips
-                      label="Which rooms?"
+                      label="Phòng nào?"
                       name="rooms"
                       multiple
                       options={ROOM_TYPES}
@@ -425,15 +425,15 @@ export function Book() {
                     />
                     <div className="grid gap-6 sm:grid-cols-2">
                       <SelectField
-                        label="Property"
+                        label="Loại nhà"
                         options={BOOK.propertyTypes}
-                        placeholder="Choose one"
+                        placeholder="Chọn một"
                         value={draft.property ?? ''}
                         onChange={(e) => set('property', e.target.value)}
                         error={errors.property}
                       />
                       <TextField
-                        label="Postcode"
+                        label="Quận / khu vực"
                         autoComplete="postal-code"
                         value={draft.postcode ?? ''}
                         onChange={(e) => set('postcode', e.target.value)}
@@ -441,7 +441,7 @@ export function Book() {
                         hint="So we can match you with a nearby designer"
                       />
                     </div>
-                    <ChoiceChips label="Overall budget, including furniture and works" name="budget" options={BOOK.budgets} value={draft.budget ?? ''} onChange={(v) => set('budget', v)} error={errors.budget} />
+                    <ChoiceChips label="Ngân sách chung, gồm nội thất và nhân công" name="budget" options={BOOK.budgets} value={draft.budget ?? ''} onChange={(v) => set('budget', v)} error={errors.budget} />
                   </>
                 )}
 
@@ -462,18 +462,18 @@ export function Book() {
                 {step === 3 && (
                   <>
                     <div className="grid gap-6 sm:grid-cols-2">
-                      <TextField label="Full name" autoComplete="name" value={draft.name ?? ''} onChange={(e) => set('name', e.target.value)} error={errors.name} />
+                      <TextField label="Họ và tên" autoComplete="name" value={draft.name ?? ''} onChange={(e) => set('name', e.target.value)} error={errors.name} />
                       <TextField label="Email" type="email" autoComplete="email" value={draft.email ?? ''} onChange={(e) => set('email', e.target.value)} error={errors.email} />
-                      <TextField label="Phone" type="tel" autoComplete="tel" optional value={draft.phone ?? ''} onChange={(e) => set('phone', e.target.value)} error={errors.phone} />
+                      <TextField label="Số điện thoại" type="tel" autoComplete="tel" optional value={draft.phone ?? ''} onChange={(e) => set('phone', e.target.value)} error={errors.phone} />
                     </div>
                     <TextArea
-                      label="Anything we should know?"
+                      label="Cần lưu ý thêm điều gì?"
                       optional
                       maxLength={2000}
                       value={draft.notes ?? ''}
                       onChange={(e) => set('notes', e.target.value)}
                       error={errors.notes}
-                      placeholder="Timings, pets, the one thing that has to stay"
+                      placeholder="Thời gian mong muốn, thú nuôi, món nhất định phải giữ"
                     />
                     {(quiz.result || savedIds.length > 0) && (
                       <div className="flex flex-col gap-2 rounded-[var(--radius-md)] bg-olive-soft p-4">
@@ -503,10 +503,10 @@ export function Book() {
 
             <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-6">
               <Button variant="ghost" onClick={() => setStep((s) => Math.max(0, s - 1))} disabled={step === 0} className={cx(step === 0 && 'invisible')}>
-                Back
+                Quay lại
               </Button>
               <Button type="submit" icon loading={submitting} size="lg">
-                {step < 3 ? 'Continue' : 'Request consultation'}
+                {step < 3 ? 'Continue' : 'Gửi yêu cầu tư vấn'}
               </Button>
             </div>
           </form>

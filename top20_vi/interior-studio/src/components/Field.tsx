@@ -29,7 +29,7 @@ function Frame({ id, label, hint, error, optional, className, children }: Shared
     <div className={cx('flex flex-col gap-1.5', className)}>
       <label htmlFor={id} className="text-[14px] font-medium text-ink-2">
         {label}
-        {optional && <span className="ml-1.5 font-normal text-muted">optional</span>}
+        {optional && <span className="ml-1.5 font-normal text-muted">không bắt buộc</span>}
       </label>
       {children}
       <Message id={id} error={error} hint={hint} />

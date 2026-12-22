@@ -77,7 +77,7 @@ function Result({ style, onRetake }: { style: StyleId; onRetake: () => void }) {
               <Swatch key={hex} hex={hex} size="lg" />
             ))}
           </div>
-          <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Key materials">
+          <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Vật liệu chính">
             {s.materials.map((m) => (
               <li key={m} className="round rounded-full bg-paper-2 px-3 py-1 text-[13px] text-ink-2">
                 {m}
@@ -181,13 +181,13 @@ export function Quiz() {
           className="round -ml-3 inline-flex min-h-10 items-center gap-2 rounded-full px-3 text-[14px] font-medium hover:bg-paper-2"
         >
           <ArrowLeft className="size-4" strokeWidth={1.75} aria-hidden />
-          Back
+          Quay lại
         </button>
         <p className="label-sm tabular-nums text-muted" aria-live="polite">
           Question {step + 1} of {QUIZ.length}
         </p>
       </div>
-      <div className="mt-4 h-[3px] overflow-hidden rounded-full bg-line" role="progressbar" aria-label="Quiz progress" aria-valuemin={0} aria-valuemax={QUIZ.length} aria-valuenow={step}>
+      <div className="mt-4 h-[3px] overflow-hidden rounded-full bg-line" role="progressbar" aria-label="Tiến độ trắc nghiệm" aria-valuemin={0} aria-valuemax={QUIZ.length} aria-valuenow={step}>
         <motion.div className="h-full bg-ink" animate={{ width: `${progress * 100}%` }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }} />
       </div>
       <div className="mt-12">

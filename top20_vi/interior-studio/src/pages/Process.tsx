@@ -28,7 +28,7 @@ export function Process() {
       <PageHeader label={PROCESS_PAGE.label} title={PROCESS_PAGE.title} intro={PROCESS_PAGE.intro} />
 
       <div className="container-page grid gap-10 pb-24 md:grid-cols-12">
-        <nav aria-label="Phases" className="hidden md:col-span-4 md:block">
+        <nav aria-label="Các giai đoạn" className="hidden md:col-span-4 md:block">
           <ol className="sticky top-24 flex flex-col border-t border-ink">
             {PROCESS.map((p, i) => (
               <li key={p.number} className="border-b border-line">
@@ -94,12 +94,12 @@ export function Process() {
       <section aria-labelledby="process-faq" className="bg-card py-20">
         <div className="container-page grid gap-10 md:grid-cols-12">
           <div className="md:col-span-4">
-            <Label>Before you book</Label>
+            <Label>Trước khi đặt lịch</Label>
             <h2 id="process-faq" className="font-display mt-5 text-[clamp(2.25rem,4vw,4rem)] text-balance">
-              Ready when you are
+              Sẵn sàng khi bạn rảnh
             </h2>
             <ButtonLink to="/book" icon className="mt-8">
-              Book a consultation
+              Đặt lịch tư vấn
             </ButtonLink>
           </div>
           <Accordion items={SERVICES_PAGE.faq} className="md:col-span-7 md:col-start-6" />

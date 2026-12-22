@@ -40,9 +40,9 @@ export function Portfolio() {
     <>
       <PageHeader label={PORTFOLIO_PAGE.label} title={PORTFOLIO_PAGE.title} intro={PORTFOLIO_PAGE.intro} />
 
-      <section aria-label="Rooms" className="container-page pb-24">
+      <section aria-label="Phòng" className="container-page pb-24">
         <div className="sticky top-14 z-20 -mx-4 flex flex-col gap-3 border-y border-line bg-paper/92 px-4 py-3 backdrop-blur md:top-14 md:-mx-7 md:flex-row md:items-center md:justify-between md:px-7">
-          <FilterBar label="Filter by room" options={FILTERS} value={filter} onChange={(room) => update({ room })} counts={counts} />
+          <FilterBar label="Lọc theo phòng" options={FILTERS} value={filter} onChange={(room) => update({ room })} counts={counts} />
           <button
             type="button"
             aria-pressed={savedOnly}
@@ -68,7 +68,7 @@ export function Portfolio() {
           <div className="mt-6 flex flex-col items-start gap-5 rounded-[var(--radius-md)] bg-card p-8 shadow-[var(--shadow-inset)] md:p-12">
             <p className="max-w-md text-[19px] leading-snug tracking-[-0.02em]">{PORTFOLIO_PAGE.empty}</p>
             <Button variant="outline" onClick={() => update({ room: 'All', saved: false })}>
-              Show all rooms
+              Xem tất cả phòng
             </Button>
           </div>
         ) : (
@@ -93,10 +93,10 @@ export function Portfolio() {
 
       <section aria-labelledby="projects-title" className="container-page pb-28">
         <div className="border-t border-ink pt-5">
-          <Label>Whole projects</Label>
+          <Label>Cả công trình</Label>
         </div>
         <h2 id="projects-title" className="font-display mt-5 text-[clamp(2.5rem,5vw,5rem)]">
-          Projects
+          Công trình
         </h2>
         <ul className="mt-10 flex flex-col">
           {PROJECTS.map((p, i) => (
@@ -112,7 +112,7 @@ export function Portfolio() {
                 <br />
                 {p.rooms.length} rooms, {p.size}
               </p>
-              <ArrowLink to={`/portfolio/${p.slug}`}>View project</ArrowLink>
+              <ArrowLink to={`/portfolio/${p.slug}`}>Xem công trình</ArrowLink>
             </li>
           ))}
         </ul>

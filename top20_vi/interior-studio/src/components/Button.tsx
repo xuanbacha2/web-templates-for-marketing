@@ -87,7 +87,7 @@ export const IconButton = forwardRef<
   )
 })
 
-/** The quiet text link with an arrow used under sections ("All rooms"). */
+/** The quiet text link with an arrow used under sections ("Tất cả phòng"). */
 export function ArrowLink({ to, children, className, tone = 'dark', 'data-force': force }: { to: string; children: ReactNode; className?: string; tone?: 'dark' | 'light'; 'data-force'?: string }) {
   return (
     <Link

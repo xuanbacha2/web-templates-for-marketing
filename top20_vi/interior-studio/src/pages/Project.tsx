@@ -22,13 +22,13 @@ export function ProjectPage() {
     { label: 'Location', value: project.location },
     { label: 'Size', value: project.size },
     { label: 'Duration', value: project.duration },
-    { label: 'Package', value: pkg.name },
+    { label: 'Gói', value: pkg.name },
   ]
 
   return (
     <article>
       <header className="container-page pt-28 md:pt-36">
-        <nav aria-label="Breadcrumb" className="label-sm text-muted">
+        <nav aria-label="Đường dẫn" className="label-sm text-muted">
           <Link to="/portfolio" className="link-underline inline-flex min-h-10 items-center">
             Portfolio
           </Link>
@@ -55,18 +55,18 @@ export function ProjectPage() {
 
       <section aria-labelledby="brief-title" className="container-page grid gap-8 py-20 md:grid-cols-12">
         <div className="md:col-span-3">
-          <Label>The brief</Label>
+          <Label>Đề bài</Label>
           <h2 id="brief-title" className="sr-only">
-            The brief
+            Đề bài
           </h2>
         </div>
         <p className="font-statement text-[clamp(1.75rem,3.4vw,3rem)] text-pretty md:col-span-8">{project.brief}</p>
       </section>
 
       <div className="container-page grid gap-10 pb-24 md:grid-cols-12">
-        <nav aria-label="Rooms in this project" className="md:col-span-3">
+        <nav aria-label="Các phòng trong công trình" className="md:col-span-3">
           <div className="md:sticky md:top-24">
-            <Label>Room by room</Label>
+            <Label>Từng phòng một</Label>
             <ol className="mt-4 flex flex-wrap gap-2 md:flex-col md:gap-0">
               {project.rooms.map((r, i) => (
                 <li key={r.id}>
@@ -78,7 +78,7 @@ export function ProjectPage() {
               ))}
             </ol>
             <div className="mt-8 hidden md:block">
-              <Label>Palette</Label>
+              <Label>Bảng màu</Label>
               <div className="mt-4 grid grid-cols-2 gap-3">
                 {project.palette.map((c) => (
                   <Swatch key={c.hex} hex={c.hex} name={c.name} />
@@ -107,7 +107,7 @@ export function ProjectPage() {
                   </div>
                   <div className="md:col-span-5">
                     <p className="text-[16px] leading-snug text-ink-2">{r.body}</p>
-                    <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Materials">
+                    <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Vật liệu">
                       {r.materials.map((m) => (
                         <li key={m} className="round rounded-full bg-paper-2 px-3 py-1 text-[13px] text-ink-2">
                           {m}
@@ -122,11 +122,11 @@ export function ProjectPage() {
 
           {project.beforeAfter && (
             <section aria-labelledby="ba-title">
-              <Label>Before and after</Label>
+              <Label>Trước và sau</Label>
               <h2 id="ba-title" className="mt-2 text-[clamp(1.75rem,3vw,2.75rem)] leading-none font-medium tracking-[-0.045em]">
-                Drag to compare
+                Kéo để so sánh
               </h2>
-              <BeforeAfter className="mt-5" before={project.beforeAfter.before} after={project.beforeAfter.after} label="Compare the room before and after the redesign" />
+              <BeforeAfter className="mt-5" before={project.beforeAfter.before} after={project.beforeAfter.after} label="So sánh phòng trước và sau cải tạo" />
               <p className="label-sm mt-3 text-muted">{project.beforeAfter.caption}</p>
             </section>
           )}
@@ -139,17 +139,17 @@ export function ProjectPage() {
         </div>
       </div>
 
-      <section aria-label="Next" className="on-dark bg-night text-snow">
+      <section aria-label="Tiếp" className="on-dark bg-night text-snow">
         <div className="container-page grid gap-8 py-16 md:grid-cols-12 md:items-end">
           <div className="md:col-span-6">
-            <Label tone="light">Planning something like this?</Label>
-            <p className="mt-4 text-[clamp(1.75rem,3vw,2.75rem)] leading-[1.05] font-medium tracking-[-0.04em]">Start with a two-hour consultation in your own home.</p>
+            <Label tone="light">Bạn cũng đang chuẩn bị căn tương tự?</Label>
+            <p className="mt-4 text-[clamp(1.75rem,3vw,2.75rem)] leading-[1.05] font-medium tracking-[-0.04em]">Bắt đầu bằng buổi tư vấn hai tiếng tại nhà bạn.</p>
             <ButtonLink to={`/book?package=${project.package}`} variant="light" icon className="mt-6">
-              Book a consultation
+              Đặt lịch tư vấn
             </ButtonLink>
           </div>
           <Link to={`/portfolio/${next.slug}`} className="group md:col-span-5 md:col-start-8">
-            <span className="label-sm text-snow-muted">Next project</span>
+            <span className="label-sm text-snow-muted">Công trình tiếp</span>
             <span className="mt-2 flex items-center gap-4">
               <Photo name={next.cover} alt="" className="aspect-square w-24 shrink-0" />
               <span className="text-[clamp(1.75rem,3vw,2.75rem)] leading-none font-medium tracking-[-0.045em] group-hover:underline">{next.name}</span>
@@ -158,7 +158,7 @@ export function ProjectPage() {
         </div>
       </section>
       <div className="container-page py-6">
-        <ArrowLink to="/portfolio">Back to the portfolio</ArrowLink>
+        <ArrowLink to="/portfolio">Về mục công trình</ArrowLink>
       </div>
     </article>
   )

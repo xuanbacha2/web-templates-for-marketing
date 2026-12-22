@@ -12,13 +12,13 @@ export function PackageCard({ pkg, featured, className, compact }: { pkg: Packag
     <article className={cx('flex flex-col rounded-[var(--radius-md)] p-5 md:p-6', featured ? 'on-dark bg-night text-snow' : 'bg-card shadow-[var(--shadow-inset)]', className)}>
       <div className="flex items-start justify-between gap-4">
         <span className={cx('label-sm tabular-nums', featured ? 'text-snow-muted' : 'text-muted')}>{pkg.number}</span>
-        {featured && <span className="round rounded-full bg-snow px-2.5 py-1 text-[12px] font-medium text-ink">Most chosen</span>}
+        {featured && <span className="round rounded-full bg-snow px-2.5 py-1 text-[12px] font-medium text-ink">Nhiều khách chọn</span>}
       </div>
       <h3 className="mt-6 text-[clamp(1.75rem,2.6vw,2.5rem)] leading-none font-medium tracking-[-0.045em]">{pkg.name}</h3>
       <p className={cx('mt-3 text-[15px] leading-snug text-pretty', featured ? 'text-snow-muted' : 'text-ink-2')}>{pkg.summary}</p>
       {!compact && <Photo name={pkg.image} alt="" className="mt-6 aspect-[16/10] rounded-[var(--radius-sm)]" />}
       <p className="mt-6 flex items-baseline gap-2">
-        {pkg.from && <span className={cx('text-[14px]', featured ? 'text-snow-muted' : 'text-muted')}>from</span>}
+        {pkg.from && <span className={cx('text-[14px]', featured ? 'text-snow-muted' : 'text-muted')}>từ</span>}
         <span className="text-[40px] leading-none font-medium tracking-[-0.05em] tabular-nums">{money(pkg.price)}</span>
         <span className={cx('text-[14px]', featured ? 'text-snow-muted' : 'text-muted')}>{pkg.unit}</span>
       </p>
@@ -35,7 +35,7 @@ export function PackageCard({ pkg, featured, className, compact }: { pkg: Packag
       )}
       <div className="mt-auto pt-8">
         <ButtonLink to={`/book?package=${pkg.id}`} variant={featured ? 'light' : 'solid'} className="w-full" icon>
-          Book this package<span className="sr-only">: {pkg.name}</span>
+          Đặt gói này<span className="sr-only">: {pkg.name}</span>
         </ButtonLink>
       </div>
     </article>

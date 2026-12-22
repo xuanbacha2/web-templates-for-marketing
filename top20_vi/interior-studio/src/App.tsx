@@ -25,7 +25,7 @@ function ScrollManager() {
       if (el) {
         // Wait for the page transition to mount the target.
         const t = window.setTimeout(() => el.scrollIntoView({ block: 'start' }), 350)
-        return () => window.clearTimeout(t)
+        return () => window.clearGiờout(t)
       }
     }
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })

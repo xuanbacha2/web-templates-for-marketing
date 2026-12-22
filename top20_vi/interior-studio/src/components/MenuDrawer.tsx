@@ -18,13 +18,13 @@ export function MenuDrawer({ open, onClose, savedCount }: { open: boolean; onClo
 function Panel({ onClose, savedCount }: { onClose: () => void; savedCount: number }) {
   const ref = useRef<HTMLDivElement>(null)
   useFocusTrap(true, ref, onClose)
-  const links = [...NAV, { label: savedCount ? `Ideas board (${savedCount})` : 'Ideas board', to: '/saved' }]
+  const links = [...NAV, { label: savedCount ? `Bảng ý tưởng (${savedCount})` : 'Bảng ý tưởng', to: '/saved' }]
   return (
     <motion.div
       ref={ref}
       role="dialog"
       aria-modal="true"
-      aria-label="Menu"
+      aria-label="Menu website"
       tabIndex={-1}
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
@@ -34,11 +34,11 @@ function Panel({ onClose, savedCount }: { onClose: () => void; savedCount: numbe
     >
       <div className="container-page flex items-center justify-between pt-3">
         <Logo tone="light" onClick={onClose} />
-        <IconButton tone="light" aria-label="Close menu" onClick={onClose} data-autofocus>
+        <IconButton tone="light" aria-label="Đóng menu" onClick={onClose} data-autofocus>
           <X className="size-5" strokeWidth={1.75} />
         </IconButton>
       </div>
-      <nav aria-label="Menu" className="container-page mt-10 flex-1">
+      <nav aria-label="Menu website" className="container-page mt-10 flex-1">
         <ul className="flex flex-col">
           {links.map((item, i) => (
             <motion.li
@@ -67,7 +67,7 @@ function Panel({ onClose, savedCount }: { onClose: () => void; savedCount: numbe
           <p>{BRAND.phone}</p>
         </div>
         <ButtonLink to="/book" variant="light" icon onClick={onClose}>
-          Book a consultation
+          Đặt lịch tư vấn
         </ButtonLink>
       </div>
     </motion.div>

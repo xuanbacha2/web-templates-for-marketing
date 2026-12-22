@@ -30,7 +30,7 @@ const COLORS = [
 
 const TYPE = [
   { name: 'Wordmark', cls: 'wordmark text-[8rem]', spec: '600, 22.4vw in the hero, tracking -0.042em', sample: 'linen&oak' },
-  { name: 'Display', cls: 'font-display text-[5.5rem]', spec: '500, clamp(3rem, 8.6vw, 8.5rem), line 0.92', sample: 'Room by room' },
+  { name: 'Display', cls: 'font-display text-[5.5rem]', spec: '500, clamp(3rem, 8.6vw, 8.5rem), line 0.92', sample: 'Từng phòng một' },
   { name: 'Statement', cls: 'font-statement text-[3.25rem]', spec: '400, 4.6vw, line 1.04, tracking -0.04em', sample: 'We design refined homes' },
   { name: 'Title', cls: 'text-[2.5rem] leading-none font-medium tracking-[-0.045em]', spec: '500, clamp(1.75rem, 3vw, 2.75rem)', sample: 'Design consultation' },
   { name: 'Body large', cls: 'text-[17px] leading-snug', spec: '400, 17px, line 1.375', sample: 'Fixed fees, agreed before we begin.' },
@@ -208,7 +208,7 @@ export function Styleguide() {
           <Row key={v} label={v}>
             {STATES.map((s) => (
               <Button key={s} variant={v} data-force={s === 'default' ? undefined : s}>
-                {s === 'default' ? 'Book a consultation' : s}
+                {s === 'default' ? 'Đặt lịch tư vấn' : s}
               </Button>
             ))}
             <Button variant={v} disabled>
@@ -247,7 +247,7 @@ export function Styleguide() {
               <Plus className="size-4" strokeWidth={1.75} />
             </IconButton>
           ))}
-          <IconButton tone="glass" aria-label="Close">
+          <IconButton tone="glass" aria-label="Đóng">
             <X className="size-4" strokeWidth={1.75} />
           </IconButton>
           <IconButton aria-label="Disabled" disabled>
@@ -255,7 +255,7 @@ export function Styleguide() {
           </IconButton>
         </Row>
         <Row label="Arrow link">
-          <ArrowLink to="/portfolio">All rooms</ArrowLink>
+          <ArrowLink to="/portfolio">Tất cả phòng</ArrowLink>
           <ArrowLink to="/portfolio" data-force="hover">
             Hover
           </ArrowLink>
@@ -298,7 +298,7 @@ export function Styleguide() {
         </Row>
         <Row label="Multi select">
           <ChoiceChips
-            label="Rooms"
+            label="Phòng"
             hideLabel
             name="sg-rooms"
             multiple
@@ -319,7 +319,7 @@ export function Styleguide() {
           <Checkbox label="Disabled" disabled />
         </Row>
         <Row label="Stepper">
-          <Stepper steps={['Package', 'Your project', 'Date and time', 'Your details']} current={2} className="w-full max-w-xl" />
+          <Stepper steps={['Gói', 'Your project', 'Date and time', 'Your details']} current={2} className="w-full max-w-xl" />
         </Row>
       </Section>
 
@@ -337,7 +337,7 @@ export function Styleguide() {
             <Heart className="size-5 text-muted" strokeWidth={1.75} aria-hidden />
             <p className="text-[19px] leading-snug tracking-[-0.02em]">Empty state: nothing saved yet.</p>
             <Button variant="outline" size="sm">
-              Browse the portfolio
+              Xem công trình
             </Button>
           </div>
           <div className="on-dark min-w-0 rounded-[var(--radius-md)] bg-night p-6 text-snow sm:p-8">
@@ -379,7 +379,7 @@ export function Styleguide() {
           </div>
           <div>
             <BeforeAfter before="before" after="after" label="Style guide before and after slider" />
-            <p className="label-sm mt-2 text-muted">Before and after: drag or use arrow keys.</p>
+            <p className="label-sm mt-2 text-muted">Trước và sau: drag or use arrow keys.</p>
           </div>
         </div>
       </Section>

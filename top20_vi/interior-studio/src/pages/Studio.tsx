@@ -11,8 +11,8 @@ export function Studio() {
     <>
       <PageHeader label={STUDIO_PAGE.label} title={STUDIO_PAGE.title} intro={STUDIO_PAGE.intro} />
       <div className="container-page grid grid-cols-12 gap-3 pb-24">
-        <Photo name="samples" alt="Material samples on the studio table" className="col-span-5 aspect-[3/4] md:col-span-3" />
-        <Photo name="house" alt="A finished house at dusk" className="col-span-7 aspect-[4/3] self-end md:col-span-5" />
+        <Photo name="samples" alt="Mẫu vật liệu trên bàn xưởng" className="col-span-5 aspect-[3/4] md:col-span-3" />
+        <Photo name="house" alt="Ngôi nhà hoàn thiện lúc chiều muộn" className="col-span-7 aspect-[4/3] self-end md:col-span-5" />
         <Photo name="ceramics" alt="" className="hidden aspect-[3/4] md:col-span-3 md:col-start-10 md:block" />
       </div>
 
@@ -63,7 +63,7 @@ export function Studio() {
       <section aria-labelledby="visit-heading" className="on-dark bg-night text-snow">
         <div className="container-page grid gap-10 py-20 md:grid-cols-12">
           <div className="md:col-span-6">
-            <Label tone="light">Visit the studio</Label>
+            <Label tone="light">Ghé xem xưởng</Label>
             <h2 id="visit-heading" className="font-display mt-5 text-[clamp(2.5rem,5vw,5rem)]">
               {BRAND.address[0]}
             </h2>
@@ -71,7 +71,7 @@ export function Studio() {
               {BRAND.address[1]}. {BRAND.hours}.
             </p>
             <ButtonLink to="/book" variant="light" icon className="mt-8">
-              Book a studio visit
+              Đặt lịch xem xưởng
             </ButtonLink>
           </div>
           <Photo name="hall" alt="" className="aspect-[4/3] md:col-span-5 md:col-start-8" />

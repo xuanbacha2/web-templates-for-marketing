@@ -37,7 +37,7 @@ export function Header({ tone = 'dark' }: { tone?: 'dark' | 'light' }) {
       <header className={cx('absolute inset-x-0 top-0 z-40', light && 'on-dark')}>
         <div className="container-page grid grid-cols-12 items-start gap-x-4 pt-4 md:pt-5">
           <Logo tone={tone} className="col-span-6 -mt-1.5 md:col-span-3" />
-          <nav aria-label="Main" className="col-span-3 col-start-8 hidden md:block lg:col-span-2 lg:col-start-9">
+          <nav aria-label="Menu chính" className="col-span-3 col-start-8 hidden md:block lg:col-span-2 lg:col-start-9">
             <ul className="flex flex-col">
               {NAV.map((item) => (
                 <li key={item.to}>
@@ -55,11 +55,11 @@ export function Header({ tone = 'dark' }: { tone?: 'dark' | 'light' }) {
           </nav>
           <div className="col-span-6 flex items-start justify-end gap-5 md:col-span-1 md:col-start-12 lg:col-span-2 lg:col-start-11">
             <Link to="/saved" className={cx('hidden text-[13px] leading-[1.15] font-medium transition-opacity hover:opacity-60 lg:inline-block', text)}>
-              Ideas board{ids.length > 0 && <span className="tabular-nums"> ({ids.length})</span>}
+              Bảng ý tưởng{ids.length > 0 && <span className="tabular-nums"> ({ids.length})</span>}
             </Link>
             <Link to="/book" className={cx('hidden items-center gap-1.5 text-[13px] leading-[1.15] font-medium transition-opacity hover:opacity-60 md:inline-flex', text)}>
               <Mark />
-              Book
+              Đặt lịch
             </Link>
             <button
               type="button"
@@ -87,7 +87,7 @@ export function Header({ tone = 'dark' }: { tone?: 'dark' | 'light' }) {
               <Logo className="text-[19px]" />
               <div className="flex items-center gap-2">
                 <Link to="/book" className="round hidden h-10 items-center gap-2 rounded-full bg-ink px-4 text-[14px] font-medium text-paper transition-colors hover:bg-ink-2 sm:inline-flex">
-                  Book a consultation
+                  Đặt lịch tư vấn
                 </Link>
                 <button type="button" onClick={() => setOpen(true)} className="round inline-flex h-10 items-center gap-2 rounded-full px-3 text-[14px] font-medium hover:bg-paper-2" aria-haspopup="dialog">
                   <Menu className="size-5" strokeWidth={1.75} aria-hidden />

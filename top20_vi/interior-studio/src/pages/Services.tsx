@@ -13,8 +13,8 @@ import { cx } from '../lib/cx'
 import { money } from '../lib/format'
 
 function Cell({ v }: { v: boolean | string }) {
-  if (v === true) return <Check className="mx-auto size-4 text-olive" strokeWidth={2.25} aria-label="Included" />
-  if (v === false) return <Minus className="mx-auto size-4 text-line-strong" strokeWidth={2} aria-label="Not included" />
+  if (v === true) return <Check className="mx-auto size-4 text-olive" strokeWidth={2.25} aria-label="Có trong gói" />
+  if (v === false) return <Minus className="mx-auto size-4 text-line-strong" strokeWidth={2} aria-label="Không có trong gói" />
   return <span className="text-[14px] text-ink-2">{v}</span>
 }
 
@@ -27,12 +27,12 @@ function Compare() {
       <h2 id="compare-title" className="sr-only">
         {COMPARE.title}
       </h2>
-      <div className="mt-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Package comparison table">
+      <div className="mt-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Bảng so sánh gói">
         <table className="w-full min-w-[36rem] border-collapse text-left">
           <thead>
             <tr className="border-b border-line-strong">
               <th scope="col" className="w-[34%] py-3 text-[13px] font-medium text-muted">
-                Included
+                Có trong gói
               </th>
               {PACKAGES.map((p) => (
                 <th key={p.id} scope="col" className="py-3 text-center text-[15px] font-medium tracking-[-0.02em]">
@@ -83,15 +83,15 @@ function Estimator() {
         </div>
         <div className="flex flex-col gap-8 md:col-span-7">
           <ChoiceChips
-            label="Package"
+            label="Gói"
             name="est-package"
             options={PACKAGES.map((x) => ({ value: x.id, label: x.name }))}
             value={pkg}
-            onChange={(v) => setPkg(v as PackageId)}
+            onChange={(v) => setPkg(v as GóiId)}
           />
           <div className={cx(pkg === 'consult' && 'opacity-40')}>
             <label htmlFor="est-rooms" className="flex items-baseline justify-between text-[14px] font-medium text-ink-2">
-              Rooms
+              Phòng
               <output htmlFor="est-rooms" className="text-[28px] font-medium tracking-[-0.04em] text-ink tabular-nums">
                 {pkg === 'consult' ? 'Up to 3' : rooms}
               </output>
@@ -108,7 +108,7 @@ function Estimator() {
             />
           </div>
           <fieldset>
-            <legend className="mb-3 text-[14px] font-medium text-ink-2">Extras</legend>
+            <legend className="mb-3 text-[14px] font-medium text-ink-2">Dịch vụ thêm</legend>
             <div className="grid gap-2 sm:grid-cols-2">
               {ADDONS.map((a) => (
                 <Checkbox
@@ -123,7 +123,7 @@ function Estimator() {
           </fieldset>
           <div className="flex flex-col gap-5 border-t border-ink pt-6 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p className="text-[14px] text-muted">Estimated design fee</p>
+              <p className="text-[14px] text-muted">Phí thiết kế dự kiến</p>
               <p className="text-[clamp(3rem,6vw,5rem)] leading-none font-medium tracking-[-0.055em] tabular-nums" aria-live="polite">
                 {money(total)}
               </p>
@@ -142,9 +142,9 @@ export function Services() {
   return (
     <>
       <PageHeader label={SERVICES_PAGE.label} title={SERVICES_PAGE.title} intro={SERVICES_PAGE.intro} />
-      <section aria-label="Packages" className="container-page pb-24">
+      <section aria-label="Các gói" className="container-page pb-24">
         <div className="border-t border-ink pt-5">
-          <Label number="01">Packages</Label>
+          <Label number="01">Các gói</Label>
         </div>
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           {PACKAGES.map((p, i) => (

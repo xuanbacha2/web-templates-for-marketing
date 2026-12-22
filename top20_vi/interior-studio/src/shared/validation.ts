@@ -45,39 +45,39 @@ export type BookingInput = {
 export function validateBookingStep(step: number, input: Record<string, unknown>, today = todayIso()): FieldErrors {
   const e: FieldErrors = {}
   if (step === 0) {
-    if (!PACKAGES.some((p) => p.id === str(input.package))) e.package = 'Choose a package.'
-    if (!BOOK.formats.some((f) => f.id === str(input.format))) e.format = 'Choose where to meet.'
+    if (!PACKAGES.some((p) => p.id === str(input.package))) e.package = 'Chọn gói dịch vụ.'
+    if (!BOOK.formats.some((f) => f.id === str(input.format))) e.format = 'Chọn nơi gặp.'
   }
   if (step === 1) {
     const rooms = Array.isArray(input.rooms) ? input.rooms : []
-    if (!rooms.length) e.rooms = 'Choose at least one room.'
-    else if (rooms.length > ROOM_TYPES.length || !rooms.every((r) => (ROOM_TYPES as readonly string[]).includes(String(r)))) e.rooms = 'One of those rooms is not on our list.'
-    if (!BOOK.propertyTypes.includes(str(input.property))) e.property = 'Choose the type of property.'
-    if (!BOOK.budgets.includes(str(input.budget))) e.budget = 'Choose a budget range.'
+    if (!rooms.length) e.rooms = 'Chọn ít nhất một phòng.'
+    else if (rooms.length > ROOM_TYPES.length || !rooms.every((r) => (ROOM_TYPES as readonly string[]).includes(String(r)))) e.rooms = 'Có phòng không nằm trong danh sách.'
+    if (!BOOK.propertyTypes.includes(str(input.property))) e.property = 'Chọn loại nhà.'
+    if (!BOOK.budgets.includes(str(input.budget))) e.budget = 'Chọn khoảng ngân sách.'
     const postcode = str(input.postcode)
-    if (postcode.length < 3 || postcode.length > 10) e.postcode = 'Enter the postcode of the property.'
+    if (postcode.length < 3 || postcode.length > 10) e.postcode = 'Nhập quận / khu vực của nhà.'
   }
   if (step === 2) {
     const date = str(input.date)
-    if (!DATE.test(date) || Number.isNaN(Date.parse(date))) e.date = 'Choose a day.'
-    else if (date <= today) e.date = 'Choose a day from tomorrow onwards.'
-    else if (date > addDays(today, 60)) e.date = 'We book up to 60 days ahead.'
+    if (!DATE.test(date) || Number.isNaN(Date.parse(date))) e.date = 'Chọn ngày.'
+    else if (date <= today) e.date = 'Chọn ngày từ mai trở đi.'
+    else if (date > addDays(today, 60)) e.date = 'Chúng tôi nhận lịch trước tối đa 60 ngày.'
     else if (!isOpenDay(date)) e.date = BOOK.closed
-    if (!TIME.test(str(input.time))) e.time = 'Choose a time.'
+    if (!TIME.test(str(input.time))) e.time = 'Chọn giờ.'
   }
   if (step === 3) {
     const name = str(input.name)
-    if (name.length < 2) e.name = 'Enter your full name.'
-    else if (name.length > 120) e.name = 'Keep your name under 120 characters.'
-    if (!EMAIL.test(str(input.email))) e.email = 'Enter a valid email address.'
+    if (name.length < 2) e.name = 'Nhập họ tên đầy đủ.'
+    else if (name.length > 120) e.name = 'Họ tên tối đa 120 ký tự.'
+    if (!EMAIL.test(str(input.email))) e.email = 'Nhập email hợp lệ.'
     const phone = str(input.phone)
-    if (phone && !PHONE.test(phone)) e.phone = 'Enter a valid phone number.'
-    if (str(input.notes).length > 2000) e.notes = 'Keep notes under 2,000 characters.'
+    if (phone && !PHONE.test(phone)) e.phone = 'Nhập số điện thoại hợp lệ.'
+    if (str(input.notes).length > 2000) e.notes = 'Ghi chú tối đa 2.000 ký tự.'
     const style = str(input.style)
-    if (style && !(style in STYLES)) e.style = 'That style result is not recognised.'
+    if (style && !(style in STYLES)) e.style = 'Kết quả phong cách không hợp lệ.'
     const saved = input.savedRooms
     if (saved !== undefined && (!Array.isArray(saved) || saved.length > 40 || !saved.every((id) => ROOMS.some((r) => r.id === id)))) {
-      e.savedRooms = 'Your ideas board has a room we no longer show.'
+      e.savedRooms = 'Bảng ý tưởng có phòng không còn hiển thị.'
     }
   }
   return e
@@ -88,7 +88,7 @@ export function validateBooking(input: Record<string, unknown>, today?: string):
 }
 
 export function validateSubscribe(input: Record<string, unknown>): FieldErrors {
-  return EMAIL.test(str(input.email)) ? {} : { email: 'Enter a valid email address.' }
+  return EMAIL.test(str(input.email)) ? {} : { email: 'Nhập email hợp lệ.' }
 }
 
 /** Deterministic availability for one day: the client and the Worker agree. */

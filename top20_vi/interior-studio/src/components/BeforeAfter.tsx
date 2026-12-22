@@ -9,12 +9,12 @@ export function BeforeAfter({ before, after, label, className }: { before: Image
   const id = useId()
   return (
     <div className={cx('relative aspect-[3/2] overflow-hidden rounded-[var(--radius-sm)] bg-paper-2 select-none', className)}>
-      <img src={IMAGES[before]} alt="Before the redesign" className="absolute inset-0 size-full object-cover" loading="lazy" />
+      <img src={IMAGES[before]} alt="Trước cải tạo" className="absolute inset-0 size-full object-cover" loading="lazy" />
       <div className="absolute inset-0" style={{ clipPath: `inset(0 0 0 ${pos}%)` }}>
-        <img src={IMAGES[after]} alt="After the redesign" className="absolute inset-0 size-full object-cover" loading="lazy" />
+        <img src={IMAGES[after]} alt="Sau cải tạo" className="absolute inset-0 size-full object-cover" loading="lazy" />
       </div>
-      <span className="round absolute top-3 left-3 rounded-full bg-snow/90 px-3 py-1 text-[12px] font-medium text-ink">Before</span>
-      <span className="round absolute top-3 right-3 rounded-full bg-ink/85 px-3 py-1 text-[12px] font-medium text-snow">After</span>
+      <span className="round absolute top-3 left-3 rounded-full bg-snow/90 px-3 py-1 text-[12px] font-medium text-ink">Trước</span>
+      <span className="round absolute top-3 right-3 rounded-full bg-ink/85 px-3 py-1 text-[12px] font-medium text-snow">Sau</span>
       <div className="pointer-events-none absolute inset-y-0 w-px bg-snow" style={{ left: `${pos}%` }}>
         <span className="round absolute top-1/2 left-1/2 grid size-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-snow text-ink shadow-[var(--shadow-card)]">
           <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden>

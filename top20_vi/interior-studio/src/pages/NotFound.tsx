@@ -11,14 +11,14 @@ export function NotFound() {
         <p className="mt-6 max-w-md text-[17px] text-ink-2">{NOT_FOUND.body}</p>
         <div className="mt-8 flex flex-wrap gap-3">
           <ButtonLink to="/" icon>
-            Back home
+            Quay lại home
           </ButtonLink>
           <ButtonLink to="/portfolio" variant="outline">
-            See the portfolio
+            Xem công trình
           </ButtonLink>
         </div>
       </div>
-      <Photo name="before" alt="A dated living room waiting for a redesign" className="aspect-[4/3] md:col-span-5" />
+      <Photo name="before" alt="Phòng khách cũ đang chờ cải tạo" className="aspect-[4/3] md:col-span-5" />
     </section>
   )
 }

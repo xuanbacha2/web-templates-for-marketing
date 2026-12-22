@@ -28,7 +28,7 @@ export function Footer() {
           </div>
         ))}
         <div className="md:col-span-3">
-          <Label tone="light">Visit</Label>
+          <Label tone="light">Ghé xưởng</Label>
           <address className="mt-4 flex flex-col gap-1 text-[15px] not-italic">
             {BRAND.address.map((line) => (
               <span key={line}>{line}</span>
@@ -46,7 +46,7 @@ export function Footer() {
       <div className="container-page flex flex-col gap-2 border-t border-night-line py-5 text-[13px] text-snow-muted sm:flex-row sm:justify-between">
         <p>{FOOTER.legal}</p>
         <p>
-          Photography generated for this template. <Link to="/styleguide" className="underline underline-offset-2 hover:text-snow">Style guide</Link>
+          Showroom Thảo Điền · TP.HCM · Hà Nội
         </p>
       </div>
       {/* Drawn from a pseudo-element so it stays decoration, out of the text and contrast tree. */}

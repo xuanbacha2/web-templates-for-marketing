@@ -32,12 +32,12 @@ export function Saved() {
         )}
       </PageHeader>
 
-      <section aria-label="Saved rooms" className="container-page pb-28">
+      <section aria-label="Phòng đã lưu" className="container-page pb-28">
         {rooms.length === 0 ? (
           <div className="flex flex-col items-start gap-5 rounded-[var(--radius-md)] bg-card p-8 shadow-[var(--shadow-inset)] md:p-12">
             <p className="max-w-md text-[19px] leading-snug tracking-[-0.02em]">{SAVED_PAGE.empty}</p>
             <ButtonLink to="/portfolio" icon>
-              Browse the portfolio
+              Xem công trình
             </ButtonLink>
           </div>
         ) : (
@@ -90,16 +90,16 @@ export function Saved() {
       <Modal open={confirm} onClose={() => setConfirm(false)} title={SAVED_PAGE.clear} description={SAVED_PAGE.clearConfirm}>
         <div className="flex flex-wrap justify-end gap-3">
           <Button variant="outline" onClick={() => setConfirm(false)}>
-            Keep them
+            Giữ lại
           </Button>
           <Button
             onClick={() => {
               clear()
               setConfirm(false)
-              toast('Ideas board cleared')
+              toast('Đã xoá bảng ý tưởng')
             }}
           >
-            Clear board
+            Xoá bảng
           </Button>
         </div>
       </Modal>
