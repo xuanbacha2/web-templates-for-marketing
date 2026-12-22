@@ -287,7 +287,7 @@ export function Styleguide() {
           </div>
           <div className="mt-6 grid gap-3 md:grid-cols-2">
             <FormMessage tone="error">Check the highlighted fields.</FormMessage>
-            <FormMessage tone="success">Message sent.</FormMessage>
+            <FormMessage tone="success">Đã gửi lời nhắn.</FormMessage>
           </div>
           <div className="mt-8 flex flex-wrap items-start gap-8">
             <Segmented label="Length" value={seg} onChange={setSeg} options={['15', '25', '50'].map((v) => ({ value: v, label: `${v} min` }))} />
@@ -304,7 +304,7 @@ export function Styleguide() {
           </div>
           <div className="mt-8 grid gap-8 md:grid-cols-2">
             <SwatchPicker label="Body" swatches={BODY_COLOURS} value={swatch} onChange={setSwatch} />
-            <SwatchPicker label="LED colour" swatches={LED_COLOURS} value={led} onChange={setLed} glow />
+            <SwatchPicker label="Màu LED" swatches={LED_COLOURS} value={led} onChange={setLed} glow />
           </div>
         </Section>
 

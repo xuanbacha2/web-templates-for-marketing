@@ -42,7 +42,7 @@ export function Checkout() {
     const errs = checkoutErrors(form)
     setErrors(errs)
     if (Object.keys(errs).length) {
-      setFormError('Check the highlighted fields.')
+      setFormError('Kiểm tra các ô được đánh dấu.')
       focusFirstError(errs)
       return
     }
@@ -64,7 +64,7 @@ export function Checkout() {
       totals: res.data.totals,
       customer: { name: form.name.trim(), email: form.email.trim(), city: form.city.trim(), country: form.country },
       shipping: SHIPPING[form.shipping as ShippingId].name,
-      payment: form.payment === 'card' ? 'Card on delivery (demo)' : 'Invoice (demo)',
+      payment: form.payment === 'card' ? 'Thanh toán khi nhận hàng (demo)' : 'Chuyển khoản công ty (demo)',
     }
     addOrder(order)
     clear()
@@ -76,39 +76,39 @@ export function Checkout() {
       <>
         <PageHeader title="Checkout" />
         <div className="container-page pb-24">
-          <EmptyState icon={<ShoppingBag className="size-8" aria-hidden />} title="Nothing to check out" body="Your cart is empty." action={<ButtonLink to="/shop">Configure yours</ButtonLink>} />
+          <EmptyState icon={<ShoppingBag className="size-8" aria-hidden />} title="Nothing to check out" body="Giỏ hàng đang trống." action={<ButtonLink to="/shop">Tuỳ chọn sản phẩm</ButtonLink>} />
         </div>
       </>
     )
 
   return (
     <>
-      <PageHeader title="Checkout" body={<>Demo store: no payment is taken and nothing ships. <TextLink to="/cart">Back to cart</TextLink></>} />
+      <PageHeader title="Checkout" body={<>Website demo: không thu tiền và không gửi hàng thật. <TextLink to="/cart">Về giỏ hàng</TextLink></>} />
       <div className="container-page pb-24">
         <div className="grid gap-12 lg:grid-cols-[1fr_26rem]">
           <form ref={formRef} onSubmit={submit} noValidate className="space-y-10" aria-labelledby="contact-title">
             {formError && <FormMessage tone="error">{formError}</FormMessage>}
             <fieldset className="space-y-5">
-              <legend id="contact-title" className="mb-4 text-2xl">Contact and delivery</legend>
+              <legend id="contact-title" className="mb-4 text-2xl">Liên hệ và giao hàng</legend>
               <div className="grid gap-5 sm:grid-cols-2">
-                <Field label="Full name" error={errors.name}>
+                <Field label="Họ và tên" error={errors.name}>
                   {(p) => <Input {...p} name="name" autoComplete="name" value={form.name} onChange={set('name')} />}
                 </Field>
                 <Field label="Email" error={errors.email} hint="For the receipt and tracking.">
                   {(p) => <Input {...p} name="email" type="email" autoComplete="email" value={form.email} onChange={set('email')} />}
                 </Field>
               </div>
-              <Field label="Street address" error={errors.address}>
+              <Field label="Địa chỉ" error={errors.address}>
                 {(p) => <Input {...p} name="address" autoComplete="street-address" value={form.address} onChange={set('address')} />}
               </Field>
               <div className="grid gap-5 sm:grid-cols-3">
-                <Field label="Town or city" error={errors.city}>
+                <Field label="Quận / thành phố" error={errors.city}>
                   {(p) => <Input {...p} name="city" autoComplete="address-level2" value={form.city} onChange={set('city')} />}
                 </Field>
-                <Field label="Postcode" error={errors.postcode}>
+                <Field label="Mã bưu chính" error={errors.postcode}>
                   {(p) => <Input {...p} name="postcode" autoComplete="postal-code" value={form.postcode} onChange={set('postcode')} />}
                 </Field>
-                <Field label="Country" error={errors.country}>
+                <Field label="Quốc gia" error={errors.country}>
                   {(p) => (
                     <Select {...p} name="country" autoComplete="country-name" value={form.country} onChange={set('country')}>
                       {COUNTRIES.map((c) => (
@@ -121,7 +121,7 @@ export function Checkout() {
             </fieldset>
 
             <fieldset>
-              <legend className="mb-3 text-2xl">Delivery speed</legend>
+              <legend className="mb-3 text-2xl">Tốc độ giao</legend>
               <div className="divide-y divide-line rounded-[var(--radius-md)] border border-line bg-surface px-4">
                 {(['standard', 'express'] as const).map((id) => {
                   const price = shippingPrice(sum.subtotal, id)
@@ -151,7 +151,7 @@ export function Checkout() {
               <legend className="mb-3 text-2xl">Payment</legend>
               <div className="divide-y divide-line rounded-[var(--radius-md)] border border-line bg-surface px-4">
                 <Check type="radio" name="payment" value="card" checked={form.payment === 'card'} onChange={set('payment')} className="py-3" label="Card" hint="In the real store this opens a hosted payment page. Here nothing is charged." />
-                <Check type="radio" name="payment" value="invoice" checked={form.payment === 'invoice'} onChange={set('payment')} className="py-3" label="Invoice for teams" hint="Net 30 for orders of three or more devices." />
+                <Check type="radio" name="payment" value="invoice" checked={form.payment === 'invoice'} onChange={set('payment')} className="py-3" label="Xuất hoá đơn công ty" hint="Net 30 for orders of three or more devices." />
               </div>
             </fieldset>
 
@@ -161,7 +161,7 @@ export function Checkout() {
           </form>
 
           <Card className="h-fit p-6 lg:sticky lg:top-8">
-            <h2 className="text-xl">Order summary</h2>
+            <h2 className="text-xl">Tóm tắt đơn</h2>
             <div className="mt-2 max-h-[26rem] overflow-y-auto">
               <CartLines editable={false} />
             </div>

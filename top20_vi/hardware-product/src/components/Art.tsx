@@ -10,7 +10,7 @@ export function CloudMark({ className }: { className?: string }) {
       />
       <rect x="16" y="28" width="72" height="24" rx="7" fill="#f4f4f6" />
       <text x="52" y="46.5" textAnchor="middle" fontFamily="Inter, system-ui, sans-serif" fontWeight="700" fontSize="16" letterSpacing="1.2" fill="#55555b">
-        TALLY
+        LUMI
       </text>
     </svg>
   )

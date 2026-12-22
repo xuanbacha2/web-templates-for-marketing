@@ -27,7 +27,7 @@ export function LineThumb({ line, className }: { line: CartLine; className?: str
       text={line.message || ' '}
       color={led?.hex ?? '#ff3b30'}
       className={cx('w-28 shrink-0 overflow-hidden rounded-[var(--radius-sm)] bg-canvas-2 sm:w-32', className)}
-      label={line.message ? `Preview reads ${line.message}` : 'Preview with a blank display'}
+      label={line.message ? `Preview reads ${line.message}` : 'Xem trước với màn hình trống'}
     />
   )
 }
@@ -50,14 +50,14 @@ export function CartLines({ editable = true }: { editable?: boolean }) {
               <p className="mt-0.5 text-sm text-muted">
                 {colour?.name} body, {led?.name.toLowerCase()} LEDs
               </p>
-              <p className="text-sm text-muted">{line.message ? <>Message “{line.message}”</> : 'No preset message'}</p>
+              <p className="text-sm text-muted">{line.message ? <>Message “{line.message}”</> : 'Không có lời nhắn mẫu'}</p>
               {addons.length > 0 && <p className="text-sm text-muted">With {addons.join(', ').toLowerCase()}</p>}
               {editable ? (
                 <div className="mt-3 flex items-center gap-2">
                   <QuantityStepper value={line.qty} onChange={(q) => setQty(key, q)} max={DEVICE.maxQty} label="Quantity" />
                   <button type="button" onClick={() => remove(key)} className="inline-flex h-11 items-center gap-1.5 rounded-[var(--radius-sm)] px-3 text-sm text-muted hover:bg-ink/6 hover:text-ink">
                     <Trash2 className="size-4" aria-hidden />
-                    Remove
+                    Bỏ
                   </button>
                 </div>
               ) : (
@@ -98,7 +98,7 @@ export function FreeShippingNote({ subtotal }: { subtotal: number }) {
   if (subtotal === 0) return null
   return (
     <p className="text-sm text-muted">
-      {left > 0 ? <>Add {formatMoney(left)} more for free standard shipping.</> : 'Standard shipping is free on this order.'}
+      {left > 0 ? <>Add {formatMoney(left)} more for free standard shipping.</> : 'Đơn này được miễn phí giao hàng tiêu chuẩn.'}
     </p>
   )
 }
@@ -120,7 +120,7 @@ export function CartDrawer() {
             <FreeShippingNote subtotal={summary.subtotal} />
             <div className="grid grid-cols-2 gap-3">
               <Button variant="outline" onClick={() => { close(); navigate('/cart') }}>
-                View cart
+                Xem giỏ hàng
               </Button>
               <Button onClick={() => { close(); navigate('/checkout') }}>Check out</Button>
             </div>
@@ -133,9 +133,9 @@ export function CartDrawer() {
       ) : (
         <EmptyState
           icon={<ShoppingBag className="size-8" aria-hidden />}
-          title="Your cart is empty"
-          body="Pick a colour and write the first message your Tally Bar will show."
-          action={<ButtonLink to="/shop" onClick={close}>Configure yours</ButtonLink>}
+          title="Giỏ hàng đang trống"
+          body="Chọn màu vỏ và viết lời nhắn đầu tiên Lumi Bar sẽ hiện."
+          action={<ButtonLink to="/shop" onClick={close}>Tuỳ chọn sản phẩm</ButtonLink>}
         />
       )}
     </Drawer>

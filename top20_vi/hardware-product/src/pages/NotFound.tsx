@@ -5,7 +5,7 @@ import { useDevice } from '../lib/store'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 export function NotFound() {
-  useDocumentTitle('Page not found')
+  useDocumentTitle('Không tìm thấy trang')
   const { ledHex } = useDevice()
   return (
     <div className="container-page flex min-h-[80svh] flex-col items-center justify-center pt-32 pb-24 text-center">
@@ -15,9 +15,9 @@ export function NotFound() {
       <h1 className="mt-12 font-display text-4xl md:text-5xl">{NOT_FOUND.title}</h1>
       <p className="mt-4 max-w-md text-lg text-muted">{NOT_FOUND.body}</p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
-        <ButtonLink to="/">Go home</ButtonLink>
+        <ButtonLink to="/">Về trang chủ</ButtonLink>
         <ButtonLink to="/support" variant="outline">
-          Get help
+          Xem hỗ trợ
         </ButtonLink>
       </div>
     </div>

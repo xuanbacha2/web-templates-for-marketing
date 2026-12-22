@@ -36,7 +36,7 @@ function Hero() {
           <DeviceShot photo={PHOTOS.hero} priority text={device.display} color={device.ledHex} pulse={device.finished} rows={16} inset={0.1}>
             <Hotspot
               area={HERO_CONTROLS.plate}
-              label={timer.running ? 'Pause the focus timer' : `Start a ${timer.minutes} minute focus session`}
+              label={timer.running ? 'Tạm dừng đồng hồ tập trung' : `Start a ${timer.minutes} minute focus session`}
               pressed={timer.running}
               onClick={device.toggleTimer}
             />
@@ -56,7 +56,7 @@ function Hero() {
             {HERO.cta}
           </ButtonLink>
           <p className="max-w-sm text-center text-sm text-muted" aria-live="polite">
-            {timer.running ? (device.finished ? 'Session done. Press the top button to reset.' : `Focus session running, ${formatClock(device.secondsLeft)} left.`) : HERO.hint}
+            {timer.running ? (device.finished ? 'Hết phiên. Bấm nút trên mặt để đặt lại.' : `Focus session running, ${formatClock(device.secondsLeft)} left.`) : HERO.hint}
           </p>
         </div>
       </div>
@@ -86,22 +86,22 @@ function MessageDemo() {
           text={device.message || ' '}
           color={device.ledHex}
           className="overflow-hidden rounded-[var(--radius-xl)]"
-          label={device.message ? `Preview reads ${device.message}` : 'Preview with a blank display'}
+          label={device.message ? `Preview reads ${device.message}` : 'Xem trước với màn hình trống'}
         />
         <div>
           <SectionHeading id="message-title" eyebrow={HOME.message.eyebrow} title={HOME.message.title} body={HOME.message.body} />
           <div className="mt-8 space-y-6">
-            <Field label="Message" hint={`${device.message.length} of ${DEVICE.maxMessage} characters`} error={error}>
+            <Field label="Lời nhắn" hint={`${device.message.length} of ${DEVICE.maxMessage} characters`} error={error}>
               {(p) => <Input {...p} value={device.message} maxLength={DEVICE.maxMessage + 8} placeholder={HOME.message.placeholder} onChange={(e) => device.setMessage(e.target.value)} />}
             </Field>
-            <div className="flex flex-wrap gap-2" aria-label="Message presets" role="group">
+            <div className="flex flex-wrap gap-2" aria-label="Lời nhắn mẫu" role="group">
               {HOME.message.presets.map((p) => (
                 <Chip key={p} selected={device.message === p} onClick={() => device.setMessage(p)}>
                   {p}
                 </Chip>
               ))}
             </div>
-            <SwatchPicker label="LED colour" swatches={LED_COLOURS} value={device.led} onChange={(id) => device.setLed(id as LedColourId)} glow />
+            <SwatchPicker label="Màu LED" swatches={LED_COLOURS} value={device.led} onChange={(id) => device.setLed(id as LedColourId)} glow />
             <ButtonLink to={`/shop?${params}`} variant="dark" iconRight={<ArrowRight className="size-4" aria-hidden />} aria-disabled={!!error || undefined}>
               {HOME.message.cta}
             </ButtonLink>
@@ -132,7 +132,7 @@ function TimerDemo() {
           <SectionHeading id="timer-title" eyebrow={HOME.timer.eyebrow} title={HOME.timer.title} body={HOME.timer.body} />
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Segmented
-              label="Session length"
+              label="Thời lượng phiên"
               value={String(timer.minutes)}
               onChange={(v) => device.setMinutes(Number(v))}
               options={HOME.timer.presets.map((m) => ({ value: String(m), label: `${m} min` }))}
@@ -141,7 +141,7 @@ function TimerDemo() {
               {timer.running ? 'Pause' : timer.left !== timer.minutes * 60 ? 'Resume' : 'Start'}
             </Button>
             <Button variant="ghost" onClick={device.resetTimer} icon={<RotateCcw className="size-4" aria-hidden />} disabled={!timer.running && timer.left === timer.minutes * 60}>
-              Reset
+              Đặt lại
             </Button>
           </div>
           <ol className="mt-10 grid gap-6 sm:grid-cols-3">
@@ -200,7 +200,7 @@ function DevTeaser() {
             {HOME.dev.cta}
           </TextLink>
         </div>
-        <CodeBlock code={CODE_SAMPLE} label="Set the message over HTTP" className="self-center" />
+        <CodeBlock code={CODE_SAMPLE} label="Đặt lời nhắn qua HTTP" className="self-center" />
       </div>
     </section>
   )

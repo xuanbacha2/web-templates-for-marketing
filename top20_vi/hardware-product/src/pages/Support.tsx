@@ -27,7 +27,7 @@ export function Support() {
       <PageHeader title={SUPPORT.title} body={SUPPORT.intro}>
         <div className="relative mt-8 max-w-xl">
           <Search className="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted" aria-hidden />
-          <Input type="search" aria-label="Search questions" placeholder={SUPPORT.searchPlaceholder} value={query} onChange={(e) => setQuery(e.target.value)} className="h-14 pl-12 text-lg" />
+          <Input type="search" aria-label="Tìm câu hỏi" placeholder={SUPPORT.searchPlaceholder} value={query} onChange={(e) => setQuery(e.target.value)} className="h-14 pl-12 text-lg" />
         </div>
         <p className="mt-3 text-[15px] text-muted" aria-live="polite">
           {query.trim() ? `${count} ${count === 1 ? 'answer' : 'answers'} for “${query.trim()}”` : `${count} answers`}
@@ -46,7 +46,7 @@ export function Support() {
         ))}
       </div>
 
-      <section aria-label="Frequently asked questions" className="container-page space-y-14 pb-24">
+      <section aria-label="Câu hỏi thường gặp" className="container-page space-y-14 pb-24">
         {groups.length ? (
           groups.map((g) => (
             <div key={g.title} id={slug(g.title)} className="grid scroll-mt-8 gap-4 lg:grid-cols-[16rem_1fr] lg:gap-16">
@@ -55,7 +55,7 @@ export function Support() {
             </div>
           ))
         ) : (
-          <EmptyState icon={<SearchX className="size-8" aria-hidden />} title="No answers match" body="Try a shorter word, or ask us below." action={<Button variant="outline" onClick={() => setQuery('')}>Clear search</Button>} />
+          <EmptyState icon={<SearchX className="size-8" aria-hidden />} title="No answers match" body="Thử từ ngắn hơn, hoặc gửi câu hỏi bên dưới." action={<Button variant="outline" onClick={() => setQuery('')}>Xoá tìm kiếm</Button>} />
         )}
       </section>
 
@@ -83,7 +83,7 @@ function ContactForm() {
     const errs = supportErrors(form)
     setErrors(errs)
     if (Object.keys(errs).length) {
-      setStatus({ tone: 'error', text: 'Check the highlighted fields.' })
+      setStatus({ tone: 'error', text: 'Kiểm tra các ô được đánh dấu.' })
       formEl.querySelector<HTMLElement>(`[name="${Object.keys(EMPTY).find((k) => errs[k])}"]`)?.focus()
       return
     }
@@ -108,17 +108,17 @@ function ContactForm() {
           </h2>
           <p className="mt-4 max-w-md text-lg text-muted">{SUPPORT.contact.body}</p>
           <p className="mt-6 text-muted">
-            Or write to <span className="text-ink">{SITE.email}</span>
+            Hoặc viết tới <span className="text-ink">{SITE.email}</span>
           </p>
         </div>
         <Card className="p-6 sm:p-8">
           {status?.tone === 'success' ? (
             <div className="flex flex-col items-start gap-4" role="status">
               <CircleCheck className="size-8 text-success" aria-hidden />
-              <p className="text-xl">Message sent</p>
+              <p className="text-xl">Đã gửi lời nhắn</p>
               <p className="text-muted">{status.text}</p>
               <Button variant="outline" onClick={() => setStatus(null)}>
-                Send another
+                Gửi tin khác
               </Button>
             </div>
           ) : (
@@ -131,17 +131,17 @@ function ContactForm() {
                 <Field label="Email" error={errors.email}>
                   {(p) => <Input {...p} name="email" type="email" autoComplete="email" value={form.email} onChange={set('email')} />}
                 </Field>
-                <Field label="Topic" error={errors.topic}>
+                <Field label="Chủ đề" error={errors.topic}>
                   {(p) => (
                     <Select {...p} name="topic" value={form.topic} onChange={set('topic')}>
-                      <option value="">Choose a topic</option>
+                      <option value="">Chọn chủ đề</option>
                       {SUPPORT_TOPICS.map((t) => (
                         <option key={t}>{t}</option>
                       ))}
                     </Select>
                   )}
                 </Field>
-                <Field label="Serial number" optional error={errors.serial} hint="On the base, like TB-4F7K2Q">
+                <Field label="Số serial" optional error={errors.serial} hint="On the base, like TB-4F7K2Q">
                   {(p) => <Input {...p} name="serial" value={form.serial} onChange={set('serial')} />}
                 </Field>
               </div>
@@ -149,7 +149,7 @@ function ContactForm() {
                 {(p) => <Textarea {...p} name="message" rows={5} value={form.message} onChange={set('message')} />}
               </Field>
               <Button type="submit" loading={busy}>
-                Send message
+                Gửi lời nhắn
               </Button>
             </form>
           )}

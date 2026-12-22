@@ -14,10 +14,10 @@ export function Specs() {
   const device = useDevice()
   return (
     <>
-      <PageHeader eyebrow="Specifications" title="Every number, in one place" body="Tally Bar is built to sit on a desk for years: a dense LED matrix, real controls and a body you can open with a screwdriver." />
+      <PageHeader eyebrow="Specifications" title="Every number, in one place" body="Lumi Bar làm để nằm trên bàn nhiều năm: ma trận LED dày, nút bấm thật và vỏ mở được bằng tuốc nơ vít bốn cạnh.ewdriver." />
 
-      <section aria-label="Overview" className="container-page">
-        <DeviceShot photo={PHOTOS.front.chalk} text={device.message || 'TALLY'} color={device.ledHex} priority className="overflow-hidden rounded-[var(--radius-xl)]" />
+      <section aria-label="Tổng quan" className="container-page">
+        <DeviceShot photo={PHOTOS.front.chalk} text={device.message || 'LUMI'} color={device.ledHex} priority className="overflow-hidden rounded-[var(--radius-xl)]" />
         <dl className="mt-6 grid grid-cols-2 gap-x-8 gap-y-6 md:grid-cols-4">
           {KEY_SPECS.map((s) => (
             <div key={s.label} className="border-t border-line-strong pt-4">
@@ -28,8 +28,8 @@ export function Specs() {
         </dl>
       </section>
 
-      <section aria-label="Detailed specifications" className="container-page mt-20 grid gap-14 lg:grid-cols-[16rem_1fr] lg:gap-16">
-        <nav aria-label="Specification groups" className="hidden lg:block">
+      <section aria-label="Thông số chi tiết" className="container-page mt-20 grid gap-14 lg:grid-cols-[16rem_1fr] lg:gap-16">
+        <nav aria-label="Nhóm thông số" className="hidden lg:block">
           <ul className="sticky top-8 space-y-1">
             {SPEC_GROUPS.map((g) => (
               <li key={g.title}>
@@ -54,7 +54,7 @@ export function Specs() {
         <img src={PHOTOS.back.src} alt={PHOTOS.back.alt} width={PHOTOS.back.width} height={PHOTOS.back.height} loading="lazy" className="w-full rounded-[var(--radius-xl)]" />
         <div>
           <h2 id="ports-title" className="font-display text-4xl">
-            Built to last on your desk
+            Làm để dùng lâu trên bàn của bạn
           </h2>
           <ul className="mt-8 space-y-6">
             {SPEC_CALLOUTS.map((c) => (
@@ -71,10 +71,10 @@ export function Specs() {
         <div className="flex flex-col items-start justify-between gap-6 rounded-[var(--radius-xl)] bg-ink p-8 text-white md:flex-row md:items-center md:p-12">
           <div>
             <p className="font-display text-3xl md:text-4xl">{DEVICE.name}, {formatMoney(DEVICE.price)}</p>
-            <p className="mt-2 text-[#c9c9ce]">Three colours, five LED colours, ships the same day.</p>
+            <p className="mt-2 text-[#c9c9ce]">Ba màu vỏ, năm màu LED, gửi hàng trong ngày.</p>
           </div>
           <ButtonLink to="/shop" size="md" className="h-14 px-8 text-lg" iconRight={<ArrowRight className="size-4" aria-hidden />}>
-            Configure yours
+            Tuỳ chọn sản phẩm
           </ButtonLink>
         </div>
       </section>

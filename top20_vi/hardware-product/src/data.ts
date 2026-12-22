@@ -1,147 +1,144 @@
-// Every string, link and piece of seed data on the site. Prices and product
-// options live in src/shared/catalog.ts because the Worker reprices orders.
+// Toàn bộ chữ, liên kết và dữ liệu mẫu của website Lumi SmartHome — Thanh LED Thông Minh.
+// Giá và tuỳ chọn nằm trong src/shared/catalog.ts vì Worker tính lại giá mỗi đơn.
 
 import type { BodyColourId } from './shared/catalog'
 
 export const SITE = {
-  name: 'Tally Bar',
-  company: 'Tally Labs',
-  tagline: 'A desk status display with an LED pixel screen and a focus timer',
-  email: 'help@tally.example',
-  cloud: { title: 'Tally Cloud', body: 'Sign in to Tally Cloud to control your display over HTTP and MQTT' },
+  name: 'Lumi Bar',
+  company: 'Lumi SmartHome',
+  tagline: 'Thanh LED thông minh để bàn, màn điểm ảnh LED kèm đồng hồ tập trung',
+  email: 'hotro@lumismarthome.vn',
+  cloud: { title: 'Lumi Cloud', body: 'Đăng nhập Lumi Cloud để điều khiển thanh LED qua HTTP và MQTT từ xa' },
 }
 
 export const NAV = [
-  { to: '/', label: 'Home' },
-  { to: '/shop', label: 'Shop' },
-  { to: '/apps', label: 'Apps' },
-  { to: '/specs', label: 'Specs' },
-  { to: '/support', label: 'Support' },
+  { to: '/', label: 'Trang chủ' },
+  { to: '/shop', label: 'Mua hàng' },
+  { to: '/apps', label: 'Ứng dụng' },
+  { to: '/specs', label: 'Thông số' },
+  { to: '/support', label: 'Hỗ trợ' },
 ] as const
 
 export const STORAGE_KEYS = {
-  cart: 'tally.cart.v1',
-  orders: 'tally.orders.v1',
-  apps: 'tally.apps.v1',
-  device: 'tally.device.v1',
-  draft: 'tally.configurator.v1',
+  cart: 'lumi.cart.v1',
+  orders: 'lumi.orders.v1',
+  apps: 'lumi.apps.v1',
+  device: 'lumi.device.v1',
+  draft: 'lumi.configurator.v1',
 }
 
 export const HERO = {
-  lead: 'Tally Bar',
-  body: ' is a focus tool for your desk with an LED pixel screen. Shows the room your status. Built-in focus timer and apps. Open firmware, an open API and no account needed.',
-  cta: 'Buy',
-  hint: 'Press the top button to start a focus session. Turn the dial for a longer one.',
+  lead: 'Lumi Bar',
+  body: ' là thanh LED thông minh trên bàn làm việc: hiện trạng thái của bạn bằng chữ sáng, có đồng hồ tập trung và kho ứng dụng. Firmware mở, API cục bộ, không cần tài khoản.',
+  cta: 'Đặt mua',
+  hint: 'Bấm nút trên mặt để bắt đầu phiên tập trung. Xoay núm để đặt thời gian dài hơn.',
   defaultMessage: 'FOCUS',
 }
 
 export const FEATURES = [
-  { icon: 'timer', title: 'Focus tool', body: 'Focus timer, a status message the room can read, and session stats' },
-  { icon: 'apps', title: 'Apps and integrations', body: 'An app library, calendar busy status and call detection' },
-  { icon: 'gears', title: 'Built for tinkerers', body: 'Local HTTP API, MQTT, open firmware and SDKs for Python, Go and JavaScript' },
+  { icon: 'timer', title: 'Đồng hồ tập trung', body: 'Hẹn giờ tập trung, dòng trạng thái cả phòng đọc được và thống kê phiên làm việc' },
+  { icon: 'apps', title: 'Ứng dụng và kết nối', body: 'Kho ứng dụng, trạng thái bận từ lịch và tự nhận khi đang gọi video' },
+  { icon: 'gears', title: 'Dành cho người thích vọc', body: 'API HTTP nội bộ, MQTT, firmware mở và SDK cho Python, Go, JavaScript' },
 ] as const
 
 export const HOME = {
   message: {
-    eyebrow: 'Your words, in light',
-    title: 'Say it once. The room reads it all day.',
-    body: 'Type a message and pick an LED colour. Long messages scroll; short ones sit still and stay readable from across the room.',
-    placeholder: 'Type a message',
-    cta: 'Order with this message',
+    eyebrow: 'Chữ của bạn, bằng ánh sáng',
+    title: 'Gõ một lần. Cả phòng đọc suốt cả ngày.',
+    body: 'Nhập lời nhắn rồi chọn màu LED. Lời nhắn dài sẽ chạy ngang; lời ngắn đứng yên và đủ rõ để đọc từ phía bên kia phòng.',
+    placeholder: 'Nhập lời nhắn',
+    cta: 'Đặt mua với lời nhắn này',
     presets: ['ON A CALL', 'DEEP WORK', 'BACK IN 5', 'ASK ME!', 'RECORDING'],
   },
   timer: {
-    eyebrow: 'Focus timer',
-    title: 'A timer you press, not a tab you lose.',
-    body: 'Press the plate to start. Turn the dial to set the length. When the session ends the display softly pulses and your status flips back to free.',
+    eyebrow: 'Đồng hồ tập trung',
+    title: 'Một chiếc đồng hồ bạn bấm, không phải tab bị mất.',
+    body: 'Bấm mặt thanh LED để bắt đầu. Xoay núm để chọn thời lượng. Hết phiên, màn hình nhấp nháy nhẹ rồi trạng thái tự trả về rảnh.',
     presets: [15, 25, 50],
     steps: [
-      { title: 'Press', body: 'The top plate starts and pauses a session.' },
-      { title: 'Turn', body: 'The dial sets 5 to 90 minutes in five-minute clicks.' },
-      { title: 'Flip', body: 'The side switch toggles between status and timer.' },
+      { title: 'Bấm', body: 'Mặt trên bắt đầu và tạm dừng một phiên.' },
+      { title: 'Xoay', body: 'Núm đặt từ 5 tới 90 phút, mỗi nấc 5 phút.' },
+      { title: 'Gạt', body: 'Công tắc bên hông chuyển giữa trạng thái và đồng hồ.' },
     ],
   },
-  apps: { eyebrow: 'App library', title: 'More than a sign', body: 'Install apps from your phone or the local web panel. Each one runs on the device, so it works without our cloud.', cta: 'Browse all apps' },
+  apps: { eyebrow: 'Kho ứng dụng', title: 'Không chỉ là bảng hiệu', body: 'Cài ứng dụng từ điện thoại hoặc trang web nội bộ. Ứng dụng chạy ngay trên thiết bị nên không cần cloud của chúng tôi.', cta: 'Xem tất cả ứng dụng' },
   dev: {
-    eyebrow: 'For developers',
-    title: 'One HTTP call away.',
-    body: 'Every Tally Bar serves a documented API on your local network and speaks MQTT. Script it from a build server, a shell alias or a smart-home hub.',
-    cta: 'See the API',
+    eyebrow: 'Cho nhà phát triển',
+    title: 'Cách một lệnh HTTP.',
+    body: 'Mỗi chiếc Lumi Bar mở API có tài liệu trong mạng nội bộ và nói được MQTT. Gọi từ build server, alias terminal hay hub nhà thông minh đều được.',
+    cta: 'Xem API',
   },
-  specs: { eyebrow: 'Hardware', title: 'Small, solid and quiet', cta: 'Full specifications' },
+  specs: { eyebrow: 'Phần cứng', title: 'Nhỏ, chắc và yên tĩnh', cta: 'Thông số đầy đủ' },
 }
 
-export const CODE_SAMPLE = `curl -X POST http://tally.local/api/display \\
-  -H "Content-Type: application/json" \\
-  -d '{"text": "ON A CALL", "color": "#ff3b30"}'`
+export const CODE_SAMPLE = `curl -X POST http://lumi.local/api/display \\\n  -H "Content-Type: application/json" \\\n  -d '{"text": "ON A CALL", "color": "#ff3b30"}'`
 
-export const MQTT_SAMPLE = `mosquitto_pub -h tally.local \\
-  -t tally/display/text -m "DEPLOYING"`
+export const MQTT_SAMPLE = `mosquitto_pub -h lumi.local \\\n  -t lumi/display/text -m "DEPLOYING"`
 
 export const KEY_SPECS = [
-  { label: 'Display', value: '72 × 16 RGB LEDs' },
-  { label: 'Size', value: '196 × 58 × 44 mm' },
-  { label: 'Weight', value: '310 g' },
-  { label: 'Connection', value: 'Wi-Fi 6, Ethernet, USB-C' },
+  { label: 'Màn hình', value: '72 × 16 điểm ảnh LED RGB' },
+  { label: 'Kích thước', value: '196 × 58 × 44 mm' },
+  { label: 'Trọng lượng', value: '310 g' },
+  { label: 'Kết nối', value: 'Wi-Fi 6, Ethernet, USB-C' },
 ]
 
 export const SPEC_GROUPS = [
   {
-    title: 'Display',
+    title: 'Màn hình',
     rows: [
-      ['Matrix', '72 × 16 individually addressable RGB LEDs'],
-      ['Pitch', '2.5 mm, behind a smoked anti-glare window'],
-      ['Brightness', '0 to 800 nits, ambient light sensor'],
-      ['Refresh', '240 Hz, no flicker on camera'],
-      ['Fonts', 'Pixel 5 × 7 and 3 × 5 built in, custom bitmaps over the API'],
+      ['Ma trận', '72 × 16 LED RGB, điều khiển từng điểm'],
+      ['Khoảng cách điểm', '2,5 mm, sau kính lọc tối chống chói'],
+      ['Độ sáng', '0 đến 800 nit, cảm biến ánh sáng môi trường'],
+      ['Tần số quét', '240 Hz, không nhấp nháy khi quay phim'],
+      ['Font', 'Pixel 5 × 7 và 3 × 5 tích hợp, nạp bitmap riêng qua API'],
     ],
   },
   {
-    title: 'Controls',
+    title: 'Điều khiển',
     rows: [
-      ['Top plate', 'Full-width push button, start and pause'],
-      ['Dial', 'Knurled aluminium encoder with 24 detents and push'],
-      ['Side switch', 'Status, timer and apps'],
-      ['Accent button', 'Programmable, defaults to "do not disturb"'],
+      ['Mặt trên', 'Phím bấm chạy suốt chiều ngang, bắt đầu và tạm dừng'],
+      ['Núm xoay', 'Encoder nhôm xẻ rãnh, 24 nấc, bấm được'],
+      ['Công tắc hông', 'Trạng thái, đồng hồ và ứng dụng'],
+      ['Phím phụ', 'Lập trình được, mặc định là "đừng làm phiền"'],
     ],
   },
   {
-    title: 'Connectivity',
+    title: 'Kết nối',
     rows: [
-      ['Wireless', 'Wi-Fi 6 (2.4 and 5 GHz), Bluetooth LE 5.3'],
-      ['Wired', '10/100 Ethernet, USB-C for power and data'],
-      ['Protocols', 'Local HTTP API, MQTT 5, WebSocket events'],
-      ['Updates', 'Signed over-the-air firmware, rollback on failure'],
+      ['Không dây', 'Wi-Fi 6 (2,4 và 5 GHz), Bluetooth LE 5.3'],
+      ['Có dây', 'Ethernet 10/100, USB-C cho nguồn và dữ liệu'],
+      ['Giao thức', 'API HTTP nội bộ, MQTT 5, sự kiện WebSocket'],
+      ['Cập nhật', 'Firmware OTA có chữ ký, lỗi thì tự quay về bản cũ'],
     ],
   },
   {
-    title: 'Physical',
+    title: 'Phần cứng',
     rows: [
-      ['Dimensions', '196 × 58 × 44 mm'],
-      ['Weight', '310 g'],
-      ['Body', 'Recycled polycarbonate, aluminium dial'],
-      ['Power', '5 V 1 A over USB-C, about 1.2 W typical'],
-      ['In the box', 'Tally Bar, 1.5 m braided USB-C cable, quick start card'],
+      ['Kích thước', '196 × 58 × 44 mm'],
+      ['Trọng lượng', '310 g'],
+      ['Vỏ', 'Polycarbonate tái chế, núm nhôm'],
+      ['Nguồn', '5 V 1 A qua USB-C, khoảng 1,2 W khi dùng'],
+      ['Trong hộp', 'Lumi Bar, cáp USB-C dù 1,5 m, thẻ hướng dẫn nhanh'],
     ],
   },
   {
-    title: 'Software',
+    title: 'Phần mềm',
     rows: [
-      ['Firmware', 'Open source, MIT licence'],
-      ['SDKs', 'Python, Go and JavaScript'],
-      ['Setup', 'From any browser at tally.local, no account required'],
-      ['Privacy', 'No microphone, no camera, no analytics by default'],
+      ['Firmware', 'Mã nguồn mở, giấy phép MIT'],
+      ['SDK', 'Python, Go và JavaScript'],
+      ['Cài đặt', 'Từ trình duyệt tại lumi.local, không cần tài khoản'],
+      ['Quyền riêng tư', 'Không micro, không camera, mặc định không thu thập phân tích'],
     ],
   },
 ] as const
 
 export const SPEC_CALLOUTS = [
-  { title: 'Readable across the room', body: 'Letters are 35 mm tall on the default font, sharp at six metres.' },
-  { title: 'Silent', body: 'No fan, no speaker hiss. The timer chime is optional and soft.' },
-  { title: 'Repairable', body: 'Four screws open the body. Every part is sold separately.' },
+  { title: 'Đọc rõ cả phòng', body: 'Chữ cao 35 mm ở font mặc định, sắc nét tới sáu mét.' },
+  { title: 'Không tiếng ồn', body: 'Không quạt, không loa rè. Tiếng chuông báo hết giờ có thể tắt.' },
+  { title: 'Sửa được', body: 'Bốn ốc vít mở thân máy. Phụ tùng nào cũng bán lẻ.' },
 ]
 
-export type AppCategory = 'Focus' | 'Status' | 'Calendar' | 'Data' | 'Fun' | 'Developer'
+export type AppCategory = 'Tập trung' | 'Trạng thái' | 'Lịch' | 'Dữ liệu' | 'Giải trí' | 'Lập trình'
 
 export type AppItem = {
   id: string
@@ -154,118 +151,113 @@ export type AppItem = {
   needsCloud?: boolean
 }
 
-export const APP_CATEGORIES: AppCategory[] = ['Focus', 'Status', 'Calendar', 'Data', 'Fun', 'Developer']
+export const APP_CATEGORIES: AppCategory[] = ['Tập trung', 'Trạng thái', 'Lịch', 'Dữ liệu', 'Giải trí', 'Lập trình']
 
 export const APPS: AppItem[] = [
-  { id: 'focus', name: 'Focus timer', category: 'Focus', description: 'Interval timer with breaks, daily goals and a gentle end pulse.', preview: '25:00', author: 'Tally Labs', installs: 48210 },
-  { id: 'status', name: 'Status message', category: 'Status', description: 'Your message on the display, scrolling when it is long.', preview: 'FOCUS', author: 'Tally Labs', installs: 51034 },
-  { id: 'calendar', name: 'Calendar busy', category: 'Calendar', description: 'Reads an iCal link and shows BUSY during events, with the end time.', preview: 'BUSY', author: 'Tally Labs', installs: 30112, needsCloud: true },
-  { id: 'calls', name: 'Call detect', category: 'Status', description: 'A small desktop helper turns the display red while your camera or microphone is on.', preview: 'ON AIR', author: 'Tally Labs', installs: 27645 },
-  { id: 'clock', name: 'Pixel clock', category: 'Data', description: 'Time and date in four pixel faces, 12 or 24 hour.', preview: '09:41', author: 'Tally Labs', installs: 22410 },
-  { id: 'weather', name: 'Weather', category: 'Data', description: 'Temperature and a tiny animated icon for your city.', preview: '18C', author: 'Mika Rautio', installs: 15228, needsCloud: true },
-  { id: 'build', name: 'Build status', category: 'Developer', description: 'Green or red from any CI webhook, with the branch name.', preview: 'PASS', author: 'Ola Brandt', installs: 9310 },
-  { id: 'counter', name: 'Counter', category: 'Data', description: 'Count anything with the dial: cups, reps, sales or days since.', preview: '128', author: 'Tally Labs', installs: 7120 },
-  { id: 'queue', name: 'Office queue', category: 'Status', description: 'Shows the next number for a desk or a help queue.', preview: 'NEXT 12', author: 'June Ahl', installs: 3880 },
-  { id: 'life', name: 'Game of life', category: 'Fun', description: 'Conway on 1152 pixels. Turn the dial to reseed.', preview: 'LIFE', author: 'Ravi Menon', installs: 11904 },
-  { id: 'snake', name: 'Snake', category: 'Fun', description: 'The classic, steered with the dial and the top plate.', preview: 'SNAKE', author: 'Tally Labs', installs: 13440 },
-  { id: 'stocks', name: 'Ticker', category: 'Data', description: 'Your own list of numbers from a JSON URL, scrolled.', preview: '+2.4%', author: 'Lena Park', installs: 6120 },
-  { id: 'deploy', name: 'Deploy light', category: 'Developer', description: 'Flashes during deploys from an MQTT topic you choose.', preview: 'DEPLOY', author: 'Ola Brandt', installs: 4210 },
-  { id: 'standup', name: 'Standup timer', category: 'Calendar', description: 'Two minutes per person, with a nudge when time is up.', preview: '2:00', author: 'June Ahl', installs: 5532 },
+  { id: 'focus', name: 'Đồng hồ tập trung', category: 'Tập trung', description: 'Hẹn giờ theo hiệp kèm nghỉ, mục tiêu mỗi ngày và nhấp nháy báo kết thúc.', preview: '25:00', author: 'Lumi SmartHome', installs: 48210 },
+  { id: 'status', name: 'Lời nhắn trạng thái', category: 'Trạng thái', description: 'Lời nhắn của bạn trên màn hình, dài thì tự chạy ngang.', preview: 'FOCUS', author: 'Lumi SmartHome', installs: 51034 },
+  { id: 'calendar', name: 'Bận theo lịch', category: 'Lịch', description: 'Đọc link iCal và hiện BUSY trong lúc có lịch, kèm giờ kết thúc.', preview: 'BUSY', author: 'Lumi SmartHome', installs: 30112, needsCloud: true },
+  { id: 'calls', name: 'Nhận khi đang gọi', category: 'Trạng thái', description: 'Tiện ích nhỏ trên máy chuyển màn hình sang đỏ khi camera hoặc micro đang mở.', preview: 'ON AIR', author: 'Lumi SmartHome', installs: 27645 },
+  { id: 'clock', name: 'Đồng hồ điểm ảnh', category: 'Lịch', description: 'Giờ và ngày theo bốn kiểu mặt, 12 hay 24 giờ.', preview: '09:41', author: 'Lumi SmartHome', installs: 22410 },
+  { id: 'weather', name: 'Thời tiết', category: 'Dữ liệu', description: 'Nhiệt độ và biểu tượng động nhỏ cho thành phố của bạn.', preview: '18C', author: 'Mika Rautio', installs: 15228, needsCloud: true },
+  { id: 'build', name: 'Trạng thái build', category: 'Lập trình', description: 'Xanh hoặc đỏ theo webhook CI, kèm tên nhánh.', preview: 'PASS', author: 'Ola Brandt', installs: 9310 },
+  { id: 'counter', name: 'Bộ đếm', category: 'Dữ liệu', description: 'Đếm mọi thứ bằng núm xoay: ly cà phê, hiệp tập, đơn hàng hay số ngày.', preview: '128', author: 'Lumi SmartHome', installs: 7120 },
+  { id: 'queue', name: 'Hàng đợi văn phòng', category: 'Trạng thái', description: 'Hiện số kế tiếp cho quầy lễ tân hoặc bàn hỗ trợ.', preview: 'NEXT 12', author: 'June Ahl', installs: 3880 },
+  { id: 'life', name: 'Game of life', category: 'Giải trí', description: 'Conway trên 1152 điểm ảnh. Xoay núm để gieo lại.', preview: 'LIFE', author: 'Ravi Menon', installs: 11904 },
+  { id: 'snake', name: 'Rắn săn mồi', category: 'Giải trí', description: 'Trò kinh điển, điều khiển bằng núm xoay và mặt trên.', preview: 'SNAKE', author: 'Lumi SmartHome', installs: 13440 },
+  { id: 'stocks', name: 'Bảng số', category: 'Dữ liệu', description: 'Danh sách số của riêng bạn từ link JSON, chạy ngang.', preview: '+2.4%', author: 'Lena Park', installs: 6120 },
+  { id: 'deploy', name: 'Đèn deploy', category: 'Lập trình', description: 'Nháy trong lúc deploy từ topic MQTT bạn chọn.', preview: 'DEPLOY', author: 'Ola Brandt', installs: 4210 },
+  { id: 'standup', name: 'Hẹn giờ họp standup', category: 'Lịch', description: 'Hai phút mỗi người, nhắc khi hết giờ.', preview: '2:00', author: 'June Ahl', installs: 5532 },
 ]
 
 export const DEFAULT_INSTALLED = ['focus', 'status', 'clock']
 
 export const API_ENDPOINTS = [
-  { method: 'POST', path: '/api/display', body: 'Show text or a bitmap, with colour and scroll speed' },
-  { method: 'GET', path: '/api/state', body: 'Current app, message, timer and brightness' },
-  { method: 'POST', path: '/api/timer', body: 'Start, pause or reset the focus timer' },
-  { method: 'PUT', path: '/api/apps/:id', body: 'Install, configure or remove an app' },
-  { method: 'WS', path: '/api/events', body: 'Button presses, dial turns and timer events' },
+  { method: 'POST', path: '/api/display', body: 'Hiện chữ hoặc bitmap, kèm màu và tốc độ chạy' },
+  { method: 'GET', path: '/api/state', body: 'Ứng dụng, lời nhắn, đồng hồ và độ sáng hiện tại' },
+  { method: 'POST', path: '/api/timer', body: 'Bắt đầu, tạm dừng hoặc đặt lại đồng hồ tập trung' },
+  { method: 'PUT', path: '/api/apps/:id', body: 'Cài, cấu hình hoặc gỡ một ứng dụng' },
+  { method: 'WS', path: '/api/events', body: 'Sự kiện bấm phím, xoay núm và đồng hồ' },
 ] as const
 
 export type FaqItem = { q: string; a: string }
 export const FAQ_GROUPS: { title: string; items: FaqItem[] }[] = [
   {
-    title: 'Setup',
+    title: 'Cài đặt',
     items: [
-      { q: 'How do I set up a new Tally Bar?', a: 'Plug it in with the USB-C cable. It shows a short code and opens a setup network; join it from your phone or laptop and pick your Wi-Fi. After that, open tally.local in any browser on the same network.' },
-      { q: 'Do I need an account?', a: 'No. Everything works on your local network without an account. A free Tally Cloud account only adds remote control from outside your network and the two apps that need an internet service (Calendar busy and Weather).' },
-      { q: 'Does it work on office Wi-Fi with a captive portal?', a: 'Captive portals cannot be completed from the device. Use the Ethernet port, a guest network without a portal, or ask your IT team to add the device by its MAC address, which is printed on the base.' },
+      { q: 'Làm sao cài chiếc Lumi Bar mới?', a: 'Cắm cáp USB-C. Máy hiện một mã ngắn và mở mạng cài đặt; vào mạng đó từ điện thoại hoặc laptop rồi chọn Wi-Fi nhà bạn. Sau đó mở lumi.local trên trình duyệt cùng mạng.' },
+      { q: 'Có cần tài khoản không?', a: 'Không. Mọi thứ chạy trong mạng nội bộ, không cần tài khoản. Tài khoản Lumi Cloud miễn phí chỉ thêm điều khiển từ xa ngoài mạng và hai ứng dụng cần dịch vụ internet (Bận theo lịch và Thời tiết).' },
+      { q: 'Có dùng được Wi-Fi văn phòng có cổng đăng nhập không?', a: 'Thiết bị không tự điền được trang đăng nhập. Hãy dùng cổng Ethernet, mạng khách không có cổng chặn, hoặc nhờ IT thêm địa chỉ MAC in dưới đáy máy.' },
     ],
   },
   {
-    title: 'Using it',
+    title: 'Sử dụng',
     items: [
-      { q: 'How bright is the display at night?', a: 'An ambient light sensor dims it automatically down to a faint glow. You can also set quiet hours, when the display turns off unless a session is running.' },
-      { q: 'Can I set the timer length?', a: 'Turn the dial while the timer is stopped: each click is five minutes, from 5 to 90. Push the dial to switch between work and break lengths.' },
-      { q: 'Which characters can the display show?', a: 'The built-in font has capital letters, digits and common punctuation. Lowercase letters are shown as capitals. Custom bitmaps and fonts can be sent over the API.' },
+      { q: 'Ban đêm màn hình sáng cỡ nào?', a: 'Cảm biến ánh sáng tự giảm xuống mức sáng nhẹ. Bạn cũng đặt được giờ yên tĩnh, khi đó màn hình tắt trừ lúc đang chạy phiên tập trung.' },
+      { q: 'Đặt thời lượng đồng hồ thế nào?', a: 'Xoay núm khi đồng hồ đang dừng: mỗi nấc 5 phút, từ 5 tới 90. Bấm núm để chuyển giữa thời gian làm việc và nghỉ.' },
+      { q: 'Màn hình hiện được chữ gì?', a: 'Font tích hợp có chữ in hoa, số và dấu câu thông dụng. Chữ thường hiện thành chữ in hoa. Font và bitmap riêng nạp được qua API.' },
     ],
   },
   {
-    title: 'Orders and shipping',
+    title: 'Đơn hàng và giao nhận',
     items: [
-      { q: 'When will my order ship?', a: 'Orders placed before 2 pm ship the same working day. Standard delivery takes 4 to 6 working days and is free over $199; Express takes 1 to 2.' },
-      { q: 'Can I return it?', a: 'Yes, within 30 days in any condition, for a full refund. We email a prepaid label; custom engraved messages do not affect returns.' },
-      { q: 'What does the warranty cover?', a: 'Two years against defects in materials and workmanship. The optional care plan extends this to three years and adds one accidental damage repair.' },
+      { q: 'Khi nào đơn của tôi được giao?', a: 'Đơn đặt trước 14 giờ được gửi trong cùng ngày làm việc. Giao tiêu chuẩn 2–4 ngày làm việc, miễn phí cho đơn từ 2.000.000 đ; giao nhanh 1–2 ngày.' },
+      { q: 'Có đổi trả được không?', a: 'Có, trong 30 ngày, bất kể tình trạng, hoàn đủ tiền. Chúng tôi gửi email kèm nhãn gửi trả trả trước; lời nhắn khắc riêng không ảnh hưởng việc đổi trả.' },
+      { q: 'Bảo hành gồm những gì?', a: 'Hai năm cho lỗi vật liệu và gia công. Gói chăm sóc thêm nâng lên ba năm và gồm một lần sửa do va đập.' },
     ],
   },
   {
-    title: 'Developers',
+    title: 'Lập trình viên',
     items: [
-      { q: 'Is the firmware really open source?', a: 'Yes, under the MIT licence, including the bootloader. Signed builds are what we ship, and you can flash your own; a long press of the dial at power-on restores the stock firmware.' },
-      { q: 'How do I reach the API?', a: 'The device serves HTTP on port 80 at tally.local, and MQTT on port 1883. An optional API token can be required from the local web panel.' },
+      { q: 'Firmware có thật sự mở không?', a: 'Có, giấy phép MIT, gồm cả bootloader. Bản phát hành của chúng tôi có chữ ký, bạn cũng nạp được bản của mình; giữ núm khi bật nguồn sẽ khôi phục firmware gốc.' },
+      { q: 'Gọi API thế nào?', a: 'Thiết bị phục vụ HTTP cổng 80 tại lumi.local và MQTT cổng 1883. Có thể bật mã token API trong trang web nội bộ.' },
     ],
   },
 ]
 
 export const SUPPORT = {
-  title: 'Support',
-  intro: 'Answers to common questions, and a form that reaches a person.',
-  searchPlaceholder: 'Search questions',
-  contact: { title: 'Still stuck?', body: 'Send us a note. A person on the team replies within one working day.' },
+  title: 'Hỗ trợ',
+  intro: 'Giải đáp câu hỏi thường gặp, và một biểu mẫu gửi tới người thật.',
+  searchPlaceholder: 'Tìm câu hỏi',
+  contact: { title: 'Vẫn chưa xong?', body: 'Gửi cho chúng tôi một lời nhắn. Người trong đội trả lời trong một ngày làm việc.' },
   channels: [
-    { title: 'Setup guide', body: 'Wi-Fi, Ethernet and first steps, in five minutes.', to: '/support#setup' },
-    { title: 'Developer API', body: 'Endpoints, MQTT topics and code samples.', to: '/apps#developers' },
-    { title: 'Order status', body: 'Your recent orders on this device.', to: '/cart' },
+    { title: 'Hướng dẫn cài đặt', body: 'Wi-Fi, Ethernet và các bước đầu tiên, trong năm phút.', to: '/support#setup' },
+    { title: 'API cho lập trình viên', body: 'Endpoint, topic MQTT và mã mẫu.', to: '/apps#developers' },
+    { title: 'Tình trạng đơn hàng', body: 'Các đơn gần đây trên máy này.', to: '/cart' },
   ],
 }
 
 export const FOOTER = {
-  blurb: 'Tally Labs makes small, open hardware for calmer desks.',
+  blurb: 'Lumi SmartHome làm thiết bị phần cứng nhỏ, mở, cho bàn làm việc yên tĩnh hơn.',
   columns: [
-    { title: 'Product', links: [{ to: '/shop', label: 'Shop' }, { to: '/specs', label: 'Specs' }, { to: '/apps', label: 'Apps' }] },
-    { title: 'Help', links: [{ to: '/support', label: 'Support' }, { to: '/apps#developers', label: 'Developer API' }, { to: '/cart', label: 'Cart' }] },
-    { title: 'Company', links: [{ to: '/styleguide', label: 'Style guide' }, { to: '/support#contact', label: 'Contact' }] },
+    { title: 'Sản phẩm', links: [{ to: '/shop', label: 'Mua hàng' }, { to: '/specs', label: 'Thông số' }, { to: '/apps', label: 'Ứng dụng' }] },
+    { title: 'Trợ giúp', links: [{ to: '/support', label: 'Hỗ trợ' }, { to: '/apps#developers', label: 'API cho lập trình viên' }, { to: '/cart', label: 'Giỏ hàng' }] },
+    { title: 'Công ty', links: [{ to: '/support#contact', label: 'Liên hệ' }] },
   ],
-  legal: '© 2026 Tally Labs. Demo store: no payment is taken.',
+  legal: '© 2026 Lumi SmartHome. Website Concept Demo · Đề xuất giao diện nâng cấp trình diễn cho Lumi SmartHome.',
 }
 
-/** Where the LED screen sits in each photo, in percent of the image box. */
+/** Vị trí màn LED trong từng ảnh, tính theo phần trăm khung ảnh. */
 export type ScreenRect = { left: number; top: number; width: number; height: number }
 export type Photo = { src: string; alt: string; screen?: ScreenRect; width: number; height: number }
 
-/**
- * Every image on the site. Swap `src` for your own photography; if the new
- * shot shows the display, update `screen` so the live LED text lines up
- * (or delete it to show the photo as is).
- */
 export const PHOTOS = {
-  hero: { src: '/images/hero.webp', alt: 'Tally Bar on a pale desk beside a keyboard and a pair of glasses', width: 1536, height: 1024, screen: { left: 24.15, top: 28.32, width: 51.89, height: 15.33 } },
-  desk: { src: '/images/desk.webp', alt: 'Tally Bar on a wooden desk under a monitor, beside a mug of coffee', width: 1536, height: 1024, screen: { left: 26.24, top: 45.21, width: 47.4, height: 14.36 } },
-  dial: { src: '/images/dial.webp', alt: 'Close-up of the knurled aluminium dial with its orange ring', width: 1024, height: 1024 },
-  back: { src: '/images/back.webp', alt: 'The back of Tally Bar with USB-C, Ethernet and a reset hole', width: 1536, height: 1024 },
+  hero: { src: '/images/hero.webp', alt: 'Lumi Bar trên bàn làm việc màu sáng, cạnh bàn phím và kính', width: 1536, height: 1024, screen: { left: 24.15, top: 28.32, width: 51.89, height: 15.33 } },
+  desk: { src: '/images/desk.webp', alt: 'Lumi Bar trên bàn gỗ dưới màn hình, cạnh ly cà phê', width: 1536, height: 1024, screen: { left: 26.24, top: 45.21, width: 47.4, height: 14.36 } },
+  dial: { src: '/images/dial.webp', alt: 'Cận cảnh núm xoay nhôm xẻ rãnh với vòng cam', width: 1024, height: 1024 },
+  back: { src: '/images/back.webp', alt: 'Mặt sau Lumi Bar với cổng USB-C, Ethernet và lỗ reset', width: 1536, height: 1024 },
   front: {
-    chalk: { src: '/images/front-white.webp', alt: 'Tally Bar in Chalk, front view', width: 1536, height: 1024, screen: { left: 6.84, top: 38.38, width: 86.26, height: 28.32 } },
-    graphite: { src: '/images/front-graphite.webp', alt: 'Tally Bar in Graphite, front view', width: 1536, height: 1024, screen: { left: 9.9, top: 35.35, width: 80.27, height: 31.15 } },
-    sage: { src: '/images/front-sage.webp', alt: 'Tally Bar in Sage, front view', width: 1536, height: 1024, screen: { left: 8.66, top: 37.89, width: 82.62, height: 28.42 } },
+    chalk: { src: '/images/front-white.webp', alt: 'Lumi Bar màu Trắng Phấn, nhìn thẳng', width: 1536, height: 1024, screen: { left: 6.84, top: 38.38, width: 86.26, height: 28.32 } },
+    graphite: { src: '/images/front-graphite.webp', alt: 'Lumi Bar màu Than Chì, nhìn thẳng', width: 1536, height: 1024, screen: { left: 9.9, top: 35.35, width: 80.27, height: 31.15 } },
+    sage: { src: '/images/front-sage.webp', alt: 'Lumi Bar màu Xanh Xô Thơm, nhìn thẳng', width: 1536, height: 1024, screen: { left: 8.66, top: 37.89, width: 82.62, height: 28.42 } },
   } satisfies Record<BodyColourId, Photo>,
 } satisfies Record<string, Photo | Record<string, Photo>>
 
-/** Hotspots on the hero photo for the device's own controls, in percent. */
+/** Vùng bấm trên ảnh bìa cho các nút của thiết bị, theo phần trăm. */
 export const HERO_CONTROLS = {
   plate: { left: 38, top: 15, width: 23, height: 11.5 },
   dial: { left: 64.2, top: 16.2, width: 7.4, height: 10.4 },
   accent: { left: 72.2, top: 23.8, width: 3.4, height: 4.4 },
 }
 
-export const NOT_FOUND = { title: 'Nothing on this screen', body: 'That page does not exist, or it moved. The display is still yours to play with.' }
+export const NOT_FOUND = { title: 'Màn hình này trống', body: 'Trang không tồn tại hoặc đã chuyển đi. Thanh LED vẫn là của bạn để nghịch.' }

@@ -25,24 +25,24 @@ export function CartPage() {
               <SummaryRows totals={summary} shippingLabel="Standard shipping" />
               <FreeShippingNote subtotal={summary.subtotal} />
               <ButtonLink to="/checkout" className="w-full" iconRight={<ArrowRight className="size-4" aria-hidden />}>
-                Check out
+                Thanh toán
               </ButtonLink>
-              <p className="text-center text-sm text-muted">Demo store: no payment is taken.</p>
+              <p className="text-center text-sm text-muted">Website Concept Demo · Đề xuất giao diện nâng cấp trình diễn cho Lumi SmartHome.</p>
             </Card>
           </div>
         ) : (
           <EmptyState
             icon={<ShoppingBag className="size-8" aria-hidden />}
-            title="Your cart is empty"
-            body="Pick a colour and write the first message your Tally Bar will show."
-            action={<ButtonLink to="/shop">Configure yours</ButtonLink>}
+            title="Giỏ hàng đang trống"
+            body="Chọn màu vỏ và viết lời nhắn đầu tiên Lumi Bar sẽ hiện."
+            action={<ButtonLink to="/shop">Tuỳ chọn sản phẩm</ButtonLink>}
           />
         )}
 
         {orders.length > 0 && (
           <section aria-labelledby="orders-title" className="mt-20">
             <h2 id="orders-title" className="font-display text-3xl">
-              Recent orders
+              Đơn hàng gần đây
             </h2>
             <ul className="mt-6 divide-y divide-line border-y border-line">
               {orders.map((o) => (

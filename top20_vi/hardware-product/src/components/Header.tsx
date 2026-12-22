@@ -18,7 +18,7 @@ export function Header() {
   return (
     <header className="absolute inset-x-0 top-0 z-40">
       <div className="container-page flex items-start justify-between gap-6 pt-5 md:pt-11">
-        <nav aria-label="Main" className="hidden items-center gap-8 text-lg md:flex lg:gap-11 xl:text-[21px]">
+        <nav aria-label="Điều hướng chính" className="hidden items-center gap-8 text-lg md:flex lg:gap-11 xl:text-[21px]">
           {NAV.map((item) => (
             <NavItem key={item.to} to={item.to} end={item.to === '/'} className="py-1">
               {item.label}
@@ -29,14 +29,14 @@ export function Header() {
             onClick={() => setCartOpen(true)}
             className="inline-flex items-center gap-2 rounded-[var(--radius-xs)] py-1 text-muted link-underline decoration-ink/35 hover:text-ink"
           >
-            Cart
+            Giỏ hàng
             {summary.count > 0 && (
               <span className="round inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-orange-ink px-1.5 text-[13px] text-white no-underline tabular">{summary.count}</span>
             )}
           </button>
         </nav>
 
-        <Link to="/" className="flex min-h-11 items-center gap-2.5 rounded-[var(--radius-xs)] md:hidden" aria-label={`${SITE.name} home`}>
+        <Link to="/" className="flex min-h-11 items-center gap-2.5 rounded-[var(--radius-xs)] md:hidden" aria-label={`${SITE.name} trang chủ`}>
           <DotMark />
           <span className="text-lg font-medium">{SITE.name}</span>
         </Link>
@@ -53,17 +53,17 @@ export function Header() {
         </div>
 
         <div className="flex items-center gap-1 md:hidden">
-          <IconButton aria-label={`Cart, ${summary.count} items`} badge={summary.count} onClick={() => setCartOpen(true)}>
+          <IconButton aria-label={`Giỏ hàng, ${summary.count} sản phẩm`} badge={summary.count} onClick={() => setCartOpen(true)}>
             <ShoppingBag className="size-5" aria-hidden />
           </IconButton>
-          <IconButton aria-label="Open menu" aria-expanded={menu} onClick={() => setMenu(true)}>
+          <IconButton aria-label="Mở menu" aria-expanded={menu} onClick={() => setMenu(true)}>
             <Menu className="size-5" aria-hidden />
           </IconButton>
         </div>
       </div>
 
       <Drawer open={menu} onClose={() => setMenu(false)} title="Menu">
-        <nav aria-label="Mobile" className="flex flex-col">
+        <nav aria-label="Menu di động" className="flex flex-col">
           {NAV.map((item) => (
             <NavLink
               key={item.to}

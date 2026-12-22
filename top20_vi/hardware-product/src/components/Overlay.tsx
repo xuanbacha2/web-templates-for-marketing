@@ -100,7 +100,7 @@ function Panel({ kind, onClose, title, description, children, className, footer 
               </p>
             )}
           </div>
-          <IconButton aria-label="Close" tone="plain" onClick={onClose} className="-mt-1 -mr-2">
+          <IconButton aria-label="Đóng" tone="plain" onClick={onClose} className="-mt-1 -mr-2">
             <X className="size-5" />
           </IconButton>
         </div>

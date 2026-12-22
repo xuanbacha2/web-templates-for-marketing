@@ -66,7 +66,7 @@ export function Apps() {
         </div>
       </PageHeader>
 
-      <section aria-label="Browse apps" className="container-page">
+      <section aria-label="Duyệt ứng dụng" className="container-page">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <form
             role="search"
@@ -89,9 +89,9 @@ export function Apps() {
               className="pl-11"
             />
           </form>
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Category">
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Danh mục">
             <Chip selected={!cat} onClick={() => update('category', null)}>
-              All
+              Tất cả
             </Chip>
             {APP_CATEGORIES.map((c) => (
               <Chip key={c} selected={cat === c} onClick={() => update('category', cat === c ? null : c)}>
@@ -99,7 +99,7 @@ export function Apps() {
               </Chip>
             ))}
             <Chip selected={mine} onClick={() => update('installed', mine ? null : '1')}>
-              Installed
+              Đã cài
             </Chip>
           </div>
         </div>
@@ -118,11 +118,11 @@ export function Apps() {
           <div className="mt-4">
             <EmptyState
               icon={<SearchX className="size-8" aria-hidden />}
-              title={mine && !q && !cat ? 'No apps installed yet' : 'No apps match'}
-              body={mine && !q && !cat ? 'Install one and it joins the rotation on your display.' : 'Try a different word or clear the filters.'}
+              title={mine && !q && !cat ? 'Chưa cài ứng dụng nào' : 'Không có ứng dụng phù hợp'}
+              body={mine && !q && !cat ? 'Cài một ứng dụng là nó vào vòng xoay trên màn hình.' : 'Thử từ khác hoặc xoá bộ lọc.'}
               action={
                 <Button variant="outline" onClick={() => setParams(new URLSearchParams(), { replace: true })}>
-                  Clear filters
+                  Xoá bộ lọc
                 </Button>
               }
             />
@@ -137,11 +137,11 @@ export function Apps() {
               id="developers-title"
               eyebrow="For developers"
               title="Local API, MQTT and SDKs"
-              body="Every endpoint works on your network with no account. Turn on an API token in the local web panel to lock it down."
+              body="Mọi endpoint chạy trong mạng nội bộ, không cần tài khoản. Bật mã token trong trang web nội bộ để khoá lại."
             />
-            <div className="mt-10 overflow-x-auto" tabIndex={0} role="region" aria-label="Endpoints table">
+            <div className="mt-10 overflow-x-auto" tabIndex={0} role="region" aria-label="Bảng endpoint">
               <table className="w-full min-w-[28rem] text-left text-[15px]">
-                <caption className="sr-only">HTTP and WebSocket endpoints</caption>
+                <caption className="sr-only">Các endpoint HTTP và WebSocket</caption>
                 <thead className="text-muted">
                   <tr className="border-b border-line">
                     <th scope="col" className="py-3 pr-4 font-normal">Method</th>

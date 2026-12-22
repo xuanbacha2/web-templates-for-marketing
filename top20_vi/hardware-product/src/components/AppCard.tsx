@@ -23,7 +23,7 @@ export function AppCard({ app, installed, onToggle, color = '#ff3b30', force }: 
         <div className="mt-4 flex items-center justify-between gap-3">
           <p className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-0.5 text-sm text-muted">
             <span className="inline-flex items-center gap-1.5">
-              {app.needsCloud && <Cloud className="size-4" aria-label="Needs Tally Cloud" />}
+              {app.needsCloud && <Cloud className="size-4" aria-label="Cần Lumi Cloud" />}
               {app.author}
             </span>
             <span className="tabular">{formatNumber(app.installs)} installs</span>

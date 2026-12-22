@@ -5,9 +5,9 @@ export async function postJson<T>(path: string, body: unknown): Promise<ApiResul
   try {
     const res = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
     const json = (await res.json().catch(() => ({}))) as T & { error?: string; fieldErrors?: Record<string, string> }
-    if (!res.ok) return { ok: false, status: res.status, error: json.error ?? 'Something went wrong. Try again.', fieldErrors: json.fieldErrors }
+    if (!res.ok) return { ok: false, status: res.status, error: json.error ?? 'Có lỗi xảy ra. Thử lại nhé.', fieldErrors: json.fieldErrors }
     return { ok: true, data: json }
   } catch {
-    return { ok: false, status: 0, error: 'You seem to be offline. Check your connection and try again.' }
+    return { ok: false, status: 0, error: 'Có vẻ bạn đang mất mạng. Kiểm tra kết nối rồi thử lại.' }
   }
 }

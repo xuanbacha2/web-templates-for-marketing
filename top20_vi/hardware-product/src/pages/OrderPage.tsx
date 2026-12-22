@@ -15,14 +15,14 @@ export function OrderPage() {
   const { orders } = useStore()
   const { ledHex } = useDevice()
   const order = orders.find((o) => o.id === id)
-  useDocumentTitle(order ? `Order ${order.id}` : 'Order not found')
+  useDocumentTitle(order ? `Order ${order.id}` : 'Không tìm thấy đơn')
 
   if (!order)
     return (
       <>
-        <PageHeader title="Order not found" />
+        <PageHeader title="Không tìm thấy đơn" />
         <div className="container-page pb-24">
-          <EmptyState title={`We cannot find ${id ?? 'that order'} on this device`} body="Orders are kept in this browser. Check the link, or look at your recent orders." action={<ButtonLink to="/cart" variant="outline">Recent orders</ButtonLink>} />
+          <EmptyState title={`We cannot find ${id ?? 'that order'} on this device`} body="Đơn hàng lưu trong trình duyệt này. Kiểm tra lại link hoặc xem đơn gần đây." action={<ButtonLink to="/cart" variant="outline">Đơn hàng gần đây</ButtonLink>} />
         </div>
       </>
     )
@@ -65,7 +65,7 @@ export function OrderPage() {
           <SpecRows
             className="mt-8"
             rows={[
-              ['Deliver to', `${order.customer.city}, ${order.customer.country}`],
+              ['Giao tới', `${order.customer.city}, ${order.customer.country}`],
               ['Shipping', order.shipping],
               ['Payment', order.payment],
             ]}
@@ -75,7 +75,7 @@ export function OrderPage() {
           <h2 className="text-xl">Total</h2>
           <SummaryRows totals={order.totals} shippingLabel={`${order.shipping} shipping`} />
           <ButtonLink to="/apps" variant="outline" className="w-full">
-            Pick apps while you wait
+            Chọn ứng dụng trong lúc chờ
           </ButtonLink>
         </Card>
       </div>

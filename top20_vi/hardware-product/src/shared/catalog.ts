@@ -1,47 +1,47 @@
-// Prices and options shared by the pages and the Worker. The Worker reprices
-// every order from this file, so the browser can never set a price.
+// Giá và tuỳ chọn dùng chung giữa các trang và Worker.
+// Worker tính lại giá mỗi đơn từ file này, trình duyệt không sửa được giá.
 
-export const CURRENCY = 'USD'
+export const CURRENCY = 'VND'
 
 export const DEVICE = {
-  id: 'tally-bar',
-  name: 'Tally Bar',
-  price: 149,
+  id: 'lumi-bar',
+  name: 'Lumi Bar',
+  price: 1890000,
   maxQty: 5,
   maxMessage: 32,
 } as const
 
 export const BODY_COLOURS = [
-  { id: 'chalk', name: 'Chalk', hex: '#eeebe6', accent: 'Orange controls', surcharge: 0 },
-  { id: 'graphite', name: 'Graphite', hex: '#3a3a3d', accent: 'Orange controls', surcharge: 10 },
-  { id: 'sage', name: 'Sage', hex: '#a9bea0', accent: 'Cream controls', surcharge: 10 },
+  { id: 'chalk', name: 'Trắng Phấn', hex: '#eeebe6', accent: 'Nút màu cam', surcharge: 0 },
+  { id: 'graphite', name: 'Than Chì', hex: '#3a3a3d', accent: 'Nút màu cam', surcharge: 120000 },
+  { id: 'sage', name: 'Xanh Xô Thơm', hex: '#a9bea0', accent: 'Nút màu kem', surcharge: 120000 },
 ] as const
 
 export type BodyColourId = (typeof BODY_COLOURS)[number]['id']
 
 export const LED_COLOURS = [
-  { id: 'red', name: 'Signal red', hex: '#ff3b30' },
-  { id: 'amber', name: 'Amber', hex: '#ffab1f' },
-  { id: 'green', name: 'Mint', hex: '#3cf08a' },
-  { id: 'cyan', name: 'Ice', hex: '#46d7ff' },
-  { id: 'white', name: 'Warm white', hex: '#fff3e0' },
+  { id: 'red', name: 'Đỏ tín hiệu', hex: '#ff3b30' },
+  { id: 'amber', name: 'Hổ phách', hex: '#ffab1f' },
+  { id: 'green', name: 'Bạc hà', hex: '#3cf08a' },
+  { id: 'cyan', name: 'Băng', hex: '#46d7ff' },
+  { id: 'white', name: 'Trắng ấm', hex: '#fff3e0' },
 ] as const
 
 export type LedColourId = (typeof LED_COLOURS)[number]['id']
 
 export const ADDONS = [
-  { id: 'stand', name: 'Tilt stand', detail: 'Walnut, angles the display 12°', price: 19 },
-  { id: 'sleeve', name: 'Travel sleeve', detail: 'Felt, with a cable pocket', price: 24 },
-  { id: 'caps', name: 'Dial caps', detail: 'Three anodised colours', price: 12 },
-  { id: 'care', name: 'Care plan', detail: 'Three years, accidental damage', price: 29 },
+  { id: 'stand', name: 'Đế nghiêng', detail: 'Gỗ óc chó, nghiêng màn hình 12°', price: 250000 },
+  { id: 'sleeve', name: 'Túi chống sốc', detail: 'Vải nỉ, có ngăn đựng cáp', price: 320000 },
+  { id: 'caps', name: 'Nắp núm', detail: 'Ba màu anod', price: 150000 },
+  { id: 'care', name: 'Gói chăm sóc', detail: 'Ba năm, gồm va đập', price: 390000 },
 ] as const
 
 export type AddonId = (typeof ADDONS)[number]['id']
 
 export const SHIPPING = {
-  standard: { id: 'standard', name: 'Standard', detail: '4 to 6 working days', price: 8 },
-  express: { id: 'express', name: 'Express', detail: '1 to 2 working days', price: 18 },
-  freeOver: 199,
+  standard: { id: 'standard', name: 'Tiêu chuẩn', detail: '2 đến 4 ngày làm việc', price: 35000 },
+  express: { id: 'express', name: 'Nhanh', detail: '1 đến 2 ngày làm việc', price: 60000 },
+  freeOver: 2000000,
   taxRate: 0.08,
 } as const
 
@@ -74,9 +74,9 @@ export function shippingPrice(subtotal: number, method: ShippingId) {
 export function totals(lines: CartLine[], method: ShippingId = 'standard') {
   const subtotal = lines.reduce((sum, l) => sum + unitPrice(l) * l.qty, 0)
   const shipping = shippingPrice(subtotal, method)
-  const tax = Math.round(subtotal * SHIPPING.taxRate * 100) / 100
+  const tax = Math.round(subtotal * SHIPPING.taxRate)
   const count = lines.reduce((n, l) => n + l.qty, 0)
-  return { subtotal, shipping, tax, total: Math.round((subtotal + shipping + tax) * 100) / 100, count }
+  return { subtotal, shipping, tax, total: subtotal + shipping + tax, count }
 }
 
 export type Totals = ReturnType<typeof totals>

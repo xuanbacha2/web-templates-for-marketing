@@ -3,7 +3,7 @@
 /* Design tokens. Every colour, font, radius, shadow and motion value the site
    uses is declared here and documented live at /styleguide. */
 @theme {
-  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-sans: 'Be Vietnam Pro', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
 
   --color-canvas: #f0f0f2;

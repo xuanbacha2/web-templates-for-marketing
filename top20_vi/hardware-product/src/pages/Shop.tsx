@@ -39,7 +39,7 @@ function loadDraft(params: URLSearchParams): Draft {
 
 const VIEWS = [
   { id: 'front', label: 'Front' },
-  { id: 'desk', label: 'On a desk' },
+  { id: 'desk', label: 'Trên bàn làm việc' },
   { id: 'back', label: 'Ports' },
   { id: 'dial', label: 'Dial' },
 ] as const
@@ -48,8 +48,8 @@ type View = (typeof VIEWS)[number]['id']
 const PERKS = [
   { icon: Truck, text: `Free standard shipping over ${formatMoney(SHIPPING.freeOver)}` },
   { icon: RotateCcw, text: '30-day returns, in any condition' },
-  { icon: ShieldCheck, text: 'Two-year warranty' },
-  { icon: Package, text: 'Ships the same working day before 2 pm' },
+  { icon: ShieldCheck, text: 'Bảo hành hai năm' },
+  { icon: Package, text: 'Gửi trong ngày nếu đặt trước 14 giờ' },
 ]
 
 export function Shop() {
@@ -111,7 +111,7 @@ export function Shop() {
               <img key={photo.src} src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} className="aspect-[3/2] w-full animate-[fade-up_400ms_var(--ease-out-soft)_both] object-cover" />
             )}
           </div>
-          <div role="group" aria-label="Photo" className="mt-3 grid grid-cols-4 gap-2 sm:gap-3">
+          <div role="group" aria-label="Ảnh" className="mt-3 grid grid-cols-4 gap-2 sm:gap-3">
             {VIEWS.map((v) => {
               const thumb = v.id === 'front' ? PHOTOS.front[draft.colour] : v.id === 'desk' ? PHOTOS.desk : v.id === 'back' ? PHOTOS.back : PHOTOS.dial
               return (
@@ -135,14 +135,14 @@ export function Shop() {
 
         <form onSubmit={submit} noValidate aria-labelledby="shop-title" className="flex flex-col gap-8">
           <div>
-            <Eyebrow>Configure yours</Eyebrow>
+            <Eyebrow>Tuỳ chọn sản phẩm</Eyebrow>
             <h1 id="shop-title" className="mt-2 font-display text-display">
               {DEVICE.name}
             </h1>
             <p className="mt-4 text-2xl text-ink tabular">
               <Price value={price} />
             </p>
-            <p className="mt-1 text-[15px] text-muted">Including the display, a braided USB-C cable and free firmware updates.</p>
+            <p className="mt-1 text-[15px] text-muted">Gồm màn LED, cáp USB-C dù và cập nhật firmware miễn phí.</p>
           </div>
 
           <SwatchPicker
@@ -155,13 +155,13 @@ export function Shop() {
             }}
           />
 
-          <SwatchPicker label="LED colour" swatches={LED_COLOURS} value={draft.led} onChange={(id) => set('led', id as LedColourId)} glow />
+          <SwatchPicker label="Màu LED" swatches={LED_COLOURS} value={draft.led} onChange={(id) => set('led', id as LedColourId)} glow />
 
           <div className="space-y-3">
             <Field label="First message" hint={`Shown when it first powers on. ${draft.message.length} of ${DEVICE.maxMessage} characters.`} error={error}>
-              {(p) => <Input {...p} name="message" value={draft.message} placeholder="Leave blank for the clock" onChange={(e) => set('message', e.target.value)} />}
+              {(p) => <Input {...p} name="message" value={draft.message} placeholder="Để trống sẽ hiện đồng hồ" onChange={(e) => set('message', e.target.value)} />}
             </Field>
-            <div className="flex flex-wrap gap-2" role="group" aria-label="Message presets">
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Lời nhắn mẫu">
               {HOME.message.presets.map((m) => (
                 <Chip key={m} selected={draft.message === m} onClick={() => set('message', m)}>
                   {m}
