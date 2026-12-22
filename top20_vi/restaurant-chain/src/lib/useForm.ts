@@ -40,7 +40,7 @@ export function useForm<V extends Record<string, unknown>, R = unknown>(initial:
       setStatus('success')
       return res
     } catch (err) {
-      const e = err instanceof ApiError ? err : new ApiError('Something went wrong. Try again.', 0)
+      const e = err instanceof ApiError ? err : new ApiError('Something went wrong. Thử lại.', 0)
       setErrors(e.errors)
       setMessage(e.message)
       setStatus('error')

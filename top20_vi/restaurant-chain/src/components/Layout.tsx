@@ -10,7 +10,7 @@ import { Drawer } from './Overlay'
 
 export function Logo({ className }: { className?: string }) {
   return (
-    <Link to="/" aria-label={`${BRAND.name}, home`} className={cx('inline-flex min-h-10 items-center font-serif text-[1.625rem] leading-none tracking-[-0.01em] text-ink', className)}>
+    <Link to="/" aria-label={`${BRAND.name}, trang chủ`} className={cx('inline-flex min-h-10 items-center font-serif text-[1.625rem] leading-none tracking-[-0.01em] text-ink', className)}>
       <span className="font-medium">{BRAND.first}</span>
       <span className="ml-[0.22em] italic">{BRAND.second}</span>
     </Link>
@@ -54,7 +54,7 @@ export function Nav() {
     <header className={cx('sticky top-0 z-50 bg-paper/95 backdrop-blur transition-shadow duration-[var(--duration-base)]', scrolled && 'shadow-[0_1px_0_var(--color-line)]')}>
       <div className="container-page grid h-[72px] grid-cols-[1fr_auto] items-center lg:h-[88px] lg:grid-cols-[1fr_auto_1fr]">
         <Logo className="justify-self-start" />
-        <nav aria-label="Main" className="hidden lg:block">
+        <nav aria-label="Điều hướng chính" className="hidden lg:block">
           <ul className="flex items-center gap-[5px]">
             {NAV.map((n) => (
               <li key={n.to}>
@@ -72,14 +72,14 @@ export function Nav() {
           </IconButton>
         </div>
       </div>
-      <Drawer open={open} onClose={() => setOpen(false)} label="Menu">
+      <Drawer open={open} onClose={() => setOpen(false)} label="Menu website">
         <div className="flex items-center justify-between">
           <Logo />
           <IconButton aria-label={COMMON.menuClose} onClick={() => setOpen(false)} className="-mr-2">
             <X className="size-5" />
           </IconButton>
         </div>
-        <nav aria-label="Mobile" className="mt-8 flex-1">
+        <nav aria-label="Menu di động" className="mt-8 flex-1">
           <ul className="flex flex-col gap-1">
             {NAV.map((n) => (
               <li key={n.to}>
@@ -127,7 +127,7 @@ export function Footer() {
             </div>
           ))}
           <div>
-            <p className="text-sm text-cream/70">Rooms</p>
+            <p className="text-sm text-cream/70">Chi nhánh</p>
             <ul className="mt-3 space-y-0.5">
               {LOCATIONS.map((l) => (
                 <li key={l.slug}>

@@ -15,7 +15,7 @@ const OFFLINE = 'We couldn’t reach the server. Check your connection and try a
 
 async function handle<T>(res: Response): Promise<T> {
   const data = (await res.json().catch(() => ({}))) as { error?: string; errors?: Errors }
-  if (!res.ok) throw new ApiError(data.error ?? 'Something went wrong. Try again.', res.status, data.errors)
+  if (!res.ok) throw new ApiError(data.error ?? 'Something went wrong. Thử lại.', res.status, data.errors)
   return data as T
 }
 

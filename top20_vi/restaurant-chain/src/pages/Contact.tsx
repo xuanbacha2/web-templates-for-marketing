@@ -28,7 +28,7 @@ export function Contact() {
             ))}
           </div>
           <div>
-            <p className="text-sm font-medium">Call a room</p>
+            <p className="text-sm font-medium">Gọi chi nhánh</p>
             <ul className="mt-3 divide-y border-y">
               {LOCATIONS.map((l) => (
                 <li key={l.slug} className="flex items-center justify-between gap-4 py-2">
@@ -48,7 +48,7 @@ export function Contact() {
               <p className="font-display mt-3 text-[2.25rem]">{CONTACT.done.title}</p>
               <p className="mt-2 text-[0.9375rem] text-muted">{CONTACT.done.body}</p>
               <Button variant="secondary" className="mt-6" onClick={() => form.reset()}>
-                Write another
+                Viết tin khác
               </Button>
             </div>
           ) : (

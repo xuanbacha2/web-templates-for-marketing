@@ -19,7 +19,7 @@ export function About() {
       </div>
 
       <section className="container-page mt-20 grid gap-10 md:mt-28 md:grid-cols-12">
-        <p className="label md:col-span-3">Our story</p>
+        <p className="label md:col-span-3">Câu chuyện của quán</p>
         <div className="space-y-6 md:col-span-8">
           {ABOUT.story.map((p, i) => (
             <Reveal key={i} delay={i * 0.05}>
@@ -47,14 +47,14 @@ export function About() {
 
       <section className="container-page mt-20 grid items-center gap-10 md:mt-28 md:grid-cols-12">
         <Reveal className="md:col-span-5">
-          <Photo photo="chef" alt="A chef seen from behind, tending the wood fire" ratio="4 / 5" />
+          <Photo photo="chef" alt="Bếp trưởng nhìn từ phía sau đang đảo bếp than" ratio="4 / 5" />
         </Reveal>
         <Reveal className="md:col-span-6 md:col-start-7" delay={0.06}>
           <p className="label">{ABOUT.chef.title}</p>
           <h2 className="font-display mt-2 text-display">{ABOUT.chef.name}</h2>
           <p className="mt-6 max-w-lg text-[1.0625rem] text-muted">{ABOUT.chef.body}</p>
           <ArrowLink to="/locations/east-village" className="mt-6">
-            Visit East Village
+            Ghé chi nhánh Lê Thánh Tôn
           </ArrowLink>
         </Reveal>
       </section>
@@ -71,7 +71,7 @@ export function About() {
         </div>
       </section>
 
-      <section className="container-page mt-20 md:mt-28" aria-label="Press">
+      <section className="container-page mt-20 md:mt-28" aria-label="Báo chí">
         <div className="grid gap-10 md:grid-cols-3">
           {ABOUT.press.map((p) => (
             <figure key={p.source}>
@@ -84,10 +84,10 @@ export function About() {
         </div>
         <div className="mt-16 flex flex-wrap justify-center gap-3">
           <ButtonLink to="/reservations" arrow size="lg">
-            Reserve a table
+            Đặt bàn
           </ButtonLink>
           <ButtonLink to="/careers" variant="secondary" size="lg">
-            Work with us
+            Làm cùng chúng tôi
           </ButtonLink>
         </div>
       </section>

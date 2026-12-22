@@ -108,7 +108,7 @@ export function Home() {
       <section className="container-page mt-24 md:mt-36">
         <div className="grid items-center gap-10 md:grid-cols-12">
           <Reveal className="md:col-span-5">
-            <Photo photo="chef" alt="A chef in an apron tending the open wood fire" ratio="4 / 5" />
+            <Photo photo="chef" alt="Bếp trưởng đeo tạp dề đang đảo bếp than hở" ratio="4 / 5" />
           </Reveal>
           <Reveal className="md:col-span-6 md:col-start-7" delay={0.08}>
             <p className="label">{HOME.chef.eyebrow}</p>
@@ -156,7 +156,7 @@ export function Home() {
       {/* Private dining */}
       <section className="container-page mt-24 md:mt-36">
         <div className="relative overflow-hidden rounded-[var(--radius-md)]">
-          <Photo photo="privateRoom" alt="A long table set for a private dinner under pendant lights" className="aspect-[4/5] rounded-none sm:aspect-[16/9] md:aspect-[1380/620]" />
+          <Photo photo="privateRoom" alt="Bàn dài bày sẵn cho bữa tiệc riêng under pendant lights" className="aspect-[4/5] rounded-none sm:aspect-[16/9] md:aspect-[1380/620]" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent" />
           <div className="on-dark absolute inset-x-0 bottom-0 p-6 text-paper md:p-12">
             <h2 className="font-display text-[clamp(2.5rem,1.6rem+3vw,4.5rem)]">{HOME.privateDining.title}</h2>

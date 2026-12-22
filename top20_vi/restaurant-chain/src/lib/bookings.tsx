@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 
 // Bookings made on this device. The Worker validates and acknowledges each
-// one; this store is what the "Your bookings" page reads. Swap it for an API
+// one; this store is what the "Lịch đặt của bạn" page reads. Swap it for an API
 // call when bookings live in a real system.
 
 export type Booking = {

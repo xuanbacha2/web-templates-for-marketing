@@ -28,7 +28,7 @@ export function GiftCardPreview({ design, amount, to, from, message }: { design:
         <p className="font-serif text-2xl leading-none">
           <span className="font-medium">{BRAND.first}</span> <span className="italic">{BRAND.second}</span>
         </p>
-        <p className="text-sm">Gift card</p>
+        <p className="text-sm">Thẻ quà tặng</p>
       </div>
       <div className="relative">
         <p className="font-display text-6xl tabular-nums sm:text-7xl">{money(amount || 0)}</p>
@@ -73,7 +73,7 @@ export function GiftCards() {
                 {GIFT_CARDS.done.body} <strong className="font-mono text-ink">{form.result.code}</strong>. Delivery: {longDate(v.sendOn)} to {v.toEmail}.
               </p>
               <Button variant="secondary" className="mt-6" onClick={() => form.reset({ ...initial, from: v.from, fromEmail: v.fromEmail })}>
-                Send another
+                Gửi yêu cầu khác
               </Button>
             </div>
           ) : (

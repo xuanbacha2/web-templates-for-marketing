@@ -193,7 +193,7 @@ export function Accordion({ items, className }: { items: { q: string; a: ReactNo
 
 export function Stepper({ steps, current }: { steps: string[]; current: number }) {
   return (
-    <ol className="flex flex-wrap items-center gap-x-6 gap-y-2" aria-label="Booking steps">
+    <ol className="flex flex-wrap items-center gap-x-6 gap-y-2" aria-label="Các bước đặt bàn">
       {steps.map((s, i) => (
         <li key={s} aria-current={i === current ? 'step' : undefined} className={cx('flex items-center gap-2 text-sm', i <= current ? 'text-ink' : 'text-faint')}>
           <span

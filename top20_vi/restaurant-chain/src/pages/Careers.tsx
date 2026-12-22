@@ -28,7 +28,7 @@ function Apply({ role, onClose }: { role: Role; onClose: () => void }) {
         <p className="font-display mt-3 text-3xl">{CAREERS.modal.done}</p>
         <p className="mt-1 text-[0.9375rem] text-muted">{CAREERS.modal.doneBody}</p>
         <div className="mt-6 flex justify-end">
-          <Button onClick={onClose}>Done</Button>
+          <Button onClick={onClose}>Xong</Button>
         </div>
       </div>
     )
@@ -65,7 +65,7 @@ export function Careers() {
   return (
     <>
       <PageHeader title={CAREERS.title} aside={CAREERS.aside} intro={CAREERS.intro} />
-      <section className="container-page grid gap-8 sm:grid-cols-2 lg:grid-cols-4" aria-label="Benefits">
+      <section className="container-page grid gap-8 sm:grid-cols-2 lg:grid-cols-4" aria-label="Phúc lợi">
         {CAREERS.perks.map((p, i) => (
           <Reveal key={p.title} delay={i * 0.05} className="border-t pt-5">
             <h2 className="font-display text-2xl">{p.title}</h2>
@@ -76,7 +76,7 @@ export function Careers() {
 
       <section className="container-page mt-20" aria-labelledby="roles">
         <h2 id="roles" className="font-display text-[clamp(2.25rem,1.6rem+2.4vw,3.75rem)]">
-          Open roles <span className="text-[0.55em] font-normal text-ink-2 italic">({roles.length})</span>
+          Vị trí đang tuyển <span className="text-[0.55em] font-normal text-ink-2 italic">({roles.length})</span>
         </h2>
         <div className="mt-6 grid gap-4 lg:grid-cols-[1fr_260px_280px] lg:items-end">
           <div className="flex flex-wrap gap-2" role="group" aria-label={CAREERS.filterTeam}>
@@ -94,7 +94,7 @@ export function Careers() {
             name="where"
             value={where}
             onChange={(e) => setWhere(e.target.value)}
-            options={[{ value: '', label: 'All locations' }, ...LOCATIONS.map((l) => ({ value: l.slug, label: `${l.name}, ${l.city}` }))]}
+            options={[{ value: '', label: 'Tất cả chi nhánh' }, ...LOCATIONS.map((l) => ({ value: l.slug, label: `${l.name}, ${l.city}` }))]}
           />
           <div className="relative">
             <label htmlFor="role-q" className="sr-only">
@@ -104,7 +104,7 @@ export function Careers() {
             <input
               id="role-q"
               type="search"
-              placeholder="Search roles"
+              placeholder="Tìm vị trí"
               value={q}
               onChange={(e) => setQ(e.target.value)}
               className="h-12 w-full rounded-[var(--radius-sm)] border border-line-strong bg-paper pr-4 pl-11 text-[0.9375rem] placeholder:text-faint hover:border-ink/60 focus:outline-none focus-visible:border-ink focus-visible:shadow-[var(--shadow-focus)]"
@@ -119,7 +119,7 @@ export function Careers() {
           </ul>
         ) : (
           <div className="mt-8">
-            <EmptyState title={CAREERS.empty.title} body={CAREERS.empty.body} action={<ButtonLink to="/contact" variant="secondary">Write to us</ButtonLink>} />
+            <EmptyState title={CAREERS.empty.title} body={CAREERS.empty.body} action={<ButtonLink to="/contact" variant="secondary">Viết cho chúng tôi</ButtonLink>} />
           </div>
         )}
       </section>

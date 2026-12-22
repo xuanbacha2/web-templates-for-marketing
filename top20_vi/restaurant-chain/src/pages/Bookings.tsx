@@ -85,7 +85,7 @@ export function Bookings() {
                   ))}
                 </ul>
               ) : (
-                <p className="mt-4 text-muted">Nothing coming up.</p>
+                <p className="mt-4 text-muted">Chưa có lịch nào sắp tới.</p>
               )}
             </section>
             {past.length > 0 && (

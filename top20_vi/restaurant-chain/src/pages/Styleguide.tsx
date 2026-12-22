@@ -329,7 +329,7 @@ export function Styleguide() {
               <NewsletterForm />
             </div>
             <div className="space-y-6">
-              <EmptyState icon={Inbox} title="No bookings yet" body="When you reserve a table, it appears here." action={<Button variant="secondary">Reserve a table</Button>} />
+              <EmptyState icon={Inbox} title="No bookings yet" body="When you reserve a table, it appears here." action={<Button variant="secondary">Đặt bàn</Button>} />
               <Accordion items={[{ q: 'Do you take walk-ins?', a: 'Yes, counter seats every night.' }, { q: 'Is there a dress code?', a: 'None.' }]} />
             </div>
           </div>

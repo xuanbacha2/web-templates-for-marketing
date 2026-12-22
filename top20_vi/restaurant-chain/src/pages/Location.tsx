@@ -14,7 +14,7 @@ import { NotFound } from './NotFound'
 export function LocationPage() {
   const { slug } = useParams()
   const loc = LOCATIONS.find((l) => l.slug === slug)
-  useDocumentTitle(loc ? `${loc.name}, ${loc.city}` : 'Page not found')
+  useDocumentTitle(loc ? `${loc.name}, ${loc.city}` : 'Không tìm thấy trang')
   if (!loc) return <NotFound />
   const state = openState(loc)
   const today = new Date().getDay()
@@ -70,7 +70,7 @@ export function LocationPage() {
                 {loc.privateRoom.seated} seated, {loc.privateRoom.standing} standing
               </p>
               <ArrowLink to="/events#private-dining" className="mt-3">
-                Plan an event
+                Lên kế hoạch tiệc
               </ArrowLink>
             </div>
           )}
@@ -83,7 +83,7 @@ export function LocationPage() {
             </span>
           </div>
           <table className="mt-4 w-full text-[0.9375rem]">
-            <caption className="sr-only">Opening hours</caption>
+            <caption className="sr-only">Giờ mở cửa</caption>
             <tbody>
               {[1, 2, 3, 4, 5, 6, 0].map((d) => (
                 <tr key={d} className={cx('border-t', d === today && 'font-semibold')}>
@@ -109,7 +109,7 @@ export function LocationPage() {
 
       {events.length > 0 && (
         <section className="container-page mt-20 md:mt-28">
-          <SectionHeading title={COMMON.upcoming} action={<ArrowLink to="/events">All events</ArrowLink>} />
+          <SectionHeading title={COMMON.upcoming} action={<ArrowLink to="/events">Tất cả sự kiện</ArrowLink>} />
           <ul className="mt-8 border-b">
             {events.map((e) => (
               <li key={e.id} className="grid grid-cols-[1fr_auto] gap-4 border-t py-5 md:grid-cols-[200px_1fr_auto]">
@@ -123,7 +123,7 @@ export function LocationPage() {
       )}
 
       <section className="container-page mt-20 md:mt-28">
-        <SectionHeading title="Other rooms" action={<ArrowLink to="/locations">All locations</ArrowLink>} />
+        <SectionHeading title="Other rooms" action={<ArrowLink to="/locations">Tất cả chi nhánh</ArrowLink>} />
         <div className="mt-8 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
           {others.map((l, i) => (
             <Reveal key={l.slug} delay={i * 0.05}>

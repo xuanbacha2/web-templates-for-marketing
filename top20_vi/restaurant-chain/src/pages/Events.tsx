@@ -33,9 +33,9 @@ function BookEvent({ event, onClose }: { event: EventItem; onClose: () => void }
         </p>
         <div className="mt-6 flex flex-wrap justify-end gap-3">
           <ButtonLink to="/bookings" variant="secondary">
-            Your bookings
+            Lịch đặt của bạn
           </ButtonLink>
-          <Button onClick={onClose}>Done</Button>
+          <Button onClick={onClose}>Xong</Button>
         </div>
       </div>
     )
@@ -109,7 +109,7 @@ function PrivateDiningForm() {
           {PRIVATE_DINING.done.body} <strong className="text-ink">{form.result.reference}</strong>.
         </p>
         <Button variant="secondary" className="mt-6" onClick={() => form.reset()}>
-          Send another
+          Gửi yêu cầu khác
         </Button>
       </div>
     )
@@ -157,7 +157,7 @@ export function Events() {
     <>
       <PageHeader title={EVENTS_COPY.title} aside={EVENTS_COPY.aside} intro={EVENTS_COPY.intro} />
       <div className="container-page">
-        <div className="scrollbar-none -mx-4 flex gap-2 overflow-x-auto px-4 pb-6 md:mx-0 md:flex-wrap md:px-0" role="group" aria-label="Filter by location">
+        <div className="scrollbar-none -mx-4 flex gap-2 overflow-x-auto px-4 pb-6 md:mx-0 md:flex-wrap md:px-0" role="group" aria-label="Lọc theo chi nhánh">
           <Chip pressed={where === null} onClick={() => setWhere(null)}>
             {EVENTS_COPY.filterAll}
           </Chip>
@@ -184,7 +184,7 @@ export function Events() {
             {PRIVATE_DINING.title}
           </h2>
           <p className="mt-5 max-w-md text-[1.0625rem] text-muted">{PRIVATE_DINING.intro}</p>
-          <Photo photo="privateRoom" alt="A long table set for a private dinner" ratio="4 / 3" className="mt-8" />
+          <Photo photo="privateRoom" alt="Bàn dài bày sẵn cho bữa tiệc riêng" ratio="4 / 3" className="mt-8" />
         </div>
         <div className="lg:col-span-6 lg:col-start-7 lg:pt-4">
           <PrivateDiningForm />

@@ -68,7 +68,7 @@ export function MenuPage() {
                 type="search"
                 value={q}
                 onChange={(e) => update({ q: e.target.value })}
-                placeholder="Wings, leeks, smoke…"
+                placeholder="Cánh gà, hành boaro, than…"
                 className="h-12 w-full rounded-[var(--radius-sm)] border border-line-strong bg-paper pr-4 pl-11 text-[0.9375rem] placeholder:text-faint hover:border-ink/60 focus:outline-none focus-visible:border-ink focus-visible:shadow-[var(--shadow-focus)]"
               />
             </div>
@@ -85,7 +85,7 @@ export function MenuPage() {
           </fieldset>
         </div>
 
-        <nav aria-label="Menu sections" className="scrollbar-none sticky top-[72px] z-10 -mx-4 flex gap-1 overflow-x-auto bg-paper/95 px-4 py-2 backdrop-blur lg:top-[88px] md:mx-0 md:px-0">
+        <nav aria-label="Các mục thực đơn" className="scrollbar-none sticky top-[72px] z-10 -mx-4 flex gap-1 overflow-x-auto bg-paper/95 px-4 py-2 backdrop-blur lg:top-[88px] md:mx-0 md:px-0">
           {sections.map((s) => (
             <a key={s.id} href={`#${s.id}`} className="inline-flex min-h-10 shrink-0 items-center px-3 text-sm text-muted first:pl-0 hover:text-ink hover:italic">
               {s.title}
@@ -105,7 +105,7 @@ export function MenuPage() {
               body={MENU_COPY.empty.body}
               action={
                 <Button variant="secondary" onClick={() => setParams(new URLSearchParams(), { replace: true })}>
-                  Clear filters
+                  Xoá bộ lọc
                 </Button>
               }
             />

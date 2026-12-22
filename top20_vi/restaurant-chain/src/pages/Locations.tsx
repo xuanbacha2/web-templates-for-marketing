@@ -44,7 +44,7 @@ export function Locations() {
         </div>
 
         <div className="mt-10 flex flex-col gap-4 border-y py-5 lg:flex-row lg:items-center lg:justify-between">
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by city">
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Lọc theo thành phố">
             <Chip pressed={city === null} onClick={() => setCity(null)}>
               {LOCATIONS_COPY.allCities}
             </Chip>
@@ -84,7 +84,7 @@ export function Locations() {
               body={LOCATIONS_COPY.empty.body}
               action={
                 <Button variant="secondary" onClick={clear}>
-                  Clear filters
+                  Xoá bộ lọc
                 </Button>
               }
             />

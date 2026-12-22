@@ -14,7 +14,7 @@ export function NewsletterForm({ dark }: { dark?: boolean }) {
   if (subscribed || form.status === 'success')
     return (
       <p role="status" className={cx('text-[0.9375rem]', dark ? 'text-cream' : 'text-success')}>
-        {COMMON.newsletterDone}
+        {COMMON.newsletterXong}
       </p>
     )
   return (
@@ -33,7 +33,7 @@ export function NewsletterForm({ dark }: { dark?: boolean }) {
           id={id}
           type="email"
           autoComplete="email"
-          placeholder="you@example.com"
+          placeholder="ban@email.com"
           value={form.values.email}
           onChange={(e) => form.set('email', e.target.value)}
           aria-invalid={form.errors.email ? true : undefined}

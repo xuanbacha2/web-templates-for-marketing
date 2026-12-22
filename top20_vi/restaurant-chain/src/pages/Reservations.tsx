@@ -168,7 +168,7 @@ export function Reservations() {
               e.preventDefault()
               if (step === 0) void findTimes()
               else if (step === 1) {
-                if (!v.time) setStepErrors({ time: 'Choose a time.' })
+                if (!v.time) setStepErrors({ time: 'Chọn giờ.' })
                 else goto(2)
               } else void submit()
             }}
@@ -198,7 +198,7 @@ export function Reservations() {
                     options={Array.from({ length: MAX_PARTY }, (_, i) => ({ value: String(i + 1), label: String(i + 1) }))}
                   />
                   <p className="text-[0.8125rem] text-muted">
-                    More than {MAX_PARTY}? <Link to="/events#private-dining" className="font-medium text-ink underline underline-offset-2">Plan an event</Link>.
+                    More than {MAX_PARTY}? <Link to="/events#private-dining" className="font-medium text-ink underline underline-offset-2">Lên kế hoạch tiệc</Link>.
                   </p>
                 </div>
                 <TextField
@@ -248,7 +248,7 @@ export function Reservations() {
                   <Notice tone="error">
                     {loadError}{' '}
                     <button type="button" onClick={findTimes} className="font-medium underline">
-                      Try again
+                      Thử lại
                     </button>
                   </Notice>
                 )}

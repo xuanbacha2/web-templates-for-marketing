@@ -42,27 +42,27 @@ export function weekday(iso: string) {
 function checkName(e: Errors, key: string, v: unknown, label = 'your name') {
   const s = str(v)
   if (s.length < 2) e[key] = `Enter ${label}.`
-  else if (s.length > 80) e[key] = 'Keep it under 80 characters.'
+  else if (s.length > 80) e[key] = 'Tối đa 80 ký tự.'
 }
 
 function checkEmail(e: Errors, key: string, v: unknown) {
-  if (!str(v)) e[key] = 'Enter an email address.'
-  else if (!isEmail(v)) e[key] = 'Enter an email like name@example.com.'
+  if (!str(v)) e[key] = 'Nhập địa chỉ email.'
+  else if (!isEmail(v)) e[key] = 'Nhập email dạng ten@example.com.'
 }
 
 function checkLocation(e: Errors, key: string, v: unknown, optional = false) {
   const s = str(v)
   if (!s && optional) return
-  if (!(LOCATION_SLUGS as readonly string[]).includes(s)) e[key] = 'Choose a location.'
+  if (!(LOCATION_SLUGS as readonly string[]).includes(s)) e[key] = 'Chọn chi nhánh.'
 }
 
 function checkDate(e: Errors, key: string, v: unknown, today: string, windowDays = BOOKING_WINDOW_DAYS) {
   const s = str(v)
   if (!DATE.test(s)) {
-    e[key] = 'Choose a date.'
+    e[key] = 'Chọn ngày.'
     return
   }
-  if (s < today) e[key] = 'Choose a date from today onwards.'
+  if (s < today) e[key] = 'Chọn ngày từ hôm nay trở đi.'
   else if (s > addDaysISO(today, windowDays)) e[key] = `We take bookings up to ${windowDays} days ahead.`
 }
 
@@ -79,7 +79,7 @@ export function validateAvailability(q: Partial<Record<keyof AvailabilityQuery, 
   checkLocation(e, 'location', q.location)
   checkDate(e, 'date', q.date, today)
   const party = num(q.party)
-  if (!Number.isInteger(party) || party < 1) e.party = 'Choose how many guests.'
+  if (!Number.isInteger(party) || party < 1) e.party = 'Chọn số khách.'
   else if (party > MAX_PARTY) e.party = `For more than ${MAX_PARTY} guests, plan an event with us.`
   return e
 }
@@ -100,21 +100,21 @@ export type ReservationInput = {
 
 export function validateReservation(body: Partial<Record<keyof ReservationInput, unknown>>, today = todayISO()): Errors {
   const e = validateAvailability(body, today)
-  if (!TIME.test(str(body.time))) e.time = 'Choose a time.'
-  if (!['dining', 'counter', 'patio'].includes(str(body.seating))) e.seating = 'Choose where you’d like to sit.'
+  if (!TIME.test(str(body.time))) e.time = 'Chọn giờ.'
+  if (!['dining', 'counter', 'patio'].includes(str(body.seating))) e.seating = 'Chọn khu vực muốn ngồi.'
   checkName(e, 'name', body.name)
   checkEmail(e, 'email', body.email)
-  if (!PHONE.test(str(body.phone))) e.phone = 'Enter a phone number so we can reach you on the day.'
+  if (!PHONE.test(str(body.phone))) e.phone = 'Nhập số điện thoại để chúng tôi liên hệ trong ngày.'
   checkLength(e, 'notes', body.notes, 300)
-  if (body.policy !== true) e.policy = 'Please confirm the booking policy.'
+  if (body.policy !== true) e.policy = 'Vui lòng xác nhận chính sách giữ bàn.'
   return e
 }
 
 export function validateEventBooking(body: Record<string, unknown>): Errors {
   const e: Errors = {}
-  if (!str(body.event)) e.event = 'Choose an event.'
+  if (!str(body.event)) e.event = 'Chọn sự kiện.'
   const seats = num(body.seats)
-  if (!Number.isInteger(seats) || seats < 1 || seats > 8) e.seats = 'Choose between 1 and 8 seats.'
+  if (!Number.isInteger(seats) || seats < 1 || seats > 8) e.seats = 'Chọn từ 1 tới 8 chỗ.'
   checkName(e, 'name', body.name)
   checkEmail(e, 'email', body.email)
   return e
@@ -125,9 +125,9 @@ export function validateEnquiry(body: Record<string, unknown>, today = todayISO(
   checkLocation(e, 'location', body.location)
   checkDate(e, 'date', body.date, today, 365)
   const guests = num(body.guests)
-  if (!Number.isInteger(guests) || guests < 8) e.guests = 'Private dining starts at 8 guests.'
-  else if (guests > 200) e.guests = 'For more than 200 guests, write to events@ directly.'
-  if (!str(body.format)) e.format = 'Choose a format.'
+  if (!Number.isInteger(guests) || guests < 8) e.guests = 'Tiệc riêng nhận từ 8 khách.'
+  else if (guests > 200) e.guests = 'Trên 200 khách, vui lòng viết trực tiếp tới tiecir@lua-muoi.vn.'
+  if (!str(body.format)) e.format = 'Chọn hình thức.'
   checkName(e, 'name', body.name)
   checkEmail(e, 'email', body.email)
   checkLength(e, 'company', body.company, 80)
@@ -137,7 +137,7 @@ export function validateEnquiry(body: Record<string, unknown>, today = todayISO(
 
 export function validateContact(body: Record<string, unknown>): Errors {
   const e: Errors = {}
-  if (!str(body.topic)) e.topic = 'Choose a topic.'
+  if (!str(body.topic)) e.topic = 'Chọn chủ đề.'
   checkLocation(e, 'location', body.location, true)
   checkName(e, 'name', body.name)
   checkEmail(e, 'email', body.email)
@@ -153,7 +153,7 @@ export function validateGiftCard(body: Record<string, unknown>, today = todayISO
   const amount = num(body.amount)
   if (!Number.isFinite(amount) || amount < GIFT_MIN || amount > GIFT_MAX || Math.round(amount) !== amount)
     e.amount = `Choose a whole amount between $${GIFT_MIN} and $${GIFT_MAX.toLocaleString('en-US')}.`
-  if (!['ember', 'salt', 'char'].includes(str(body.design))) e.design = 'Choose a design.'
+  if (!['ember', 'salt', 'char'].includes(str(body.design))) e.design = 'Chọn mẫu thẻ.'
   checkName(e, 'to', body.to, 'the recipient’s name')
   checkEmail(e, 'toEmail', body.toEmail)
   checkName(e, 'from', body.from)
@@ -165,12 +165,12 @@ export function validateGiftCard(body: Record<string, unknown>, today = todayISO
 
 export function validateApplication(body: Record<string, unknown>): Errors {
   const e: Errors = {}
-  if (!str(body.role)) e.role = 'Choose a role.'
+  if (!str(body.role)) e.role = 'Chọn vị trí.'
   checkName(e, 'name', body.name)
   checkEmail(e, 'email', body.email)
-  if (str(body.phone) && !PHONE.test(str(body.phone))) e.phone = 'Enter a valid phone number, or leave it blank.'
+  if (str(body.phone) && !PHONE.test(str(body.phone))) e.phone = 'Nhập số điện thoại hợp lệ, hoặc để trống.'
   const link = str(body.link)
-  if (link && !/^https?:\/\/\S+\.\S+/.test(link)) e.link = 'Enter a full link starting with https://, or leave it blank.'
+  if (link && !/^https?:\/\/\S+\.\S+/.test(link)) e.link = 'Nhập link đầy đủ bắt đầu bằng https://, hoặc để trống.'
   checkLength(e, 'message', body.message, 1500, 20)
   return e
 }
