@@ -19,13 +19,13 @@ import { count, money, shortMoney } from '../lib/format'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 import { NotFound } from './NotFound'
 
-const STAGES = ['All', 'Pre-sale', 'Đang xây', 'Nhận nhà ngay'] as const
+const STAGES = ['Tất cả', 'Mở bán', 'Đang xây dựng', 'Nhận nhà ngay'] as const
 
 export function Developments() {
   useDocumentTitle('New homes')
   const [params, setParams] = useSearchParams()
-  const stage = (STAGES as readonly string[]).includes(params.get('stage') ?? '') ? (params.get('stage') as (typeof STAGES)[number]) : 'All'
-  const list = DEVELOPMENTS.filter((d) => stage === 'All' || d.stage === stage)
+  const stage = (STAGES as readonly string[]).includes(params.get('stage') ?? '') ? (params.get('stage') as (typeof STAGES)[number]) : 'Tất cả'
+  const list = DEVELOPMENTS.filter((d) => stage === 'Tất cả' || d.stage === stage)
   const totals = {
     homes: DEVELOPMENTS.reduce((n, d) => n + d.homes, 0),
     available: DEVELOPMENTS.reduce((n, d) => n + d.units.filter((u) => u.status === 'available').length, 0),
@@ -34,7 +34,7 @@ export function Developments() {
     <>
       <PageHero
         title="New homes"
-        lead="Pre-sales and move-in-ready homes in buildings we represent. Register once and you hear about price lists and releases before they are public."
+        lead="Danh sách dự án đang mở bán, đang xây dựng và sẵn sàng bàn giao từ Masterise Homes. Đăng ký một lần để nhận bảng giá và lịch mở bán sớm."
       />
       <Section className="pt-10 sm:pt-14">
         <Container>
@@ -46,7 +46,7 @@ export function Developments() {
           </div>
           <div role="group" aria-label="Lọc theo giai đoạn" className="mb-10 flex flex-wrap gap-2">
             {STAGES.map((s) => (
-              <Chip key={s} active={stage === s} onClick={() => setParams(s === 'All' ? {} : { stage: s }, { preventScrollReset: true })}>
+              <Chip key={s} active={stage === s} onClick={() => setParams(s === 'Tất cả' ? {} : { stage: s }, { preventScrollReset: true })}>
                 {s}
               </Chip>
             ))}
@@ -60,7 +60,7 @@ export function Developments() {
               ))}
             </div>
           ) : (
-            <EmptyState title="Nothing at this stage right now" body="Register with our new homes team to hear about the next launch." action={<Button onClick={() => setParams({})}>Xem tất cả</Button>} />
+            <EmptyState title="Chưa có dự án ở giai đoạn này" body="Đăng ký nhận tin với đội dự án mới để cập nhật lịch mở bán sắp tới." action={<Button onClick={() => setParams({})}>Xem tất cả</Button>} />
           )}
         </Container>
       </Section>
@@ -142,7 +142,7 @@ function DevelopmentBody({ d }: { d: Development }) {
                     label="Bedrooms"
                     size="sm"
                     options={[
-                      { id: 'all', label: 'All' },
+                      { id: 'all', label: 'Tất cả' },
                       { id: '1', label: '1 bed' },
                       { id: '2', label: '2 bed' },
                       { id: '3', label: '3 bed' },

@@ -2,7 +2,7 @@
 
 export const SITE = {
   name: 'Dentsu Creative Vietnam',
-  tagline: 'Ý tưởng không giới hạn cho thương hiệu Việt',
+  tagline: 'Thiết kế thương hiệu, chiến dịch và sản phẩm số cho doanh nghiệp Việt',
   email: 'xinchao@dentsucreative.vn',
   phone: '028 7300 8686',
   address: ['Dentsu Creative Vietnam', 'Tầng 18, Bitexco Financial Tower', '2 Hải Triều, Quận 1, TP.HCM'],
@@ -56,14 +56,14 @@ export const HOME = {
     { value: 200, label: ['Ra mắt', 'sản phẩm'] },
     { value: 100, label: ['Startup', 'gọi vốn xong'] },
   ],
-  captionTop: 'Sức sáng tạo không giới hạn cho thương hiệu của bạn',
+  captionTop: 'Thiết kế nhận diện, chiến dịch và web cho thương hiệu dẫn đầu',
   captionBottom: 'Những nhà thiết kế đưa ý tưởng của bạn thành hình ảnh có sức nặng',
   headline: ['Ý tưởng', 'không', 'giới hạn'],
   reachOut: 'Liên hệ',
   servicesTitle: ['Xem các', 'dịch vụ'],
-  manifestoTitle: ['Một thế giới', 'ý tưởng', 'vô tận'],
+  manifestoTitle: ['Thiết kế sắc nét', 'bám sát', 'tăng trưởng'],
   manifesto:
-    'Ở Dentsu Creative Vietnam, chúng tôi tin ranh giới là thứ để phá. Đội ngũ thiết kế và chiến lược của chúng tôi biến ý tưởng của bạn thành trải nghiệm thị giác đáng nhớ, dựa trên hiểu biết thật về khách hàng Việt.',
+    'Tại Dentsu Creative Vietnam, đội ngũ thiết kế và chiến lược đi từ dữ liệu khách hàng thật tại Việt Nam để dựng hệ nhận diện, sản phẩm số và chiến dịch bán hàng đo được hiệu quả.',
   approachTitle: ['Cách chúng tôi', 'làm việc'],
   workTitle: ['Dự án', 'tiêu biểu'],
   testimonyTitle: ['Khách hàng', 'nói gì'],
@@ -338,7 +338,7 @@ export const CAREERS = {
   title: ['Làm cùng', 'chúng tôi'],
   intro: 'Chúng tôi tuyển ít và kỹ. Nếu bạn coi trọng tay nghề và thích làm trong nhóm nhỏ toàn người có kinh nghiệm, hãy gửi tác phẩm cho chúng tôi xem.',
   perks: [
-    { title: 'Tháng 8 làm bốn ngày mỗi tuần', body: 'Cả xưởng làm thứ 2 tới thứ 5 suốt mùa hè.' },
+    { title: 'Làm việc linh hoạt thứ Sáu', body: 'Thứ Sáu làm từ xa hoặc kết thúc lúc 15h30 sau khi xong mốc bàn giao tuần.' },
     { title: 'Ngân sách học 36 triệu mỗi năm', body: 'Khoá học, sách, hội thảo hay workshop thiết kế chữ. Bạn chọn.' },
     { title: 'Linh hoạt, ưu tiên TP.HCM', body: 'Ba ngày ở xưởng, hai ngày làm ở nơi bạn thấy hiệu quả nhất.' },
     { title: 'Dự án riêng của bạn', body: 'Mỗi tháng một thứ 6 dành cho việc tự làm, trình bày ở buổi góp ý của xưởng.' },

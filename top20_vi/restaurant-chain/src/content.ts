@@ -213,7 +213,7 @@ export const LOCATIONS: Location[] = [
     hours: [h('10:30', '22:30'), h('10:30', '22:30'), h('10:30', '22:30'), h('10:30', '22:30'), h('10:30', '23:00'), h('10:30', '23:30'), h('10:30', '23:30')],
     features: ['Sân thượng nhìn hồ', 'Rượu vang tự nhiên', 'Bữa trưa cuối tuần'],
     privateRoom: { name: 'Sân thượng', seated: 24, standing: 40 },
-    blurb: 'Sân thượng trên bờ Tây Hồ, thực đơn theo rau quả chợ Đông Tác mỗi sáng và danh sách rượu vang tự nhiên dài nhất của chuỗi.',
+    blurb: 'Sân thượng trên bờ Tây Hồ, thực đơn theo rau quả chợ Quảng Bá mỗi sáng và danh sách rượu vang tự nhiên dài nhất của chuỗi.',
     transit: 'Đường Nguyễn Đình Thi ven hồ, có bãi xe bên hông quán. Valet sau 18 giờ.',
   },
   {
@@ -658,7 +658,7 @@ export const CONTACT = {
   intro: 'Cần hỏi về đặt bàn, gọi trực tiếp chi nhánh. Mọi việc khác, viết cho chúng tôi và chúng tôi trả lời trong hai ngày làm việc.',
   channels: [
     { label: 'Chung', value: 'xinchao@lua-muoi.vn', href: 'mailto:xinchao@lua-muoi.vn' },
-    { label: 'Tiệc riêng', value: 'tiecir@lua-muoi.vn', href: 'mailto:tiecir@lua-muoi.vn' },
+    { label: 'Tiệc riêng', value: 'tiecrieng@lua-muoi.vn', href: 'mailto:tiecrieng@lua-muoi.vn' },
     { label: 'Báo chí', value: 'baochi@lua-muoi.vn', href: 'mailto:baochi@lua-muoi.vn' },
   ],
   topic: 'Chủ đề',

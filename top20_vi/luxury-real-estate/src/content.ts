@@ -208,7 +208,7 @@ export type Listing = {
 }
 
 export const LISTINGS: Listing[] = [
-  { id: 'cedar-ridge-house', title: 'Biệt thự Vườn Sồi', address: 'Đường số 12, khu Thảo Điền', area: 'Thảo Điền', location: 'west-vancouver', mode: 'buy', type: 'house', price: 68_500_000_000, beds: 5, baths: 6, sqft: 570, lot: 1_990, year: 2019, image: 'home1', gallery: ['home1', 'intLiving', 'intKitchen', 'intBedroom', 'intBath'], agent: 'graham-ashby', status: 'new', listed: '2026-11-04', x: 24, y: 22, summary: 'Nhà vườn gỗ và kính trên nửa hecta cây xanh, cách cầu Sài Gòn mười phút.', description: ['Nằm lùi sau hàng cây lớn ở cuối đường cụt, biệt thự được một studio trong nước thiết kế thành ba tầng kính và gỗ sồi Mỹ đua ra vườn.', 'Tầng trệt mở ra sân đá và bãi cỏ dốc xuống rạch nhỏ. Bốn phòng ngủ đều có vệ sinh riêng; phòng ngủ chính quay hướng nam nhìn ra sông.'], features: ['Đất 1.990 m²', 'Sàn sưởi', 'Phòng rượu vang', 'Gara 3 xe', 'Điều hoà trung tâm đời mới', 'Phòng khách riêng'] },
+  { id: 'cedar-ridge-house', title: 'Biệt thự Vườn Sồi', address: 'Đường số 12, khu Thảo Điền', area: 'Thảo Điền', location: 'west-vancouver', mode: 'buy', type: 'house', price: 68_500_000_000, beds: 5, baths: 6, sqft: 570, lot: 1_990, year: 2019, image: 'home1', gallery: ['home1', 'intLiving', 'intKitchen', 'intBedroom', 'intBath'], agent: 'graham-ashby', status: 'new', listed: '2026-11-04', x: 24, y: 22, summary: 'Nhà vườn gỗ và kính trên nửa hecta cây xanh, cách cầu Sài Gòn mười phút.', description: ['Nằm lùi sau hàng cây lớn ở cuối đường cụt, biệt thự được một studio trong nước thiết kế thành ba tầng kính và gỗ sồi Mỹ đua ra vườn.', 'Tầng trệt mở ra sân đá và bãi cỏ dốc xuống rạch nhỏ. Bốn phòng ngủ đều có vệ sinh riêng; phòng ngủ chính quay hướng nam nhìn ra sông.'], features: ['Đất 1.990 m²', 'Hệ thống lọc khí tươi', 'Phòng rượu vang', 'Gara 3 xe', 'Điều hoà trung tâm đời mới', 'Phòng khách riêng'] },
   { id: 'harbour-penthouse', title: 'Penthouse Nguyễn Ngọc', address: 'Căn PH2, 18 Nguyễn Thiện Thành', area: 'Thủ Thiêm', location: 'vancouver', mode: 'buy', type: 'penthouse', price: 94_000_000_000, beds: 3, baths: 4, sqft: 323, year: 2016, image: 'home2', gallery: ['home2', 'intBedroom', 'intKitchen', 'intBath'], agent: 'helena-ward', status: 'open-house', listed: '2026-10-21', x: 55, y: 44, summary: 'Penthouse nguyên tầng với sân thượng bao quanh nhìn ra sông và khu trung tâm.', description: ['Trọn tầng 32, thang máy riêng và 195 m² sân thượng ở ba mặt.', 'Kính kịch trần khung cảnh sông Sài Gòn, công viên bờ sông và cả quận 1. Bếp riêng, thư viện và hai phòng khách nằm quanh phòng khách chung dài 12 m.'], features: ['Thang máy riêng', 'Sân thượng 195 m²', 'Lễ tân phục vụ', '4 chỗ đậu xe', 'Điều hoà trung tâm', 'Hồ bơi và spa'], openHouse: 'Thứ 7 16/11, 14:00–16:00' },
   { id: 'laurel-terrace', title: 'Nhà phố Đồng Khởi', address: '121 Đồng Khởi, Bến Nghé', area: 'Quận 1', location: 'vancouver', mode: 'buy', type: 'townhouse', price: 24_800_000_000, beds: 3, baths: 3, sqft: 199, year: 1911, image: 'home3', gallery: ['home3', 'intLiving', 'intBedroom'], agent: 'marco-bellini', status: 'reduced', listed: '2026-09-30', x: 49, y: 50, summary: 'Nhà phố cũ phục dựng trên con phố rợp bóng cây, cách phố đi bộ Nguyễn Huệ vài phút.', description: ['Một trong năm căn nhà phố xây năm 1911 được phục dựng giữ cửa sổ bay, phào chỉ tường và sàn gỗ thông.', 'Bếp mới mở ra sân sau hướng nam. Tầng trên có ba phòng ngủ; tầng dưới cải tạo có lối đi riêng.'], features: ['Giá trị lịch sử', 'Sân sau hướng nam', 'Chỗ đậu xe trong hẻm', 'Cửa sổ phục dựng', 'Tầng dưới bố trí riêng được'] },
   { id: 'tidewater-villa', title: 'Biệt thự Ven Sông', address: '339 Nguyễn Văn Hưởng, Thảo Điền', area: 'Thảo Điền', location: 'west-vancouver', mode: 'buy', type: 'waterfront', price: 149_000_000_000, beds: 6, baths: 7, sqft: 762, lot: 1_758, year: 2021, image: 'home4', gallery: ['home4', 'intLiving', 'intKitchen', 'intBath', 'intBedroom'], agent: 'graham-ashby', status: null, listed: '2026-08-12', x: 16, y: 38, summary: 'Nhà thấp kéo dài ngay sát mặt sông, hồ bơi vô cực nối liền với mặt nước.', description: ['Tầng trệt một mặt bằng bằng bê tông ván khuôn và kính, nằm trên lô đất thấp sát sông có lối xuống bến riêng.', 'Hồ bơi, phòng khách và phòng ngủ chính đều quay hướng tây nhìn ra bến Bạch Đằng.'], features: ['Mặt sông sát bờ', 'Hồ bơi vô cực', 'Phòng chiếu phim', 'Phòng gym và xông hơi', 'Gara 4 xe', 'Nhà thông minh'] },
@@ -216,9 +216,9 @@ export const LISTINGS: Listing[] = [
   { id: 'alder-row', title: 'Nhà phố Phú Mỹ', address: '2245 Nguyễn Văn Linh, Quận 7', area: 'Phú Mỹ Hưng', location: 'north-vancouver', mode: 'buy', type: 'townhouse', price: 16_900_000_000, beds: 3, baths: 3, sqft: 169, year: 2023, image: 'home6', gallery: ['home6', 'intLiving', 'intKitchen'], agent: 'amara-nwosu', status: null, listed: '2026-10-02', x: 58, y: 24, summary: 'Nhà phố bê tông căn góc có sân thượng và vườn riêng.', description: ['Một trong mười hai căn nhà phố trong khu bê tông và gỗ nhỏ, cách hồ Bán Nguyệt vài phút đi bộ.', 'Ba phòng ngủ, sân thượng nhìn ra sông, vườn có hàng rào. Hai chỗ đậu xe có sạc điện.'], features: ['Sân thượng', 'Sạc xe điện', 'Căn góc', 'Hai chỗ đậu xe', 'Bảo hành nhà ở 2–5–10 năm'] },
   { id: 'granville-frontage', title: 'Shophouse Lê Lợi', address: '27 Lê Lợi, Bến Nghé', area: 'Quận 1', location: 'vancouver', mode: 'commercial', type: 'retail', price: 43_500_000_000, beds: 0, baths: 2, sqft: 362, year: 2012, image: 'home7', gallery: ['home7'], agent: 'dev-malhotra', status: 'new', listed: '2026-11-01', x: 46, y: 64, summary: 'Mặt bằng phố với văn phòng tầng trên, đang cho hai khách thuê lâu năm.', description: ['Diện tích bán lẻ có mặt tiền 12 m trên trục Lê Lợi và một tầng lửng làm văn phòng.', 'Bán kèm khách thuê hiện hữu; hợp đồng tới 2031, tăng giá theo năm. Báo cáo tỷ suất và bảng thuê gửi khi yêu cầu.'], features: ['Mặt tiền 12 m', 'Có khách thuê tới 2031', 'Tầng lửng văn phòng', 'Hẻm nhận hàng', 'Quyền treo biển hiệu'] },
   { id: 'skyline-house', title: 'Biệt thự Đồi Xanh', address: '880 Nguyễn Văn Hưởng, Thảo Điền', area: 'Thảo Điền', location: 'west-vancouver', mode: 'buy', type: 'house', price: 52_000_000_000, beds: 4, baths: 5, sqft: 432, lot: 1_375, year: 2008, image: 'home8', gallery: ['home8', 'intLiving', 'intBedroom', 'intBath'], agent: 'amara-nwosu', status: 'under-offer', listed: '2026-09-18', x: 30, y: 18, summary: 'Nhà mái bằng hiện đại nhìn thẳng ra đường chân trời trung tâm.', description: ['Xây theo độ dốc để phòng nào cũng hướng về phía thành phố, kèm sân dài và hồ bơi tầng dưới.', 'Vừa thay bếp, mái và hệ thống cơ điện mới.'], features: ['Nhìn thành phố và sông', 'Hồ bơi', 'Mái mới 2025', 'Thang máy', 'Gara đôi'] },
-  { id: 'yaletown-residence', title: 'Căn hộ Bến Nghé', address: '1199 Nguyễn Hữu Cảnh, 2101', area: 'Bình Thạnh', location: 'vancouver', mode: 'buy', type: 'condo', price: 19_800_000_000, beds: 2, baths: 2, sqft: 120, year: 2014, image: 'intLiving', gallery: ['intLiving', 'intKitchen', 'intBedroom', 'intBath'], agent: 'marco-bellini', status: 'open-house', listed: '2026-10-28', x: 57, y: 57, summary: 'Căn góc hai phòng ngủ trên bờ kè, nhìn rạch hai mặt.', description: ['Tầng 21, ban công bao quanh nhìn ra bến thuyền.', 'Hai phòng ngủ đặt hai phía, có phòng làm việc nhỏ và một kho chứa đồ rộng nhất toà.'], features: ['Sát bờ kè', 'Căn góc', 'Lễ tân', 'Gym và hồ bơi', 'Một chỗ đậu xe'], openHouse: 'CN 17/11, 13:00–15:00' },
+  { id: 'yaletown-residence', title: 'Căn hộ Landmark Ven Sông', address: '1199 Nguyễn Hữu Cảnh, 2101', area: 'Bình Thạnh', location: 'vancouver', mode: 'buy', type: 'condo', price: 19_800_000_000, beds: 2, baths: 2, sqft: 120, year: 2014, image: 'intLiving', gallery: ['intLiving', 'intKitchen', 'intBedroom', 'intBath'], agent: 'marco-bellini', status: 'open-house', listed: '2026-10-28', x: 57, y: 57, summary: 'Căn góc hai phòng ngủ trên bờ kè, nhìn rạch hai mặt.', description: ['Tầng 21, ban công bao quanh nhìn ra bến thuyền.', 'Hai phòng ngủ đặt hai phía, có phòng làm việc nhỏ và một kho chứa đồ rộng nhất toà.'], features: ['Sát bờ kè', 'Căn góc', 'Lễ tân', 'Gym và hồ bơi', 'Một chỗ đậu xe'], openHouse: 'CN 17/11, 13:00–15:00' },
   { id: 'kits-point-suite', title: 'Nhà phố Thảo Điền thuê', address: '1550 Nguyễn Văn Hưởng, căn 3', area: 'Thảo Điền', location: 'vancouver', mode: 'rent', type: 'townhouse', price: 89_000_000, beds: 3, baths: 3, sqft: 181, year: 2018, image: 'intBedroom', gallery: ['intBedroom', 'intKitchen', 'intBath'], agent: 'ines-castell', status: null, listed: '2026-10-15', x: 40, y: 56, summary: 'Nhà phố ba tầng cách công viên bờ sông hai dãy nhà, cho thuê không nội thất.', description: ['Nhà phố hiện đại trên con đường yên tĩnh gần trường quốc tế và siêu thị.', 'Không nội thất, nhận nhà từ 1/12, hợp đồng một năm.'], features: ['Gần trường quốc tế', 'Gara riêng', 'Sân riêng', 'Điều hoà các phòng'] },
-  { id: 'sundial-chalet', title: 'Biệt thự Tây Hồ', address: '48 Âu Cơ, Quảng An', area: 'Tây Hồ', location: 'whistler', mode: 'buy', type: 'house', price: 37_500_000_000, beds: 4, baths: 4, sqft: 269, year: 2005, image: 'intKitchen', gallery: ['intKitchen', 'intLiving', 'intBath'], agent: 'theo-laurent', status: 'reduced', listed: '2026-09-05', x: 70, y: 8, summary: 'Biệt thự ven hồ có giấy phép cho thuê theo đêm, cách phố Tây năm phút.', description: ['Gỗ và đá với phòng khách trần vòm, phòng thay đồ và bồn tắm nóng ngoài sân.', 'Được phép cho thuê theo đêm; lịch sử đặt phòng gửi khi có yêu cầu.'], features: ['Nhìn hồ Tây', 'Giấy phép thuê theo đêm', 'Bồn tắm nóng', 'Phòng đồ trượt tuyết / thay đồ', 'Gara hai xe'] },
+  { id: 'sundial-chalet', title: 'Biệt thự Tây Hồ', address: '48 Âu Cơ, Quảng An', area: 'Tây Hồ', location: 'whistler', mode: 'buy', type: 'house', price: 37_500_000_000, beds: 4, baths: 4, sqft: 269, year: 2005, image: 'intKitchen', gallery: ['intKitchen', 'intLiving', 'intBath'], agent: 'theo-laurent', status: 'reduced', listed: '2026-09-05', x: 70, y: 8, summary: 'Biệt thự ven hồ có giấy phép cho thuê theo đêm, cách phố Tây năm phút.', description: ['Gỗ và đá với phòng khách trần vòm, phòng thay đồ và bồn tắm nóng ngoài sân.', 'Được phép cho thuê theo đêm; lịch sử đặt phòng gửi khi có yêu cầu.'], features: ['Nhìn hồ Tây', 'Giấy phép thuê theo đêm', 'Bồn tắm nóng', 'Phòng thay đồ walk-in', 'Gara hai xe'] },
   { id: 'fort-street-offices', title: 'Tầng văn phòng Lý Thường Kiệt', address: '18 Lý Thường Kiệt, tầng 3', area: 'Hoàn Kiếm', location: 'victoria', mode: 'commercial', type: 'office', price: 18_500_000_000, beds: 0, baths: 2, sqft: 483, year: 1998, image: 'home7', gallery: ['home7', 'intLiving'], agent: 'dev-malhotra', status: null, listed: '2026-08-30', x: 82, y: 80, summary: 'Nguyên tầng văn phòng nhìn ra phố, sẵn sàng cho một khách thuê.', description: ['Cả tầng mở với hai phòng họp, khu bếp và phòng gửi xe trong toà.', 'Đang trống, phù hợp chủ sử dụng hoặc nhà đầu tư.'], features: ['Nguyên tầng', 'Hai phòng họp', 'Chỗ gửi xe đạp', '4 chỗ đậu ô tô'] },
 ]
 
@@ -242,7 +242,7 @@ export type Development = {
   developer: string
   architect: string
   completion: string
-  stage: 'Pre-sale' | 'Under construction' | 'Move-in ready'
+  stage: 'Mở bán' | 'Đang xây dựng' | 'Nhận nhà ngay'
   image: ImageKey
   from: number
   homes: number
@@ -258,12 +258,12 @@ export const DEVELOPMENTS: Development[] = [
   {
     id: 'the-arbour',
     name: 'Masterise Lumière Riverside',
-    area: 'Thủ Thiêm',
+    area: 'Thảo Điền',
     location: 'vancouver',
-    developer: 'Masterise Homes (demo)',
-    architect: 'Studio Fenwick (demo)',
+    developer: 'Masterise Homes',
+    architect: 'Atkins & Foster + Partners',
     completion: 'Quý 2/2028',
-    stage: 'Pre-sale',
+    stage: 'Mở bán',
     image: 'dev1',
     from: 4_290_000_000,
     homes: 142,
@@ -282,18 +282,18 @@ export const DEVELOPMENTS: Development[] = [
   {
     id: 'greenline-terraces',
     name: 'The Global City — Vườn Tầng',
-    area: 'Phú Mỹ Hưng',
+    area: 'An Phú, TP. Thủ Đức',
     location: 'north-vancouver',
-    developer: 'Masterise Homes (demo)',
-    architect: 'Okun Hale Architects (demo)',
+    developer: 'Masterise Homes',
+    architect: 'Foster + Partners',
     completion: 'Quý 4/2027',
-    stage: 'Under construction',
+    stage: 'Đang xây dựng',
     image: 'dev2',
     from: 3_895_000_000,
     homes: 68,
     storeys: 9,
     summary: 'Chín tầng căn hộ với vườn lát bậc, cách hồ Bán Nguyệt vài dãy phố.',
-    description: ['Căn nào cũng có sân vườn trồng cây, hệ thống tưới và chăm sóc chung, nên cả toà nhìn như sườn đồi.', 'Hệ thống sưởi, làm mát địa nhiệt và sạc điện ở mọi chỗ đậu xe.'], amenities: ['Vườn rau trên mái', 'Điện địa nhiệt', 'Phòng làm việc chung', 'Chỗ tắm chó', 'Sạc xe điện'], deposit: ['10% khi ký', '5% sau 120 ngày', '85% khi nhận nhà'],
+    description: ['Căn nào cũng có sân vườn trồng cây, hệ thống tưới và chăm sóc chung, nên cả toà nhìn như sườn đồi.', 'Hệ thống làm mát tiết kiệm năng lượng và sạc điện ở mọi chỗ đậu xe.'], amenities: ['Vườn rau trên mái', 'Điện địa nhiệt', 'Phòng làm việc chung', 'Chỗ tắm chó', 'Sạc xe điện'], deposit: ['10% khi ký', '5% sau 120 ngày', '85% khi nhận nhà'],
     units: [
       { id: 'G-201', plan: 'T1', beds: 1, baths: 1, sqft: 57, floor: 2, price: 3_895_000_000, status: 'sold' },
       { id: 'G-304', plan: 'T2', beds: 2, baths: 2, sqft: 82, floor: 3, price: 5_240_000_000, status: 'sold' },
@@ -305,12 +305,12 @@ export const DEVELOPMENTS: Development[] = [
   {
     id: 'pier-and-park',
     name: 'Grand Marina Saigon',
-    area: 'Thủ Thiêm',
+    area: 'Ba Son, Quận 1',
     location: 'vancouver',
-    developer: 'Masterise Homes (demo)',
-    architect: 'Lune Partners (demo)',
+    developer: 'Masterise Homes',
+    architect: 'AB Concept & Atkins',
     completion: 'Nhận nhà ngay',
-    stage: 'Move-in ready',
+    stage: 'Nhận nhà ngay',
     image: 'dev3',
     from: 5_150_000_000,
     homes: 310,

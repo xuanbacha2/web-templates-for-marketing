@@ -10,11 +10,25 @@ import type { AnchorHTMLAttributes, MouseEvent } from 'react'
 */
 
 const EVENT = 'revio:navigate'
+const BASE = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '')
 
 export type Location = { path: string; hash: string; search: string }
 
+function stripBase(path: string) {
+  if (BASE && (path === BASE || path.startsWith(BASE + '/'))) {
+    return path.slice(BASE.length) || '/'
+  }
+  return path
+}
+
+function withBase(to: string) {
+  if (!BASE || !to.startsWith('/')) return to
+  if (to === BASE || to.startsWith(BASE + '/')) return to
+  return BASE + (to === '/' ? '/' : to)
+}
+
 function normalise(path: string) {
-  const p = path.replace(/\/+$/, '')
+  const p = stripBase(path).replace(/\/+$/, '')
   return p === '' ? '/' : p
 }
 
@@ -39,7 +53,7 @@ export function useLocation(): Location {
 }
 
 export function navigate(to: string, { replace = false }: { replace?: boolean } = {}) {
-  const url = new URL(to, window.location.href)
+  const url = new URL(withBase(to), window.location.href)
   const same = url.pathname === window.location.pathname && url.search === window.location.search
   if (same && url.hash === window.location.hash) {
     // Same URL: just re-run the scroll (e.g. clicking the active nav link).
@@ -93,5 +107,5 @@ export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link({ hre
     e.preventDefault()
     navigate(href.startsWith('#') ? window.location.pathname + href : href)
   }
-  return <a ref={ref} href={href} target={target} onClick={handle} {...rest} />
+  return <a ref={ref} href={href.startsWith('/') ? withBase(href) : href} target={target} onClick={handle} {...rest} />
 })

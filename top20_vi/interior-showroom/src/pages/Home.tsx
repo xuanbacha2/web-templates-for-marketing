@@ -246,9 +246,9 @@ export function Home() {
       <Hero />
       <About />
       <Approach />
-      <Bộ sưu tập />
+      <Collection />
       <Projects />
-      <Tạp chí />
+      <Journal />
       <Visit />
     </>
   )

@@ -69,7 +69,7 @@ export const HOME = {
     },
     {
       quote: 'Tôi đến vì chuyên đề hệ thống thiết kế và ra về với ba người phỏng vấn xong và một lộ trình rõ ràng. Riêng chuyện trò hành lang đã đáng tiền vé.',
-      name: 'Trầy Thị Ngọc Diệp',
+      name: 'Trần Thị Ngọc Diệp',
       role: 'Giám đốc thiết kế, Fieldnote',
       speaker: 'nadia-okafor',
     },
@@ -200,7 +200,7 @@ export const SPEAKERS: Speaker[] = [
     company: 'Harborline',
     photo: p('08'),
     track: 'engineering',
-    bio: 'Anh Anh Tuấn giữ cho hệ thống thanh toán chạy ổn định qua mùa mua sắm cuối năm, và tin rằng tài liệu tốt là công cụ kỹ thuật chưa được đánh giá đúng.',
+    bio: 'Anh Tuấn giữ cho hệ thống thanh toán chạy ổn định qua mùa mua sắm cuối năm, và tin rằng tài liệu tốt là công cụ kỹ thuật chưa được đánh giá đúng.',
     links: [{ label: 'Blog', href: 'https://example.com' }],
   },
   {
@@ -348,7 +348,7 @@ export const CHECKOUT = {
 export const VENUE = {
   title: 'GEM Center, Quận 1',
   intro:
-    'Trung tâm hội nghị ngay cuối công viên Tao Đàn, gần chợ Bến Thành và sân bay Tân Sơn Nhất 20 phút. Bốn hội trường, sảnh kính lớn và sân thượng nhìn thành phố về đêm.',
+    'Trung tâm hội nghị tại số 8 Nguyễn Bỉnh Khiêm, sát Thảo Cầm Viên Sài Gòn và sân bay Tân Sơn Nhất 20 phút. Bốn hội trường, sảnh kính lớn và sân thượng nhìn thành phố về đêm.',
   facts: [
     { label: 'Địa chỉ', value: '8 Nguyễn Bỉnh Khiêm, Quận 1, TP.HCM' },
     { label: 'Mở cửa', value: '08:00 cả hai ngày' },
@@ -362,7 +362,7 @@ export const VENUE = {
     { mode: 'Máy bay', detail: 'Sân bay Tân Sơn Nhất cách 7 km, đi taxi khoảng 20 tới 30 phút tùy giờ.' },
   ],
   hotels: [
-    { name: 'Khách sạn Công viên Tartan', distance: 'đi bộ 4 phút', rate: 'từ 2.400.000đ', code: 'VTAS26' },
+    { name: 'Khách sạn Sofitel Saigon Plaza', distance: 'đi bộ 4 phút', rate: 'từ 2.400.000đ', code: 'VTAS26' },
     { name: 'Khách sạn Lê Duẩn Central', distance: 'đi bộ 8 phút', rate: 'từ 1.890.000đ', code: 'VTAS26' },
     { name: 'Nhà nghỉ Nguyễn Du', distance: 'đi bộ 12 phút', rate: 'từ 650.000đ', code: 'VTAS-HOSTEL' },
   ],

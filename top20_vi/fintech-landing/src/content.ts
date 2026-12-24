@@ -63,12 +63,12 @@ export const features = {
     body: 'Tạo thẻ riêng cho từng dịch vụ, từng dự án hoặc từng người. Đặt thẻ tự khóa sau một lần thanh toán.',
   },
   currencies: {
-    title: 'Giữ và chi tới 38 ngoại tệ',
-    body: 'Số dư VND, USD, EUR ngay trong app, tỷ giá hiển thị trước khi xác nhận và không cộng phí ẩn.',
+    title: 'Liên kết 38 ngân hàng nội địa',
+    body: 'Nạp rút và chuyển khoản VietQR / NAPAS 247 miễn phí tức thì giữa 38 ngân hàng liên kết tại Việt Nam.',
     rows: [
       { code: 'VND', name: 'Đồng Việt Nam', amount: '12.099.000đ', flag: '#2563eb' },
-      { code: 'USD', name: 'Đô la Mỹ', amount: '480,00 USD', flag: '#7c3aed' },
-      { code: 'EUR', name: 'Euro', amount: '129,00 EUR', flag: '#dc2626' },
+      { code: 'VQR', name: 'Túi Thần Tài', amount: '28.500.000đ', flag: '#7c3aed' },
+      { code: 'TT', name: 'Ví Trả Sau', amount: '10.000.000đ', flag: '#dc2626' },
     ],
   },
   invoices: {
@@ -247,7 +247,7 @@ export const footer = {
     },
   ],
   legal: 'Website Concept Demo · Đề xuất giao diện nâng cấp trình diễn cho MoMo. Đây không phải trang chính thức của MoMo.',
-  styleguide: { label: 'Style guide', href: '/styleguide' },
+  styleguide: { label: 'Trung tâm trợ giúp', href: '/contact' },
 }
 
 export const pricingPage = {
@@ -306,7 +306,7 @@ export const pricingPage = {
         name: 'Thẻ',
         rows: [
           { label: 'Thẻ ảo', values: ['3', 'Không giới hạn', 'Không giới hạn'] },
-          { label: 'Thẻ vật lý', values: ['1', '25', 'Không giới hạn'] },
+          { label: 'Mã VietQR thu hộ', values: ['1', '10', 'Không giới hạn'] },
           { label: 'Hạn mức và chặn nhóm chi tiêu', values: [true, true, true] },
           { label: 'Thẻ dùng một lần', values: [false, true, true] },
           { label: 'Hoàn tiền', values: ['0,5%', '0,75%', '1%'] },
@@ -662,7 +662,7 @@ export const contact = {
     { value: 'press', label: 'Báo chí' },
   ],
   channels: [
-    { icon: 'mail', title: 'Email', body: 'hotro@momo.example', href: 'mailto:hotro@momo.example' },
+    { icon: 'mail', title: 'Email', body: 'hotro@momo.demo.vn', href: 'mailto:hotro@momo.demo.vn' },
     { icon: 'message', title: 'Chat trực tuyến', body: 'Thứ Hai – Thứ Sáu, 8:00–20:00', href: '/contact#form' },
     { icon: 'map', title: 'Văn phòng', body: 'Số 6 Nguyễn Chí Thanh, Đống Đa, Hà Nội', href: '/company' },
   ],

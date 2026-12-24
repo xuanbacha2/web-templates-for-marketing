@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-19T05:05:59.589Z",
-  "requested": 5,
+  "built_at": "2026-12-24T11:14:20.068Z",
+  "requested": 4,
   "ok": 94,
   "failed": 0,
   "total_files": 1745,
-  "total_mb": 168.24,
-  "elapsed_sec": 35.1,
+  "total_mb": 168.43,
+  "elapsed_sec": 1.5,
   "results": [
     {
       "id": "boutique-hotel",
@@ -74,25 +74,25 @@
     {
       "id": "architecture-studio",
       "ok": true,
-      "ms": 628,
+      "ms": 5185,
       "files": 24,
-      "kb": 2751,
-      "thumb": "/demos/architecture-studio/images/timber.webp"
+      "kb": 2849,
+      "thumb": "/demos/architecture-studio/images/stack.webp"
     },
     {
       "id": "interior-showroom",
       "ok": true,
-      "ms": 615,
+      "ms": 364,
       "files": 22,
-      "kb": 2522,
+      "kb": 2527,
       "thumb": "/demos/interior-showroom/images/hero.webp"
     },
     {
       "id": "luxury-real-estate",
       "ok": true,
-      "ms": 356,
+      "ms": 1432,
       "files": 30,
-      "kb": 3280,
+      "kb": 3285,
       "thumb": "/demos/luxury-real-estate/images/home-3.webp"
     },
     {
@@ -114,17 +114,17 @@
     {
       "id": "interior-studio",
       "ok": true,
-      "ms": 752,
+      "ms": 1194,
       "files": 20,
-      "kb": 3028,
+      "kb": 3055,
       "thumb": "/demos/interior-studio/images/hero.webp"
     },
     {
       "id": "bar-lounge",
       "ok": true,
-      "ms": 936,
+      "ms": 1110,
       "files": 20,
-      "kb": 2339,
+      "kb": 2342,
       "thumb": "/demos/bar-lounge/images/hero.webp"
     },
     {
@@ -146,9 +146,9 @@
     {
       "id": "restaurant-chain",
       "ok": true,
-      "ms": 889,
+      "ms": 349,
       "files": 17,
-      "kb": 3151,
+      "kb": 3155,
       "thumb": "/demos/restaurant-chain/images/hero.webp"
     },
     {
@@ -186,9 +186,9 @@
     {
       "id": "hardware-product",
       "ok": true,
-      "ms": 408,
+      "ms": 712,
       "files": 11,
-      "kb": 792,
+      "kb": 795,
       "thumb": "/demos/hardware-product/images/hero.webp"
     },
     {
@@ -250,9 +250,9 @@
     {
       "id": "conference",
       "ok": true,
-      "ms": 339,
+      "ms": 518,
       "files": 24,
-      "kb": 1617,
+      "kb": 1658,
       "thumb": "/demos/conference/images/venue.webp"
     },
     {
@@ -306,9 +306,9 @@
     {
       "id": "creative-agency",
       "ok": true,
-      "ms": 672,
+      "ms": 974,
       "files": 20,
-      "kb": 2528,
+      "kb": 2535,
       "thumb": "/demos/creative-agency/images/fold.webp"
     },
     {
@@ -354,9 +354,9 @@
     {
       "id": "fintech-landing",
       "ok": true,
-      "ms": 311,
+      "ms": 280,
       "files": 28,
-      "kb": 652,
+      "kb": 660,
       "thumb": null
     },
     {

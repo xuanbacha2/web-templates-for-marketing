@@ -410,8 +410,8 @@ export const FAQ = [
 
 export const GETTING_HERE = [
   { label: 'Xe máy', text: 'Gửi xe miễn phí ở tầng hầm toà nhà 91 Nam Kỳ Khởi Nghĩa.' },
-  { label: 'Taxi / Grab', text: 'Đến số 91 Nam Kỳ Khởi Nghĩa, lối vào sảnh đường Nguyễn Huệ.' },
-  { label: 'Metro', text: 'Ga Bến Thành, đi bộ 6 phút theo đường Nguyễn Huệ.' },
+  { label: 'Taxi / Grab', text: 'Đến số 91 Nam Kỳ Khởi Nghĩa, lối vào sảnh ngay góc giao Lê Lợi.' },
+  { label: 'Metro', text: 'Ga Bến Thành, đi bộ 4 phút theo trục Lê Lợi – Nam Kỳ Khởi Nghĩa.' },
 ]
 
 export const ABOUT = {

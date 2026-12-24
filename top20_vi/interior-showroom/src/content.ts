@@ -352,7 +352,7 @@ export const PROJECTS: Project[] = [
     summary: 'Căn hộ tầng bốn của một hoạ sĩ, sắp lại quanh nắng chiều và một tấm gương tròn lớn.',
     story: [
       'Căn hộ hướng tây nên tới 3 giờ chiều mới có nắng. Chúng tôi đổi vị trí bếp, mở thông sảnh và treo tấm gương sồi ghép đối diện cửa sổ để hắt nắng trở lại phòng.',
-      'Tường quét vôi, bàn đá travertine và một chiếc ghế bốc duy nhất để lại đủ chỗ trống cho giá vẽ.',
+      'Tường quét vôi, bàn đá travertine và một chiếc ghế bọc duy nhất để lại đủ chỗ trống cho giá vẽ.',
     ],
     pieces: ['lune-lounge-chair', 'sill-coffee-table'],
   },
@@ -369,7 +369,7 @@ export const PROJECTS: Project[] = [
     summary: 'Nhà phố ống bốn tầng, nối các tầng bằng một câu chuyện vật liệu: gỗ sồi, tường vôi và đá.',
     story: [
       'Gia đình năm người, mặt bằng hẹp và nhiều cầu thang. Mỗi tầng làm đúng một việc, dùng một vật liệu, còn cầu thang gỗ sồi là sợi dây nối tất cả lại.',
-      'Bếp và phòng ăn chung tầng trệt: đảo bep gỗ soi rãnh, mặt đá travertine và bàn dài đủ cho cả nhà vừa ăn vừa học bài.',
+      'Bếp và phòng ăn chung tầng trệt: đảo bếp gỗ soi rãnh, mặt đá travertine và bàn dài đủ cho cả nhà vừa ăn vừa học bài.',
     ],
     pieces: ['tor-dining-table', 'kiln-vessels', 'veil-floor-lamp'],
   },
@@ -457,7 +457,7 @@ export const POSTS: Post[] = [
     excerpt: 'Tối giản không có nghĩa là lạnh lẽo. Vài ghi chép về hơi ấm, đồ đạc và những thứ người ta thật sự giữ lại.',
     body: [
       { text: 'Chúng tôi hay bị gọi là tối giản. Thật ra chúng tôi tự gọi là biên tập lại. Phòng gọn gàng vẫn có chỗ cho chồng sách, tấm khăn vắt ghế và một bếp lửa nhỏ.' },
-      { heading: 'Trắng ấm', text: 'Chúng tôi không chọn trắng lạnh. Màu trắng của Nhà Xinh pha chút vàng đất hoặc nâu che, để buổi tối dưới đèn vàng vẫn thấy thân thiện.' },
+      { heading: 'Trắng ấm', text: 'Chúng tôi không chọn trắng lạnh. Màu trắng của Nhà Xinh pha chút vàng đất hoặc nâu nhẹ, để buổi tối dưới đèn vàng vẫn thấy thân thiện.' },
       { heading: 'Chỗ cất không nhìn thấy', text: 'Bí quyết căn phòng yên là hệ tủ đóng. Nếu món nào cũng có chỗ sau cánh cửa, kệ mở mới dám để thưa và thoáng.' },
     ],
   },
